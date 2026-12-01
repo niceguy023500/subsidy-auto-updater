@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-11-30T08:50:27.795472+09:00",
-    "last_updated_kst": "2026년 11월 30일 08:50",
-    "total_count": 5298,
-    "total_fetched_from_api": 5298
+    "last_updated": "2026-12-01T17:27:21.782794+09:00",
+    "last_updated_kst": "2026년 12월 01일 17:27",
+    "total_count": 5299,
+    "total_fetched_from_api": 5299
   },
   "items": [
     {
@@ -168689,48 +168689,6 @@
       "hook_desc": "서울 중소기업 워라밸 포인트제 참여 기업 직원의 출산휴가 급여를 지원합니다."
     },
     {
-      "id": "local_WLF00006025",
-      "source": "local",
-      "title": "서울시 중소기업 워라밸 포인트제 육아휴직 동료응원수당",
-      "organization": "서울특별시 여성가족실 저출생담당관",
-      "summary": [
-        "서울시 중소기업 워라밸 포인트제 육아",
-        "'서울시 중소기업 워라밸 포인트제'는",
-        "서울특별시 여성가족실 저출생"
-      ],
-      "plain_desc": "'서울시 중소기업 워라밸 포인트제'는 서울시 소재 중소기업이 아이 키우기 좋은 기업으로 성장할 수 있도록 서울시 소재 중소기업에 양육친화, 일·생활 균형 실적에 따라 인센티브를 지원하는 사업입니다. '육아휴직 동료응원수당'은 '서울시 중소기업 워라밸 포인트제' 참여기업에 제공되는 인센티브 중 하나로, 서울시 중소기업 워라밸 포인트제 소속 육아휴직자 대직자의 업무부담을 덜어주고자 수당을 지원하는 사업입니다.",
-      "categories": [
-        "임신·출산·육아",
-        "취업·창업",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006025&wlfareInfoReldBztpCd=02",
-      "contact": "1964",
-      "support_type": "서민금융, 일자리",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:20.459220+09:00",
-      "hook_title": "육아휴직자 대신 일하는 동료에게 수당 지급",
-      "hook_desc": "서울 중소기업에서 육아휴직자를 대체하는 직원에게 업무 부담을 덜기 위한 수당을 지원합니다."
-    },
-    {
       "id": "local_WLF00006020",
       "source": "local",
       "title": "어르신 품위유지비 지원",
@@ -217573,6 +217531,85 @@
       "support_cycle": "월",
       "gemini_ok": true,
       "updated_at": "2026-11-25T11:02:25.365330+09:00"
+    },
+    {
+      "id": "local_WLF00006461",
+      "source": "local",
+      "title": "청년 창업 지원 사업",
+      "organization": "대구광역시 남구 인구정책국 인구총괄과",
+      "summary": [
+        "청년 창업 지원 사업",
+        "청년 창업 지원을 통한 안정적인 지역",
+        "대구광역시 남구 인구정책국 "
+      ],
+      "plain_desc": "청년 창업 지원을 통한 안정적인 지역 정착 및 생활인구 확대로 지역활성화 기여",
+      "categories": [
+        "취업·창업"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "대구광역시"
+        ],
+        "districts": [
+          "남구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006461&wlfareInfoReldBztpCd=02",
+      "contact": "231",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-01T17:27:21.782666+09:00"
+    },
+    {
+      "id": "local_WLF00006200",
+      "source": "local",
+      "title": "장애인 더 건강소득 지원 시범사업",
+      "organization": "충청북도 보건복지국 장애인복지과",
+      "summary": [
+        "장애인 더 건강소득 지원 시범사업",
+        "저소득",
+        "충청북도 보건복지국 장애인복"
+      ],
+      "plain_desc": "- 건강 증진 활동을 통해 장애인이 활발하게 사회활동에 참여할 동기를 부여 - 정기적․주도적 신체활동으로 질환 예방 및 건강 증진에 기여",
+      "categories": [
+        "의료·건강",
+        "장애인지원",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "청년(19-34세)",
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "충청북도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006200&wlfareInfoReldBztpCd=02",
+      "contact": "135",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-01T17:27:21.782770+09:00"
     }
   ]
 }
