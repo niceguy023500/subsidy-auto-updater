@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T17:27:23.803236+09:00",
-    "last_updated_kst": "2026년 12월 01일 17:27",
-    "total_count": 5299,
-    "total_fetched_from_api": 5299
+    "last_updated": "2026-12-03T00:01:15.056259+09:00",
+    "last_updated_kst": "2026년 12월 03일 00:01",
+    "total_count": 5298,
+    "total_fetched_from_api": 5298
   },
   "items": [
     {
@@ -169257,51 +169257,6 @@
       "updated_at": "2026-08-07T09:06:20.460086+09:00",
       "hook_title": "학교생활 어려운 학생, 긴급 지원받기",
       "hook_desc": "교육 위기 상황의 7~18세 학생이 개별 여건에 맞는 긴급복지 서비스를 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00005581",
-      "source": "local",
-      "title": "교육복지안전망 학생맞춤형복지 지원",
-      "organization": "경상북도교육청 정책국 행복교육지원과",
-      "summary": [
-        "교육복지안전망 학생맞춤형복지 지원",
-        "저소득",
-        "경상북도교육청 정책국 행복교"
-      ],
-      "plain_desc": "교육복지사를 개별 학교에 전면 배치하기 어려운 현실에서 복지 사각지대에 놓인 학생 지원을 위한 교육기관으로서의 역할 강화",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "문화·여가",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "한부모가구",
-        "다자녀가구",
-        "다문화가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005581&wlfareInfoReldBztpCd=02",
-      "contact": "4674",
-      "support_type": "입양·위탁",
-      "support_cycle": "년",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:20.460150+09:00",
-      "hook_title": "어려운 학생을 위한 맞춤형 복지 지원",
-      "hook_desc": "경상북도 내 초중고 학생들이 학교를 통해 생활비, 교육, 문화 등 필요한 지원을 받을 수 있습니다."
     },
     {
       "id": "local_WLF00005574",
