@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T04:25:34.799987+09:00",
-    "last_updated_kst": "2026년 12월 04일 04:25",
+    "last_updated": "2026-12-05T09:47:02.199831+09:00",
+    "last_updated_kst": "2026년 12월 05일 09:47",
     "total_count": 5299,
     "total_fetched_from_api": 5299
   },
@@ -167858,46 +167858,6 @@
       "hook_desc": "참전유공자, 배우자, 유족이 받을 수 있는 정기 수당과 위로금입니다."
     },
     {
-      "id": "local_WLF00003117",
-      "source": "local",
-      "title": "농촌주택빈집정비(슬레이트지붕)",
-      "organization": "경상북도 예천군 농촌활력과",
-      "summary": [
-        "농촌주택빈집정비(슬레이트지붕)",
-        "농촌빈집의 정비를 통한 주거환경개선",
-        "경상북도 예천군 농촌활력과"
-      ],
-      "plain_desc": "농촌빈집의 정비를 통한 주거환경개선",
-      "categories": [
-        "주거·임대"
-      ],
-      "age_groups": [
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "예천군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003117&wlfareInfoReldBztpCd=02",
-      "contact": "1816",
-      "support_type": "서민금융",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:20.458088+09:00",
-      "hook_title": "농촌빈집 슬레이트지붕 정비비 지원",
-      "hook_desc": "농촌지역 빈집의 지붕을 고쳐 주거환경을 개선해주는 지원입니다."
-    },
-    {
       "id": "local_WLF00000346",
       "source": "local",
       "title": "삼척시 요보호 아동 및 학대피해(의심)아동 지원",
@@ -217603,6 +217563,44 @@
       "support_cycle": "1회성",
       "gemini_ok": true,
       "updated_at": "2026-12-04T04:25:31.897136+09:00"
+    },
+    {
+      "id": "local_WLF00006822",
+      "source": "local",
+      "title": "중증장애인 자산형성 지원사업",
+      "organization": "충청남도 보건복지국 장애인복지과",
+      "summary": [
+        "중증장애인 자산형성 지원사업",
+        "장애인",
+        "충청남도 보건복지국 장애인복"
+      ],
+      "plain_desc": "중증장애인 경제적 자립 위한 자산형성",
+      "categories": [
+        "장애인지원"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "충청남도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006822&wlfareInfoReldBztpCd=02",
+      "contact": "23",
+      "support_type": "",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-05T09:47:02.199803+09:00"
     }
   ]
 }
