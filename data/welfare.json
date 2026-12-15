@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T16:30:34.706423+09:00",
-    "last_updated_kst": "2026년 12월 14일 16:30",
-    "total_count": 1061,
-    "total_fetched_from_api": 1061
+    "last_updated": "2026-12-15T22:47:19.880473+09:00",
+    "last_updated_kst": "2026년 12월 15일 22:47",
+    "total_count": 961,
+    "total_fetched_from_api": 961
   },
   "items": [
     {
@@ -19261,46 +19261,6 @@
       "hook_desc": "영유아부터 중장년까지 가족유형별 맞춤 상담을 전화로 받을 수 있습니다."
     },
     {
-      "id": "local_WLF00001999",
-      "source": "local",
-      "title": "출산장려금 지원",
-      "organization": "전북특별자치도 장수군 보건의료원 의료지원과",
-      "summary": [
-        "출산장려금 지원",
-        "관내 출산가정의 임신",
-        "전북특별자치도 장수군 보건의"
-      ],
-      "plain_desc": "관내 출산가정의 임신.양육의 경제적 부담을 완화하고 출산율을 증가시키고자 함.",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "전북특별자치도"
-        ],
-        "districts": [
-          "장수군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001999&wlfareInfoReldBztpCd=02",
-      "contact": "3092",
-      "support_type": "임신·출산, 서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.334636+09:00",
-      "hook_title": "아기 낳고 기르는 비용, 장수군이 도와드립니다",
-      "hook_desc": "장수군에서 출산하고 양육하는 가정에 경제적 지원을 하고 있습니다."
-    },
-    {
       "id": "local_WLF00000952",
       "source": "local",
       "title": "장애인과 함께하는 1일 체험행사",
@@ -19790,131 +19750,6 @@
       "hook_desc": "9세~24세 저소득 청소년이 매달 3만원을 받아 건강관리에 쓸 수 있습니다."
     },
     {
-      "id": "local_WLF00001952",
-      "source": "local",
-      "title": "장애인고용촉진장려금 지원",
-      "organization": "제주특별자치도 제주시 복지위생국 장애인복지과",
-      "summary": [
-        "장애인고용촉진장려금 지원",
-        "장애인",
-        "제주특별자치도 제주시 복지위"
-      ],
-      "plain_desc": "- 취업 기회가 적은 장애인들에게 취업기회를 확대 하고, 최저임금 상승에 따른 50인 미만 영세업체의 장애인 고용 기피 현상을 해소하기 위함 - 안정적인 일자리 제공 및 고용유지를 통해 장애인의 자립생활 기반을 강화하고 최저임금 인상에 따른 영세업체의 부담을 경감시키기 위함",
-      "categories": [
-        "취업·창업",
-        "장애인지원"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "제주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001952&wlfareInfoReldBztpCd=02",
-      "contact": "1976",
-      "support_type": "일자리, 서민금융",
-      "support_cycle": "분기",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.341748+09:00",
-      "hook_title": "장애인 고용한 소상공인에게 월 장려금 지급",
-      "hook_desc": "50인 미만 영세업체가 장애인을 고용하면 장려금을 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002167",
-      "source": "local",
-      "title": "화장장려금 지원",
-      "organization": "전북특별자치도 고창군 자치행정국 사회복지과",
-      "summary": [
-        "화장장려금 지원",
-        "묘지 증가에 따른 국토의 훼손을 방지",
-        "전북특별자치도 고창군 자치행"
-      ],
-      "plain_desc": "묘지 증가에 따른 국토의 훼손을 방지하고 화장 문화를 확산시키기 위하여 화장장려금 지원",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "전북특별자치도"
-        ],
-        "districts": [
-          "고창군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002167&wlfareInfoReldBztpCd=02",
-      "contact": "1953",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.342220+09:00",
-      "hook_title": "화장 시 장려금 지원받기",
-      "hook_desc": "고창군에서 화장을 선택하는 주민에게 장려금을 지원합니다."
-    },
-    {
-      "id": "local_WLF00002023",
-      "source": "local",
-      "title": "청각·언어장애인 영상전화기 사용료 지원",
-      "organization": "제주특별자치도 서귀포시 복지위생국 장애인복지과",
-      "summary": [
-        "청각·언어장애인 영상전화기 사용료 지",
-        "장애인",
-        "제주특별자치도 서귀포시 복지"
-      ],
-      "plain_desc": "청각·언어장애로 의사소통에 어려움을 겪고 있는 장애인에게 영상전화 이용에 따른 사용료를 지원하여 장애인 편의증진 및 생활안정 도모",
-      "categories": [
-        "장애인지원"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "서귀포시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002023&wlfareInfoReldBztpCd=02",
-      "contact": "2052",
-      "support_type": "서민금융",
-      "support_cycle": "분기",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.342419+09:00",
-      "hook_title": "청각·언어장애인 영상전화 사용료 지원",
-      "hook_desc": "청각·언어장애인이 영상전화를 이용할 때 드는 사용료를 지원받을 수 있습니다."
-    },
-    {
       "id": "local_WLF00000576",
       "source": "local",
       "title": "결혼이민자 모국방문 지원 사업",
@@ -19954,47 +19789,6 @@
       "updated_at": "2026-08-07T09:06:08.342797+09:00",
       "hook_title": "결혼이민자 모국방문 비용 지원",
       "hook_desc": "결혼이민자가 가족을 만나러 모국에 갈 때 경비를 도와드립니다."
-    },
-    {
-      "id": "local_WLF00002007",
-      "source": "local",
-      "title": "신장장애인 의료비 지원",
-      "organization": "제주특별자치도 서귀포시 복지위생국 장애인복지과",
-      "summary": [
-        "신장장애인 의료비 지원",
-        "장애인",
-        "제주특별자치도 서귀포시 복지"
-      ],
-      "plain_desc": "투석을 받아 의료비 지출이 높은 신장장애인 가정에 의료비를 지원함으로써 경제적 부담을 해소하여 보다 나은 생활기반 마련",
-      "categories": [
-        "의료·건강",
-        "장애인지원"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "서귀포시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002007&wlfareInfoReldBztpCd=02",
-      "contact": "8450",
-      "support_type": "서민금융",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.342910+09:00",
-      "hook_title": "신장장애인 투석비 의료비 지원",
-      "hook_desc": "투석 치료로 인한 높은 의료비 부담을 덜어드립니다."
     },
     {
       "id": "local_WLF00001312",
@@ -20038,46 +19832,6 @@
       "updated_at": "2026-08-07T09:06:08.343324+09:00",
       "hook_title": "부여군 국제결혼가정, 자녀 입학금 지원",
       "hook_desc": "부여군에 사는 국제결혼가정의 초·중·고등학생 입학금을 지원해드립니다."
-    },
-    {
-      "id": "local_WLF00001979",
-      "source": "local",
-      "title": "참전용사 TV수신료 지원",
-      "organization": "제주특별자치도 제주시 복지위생국 주민복지과",
-      "summary": [
-        "참전용사 TV수신료 지원",
-        "보훈대상자",
-        "제주특별자치도 제주시 복지위"
-      ],
-      "plain_desc": "국가유공자 및 유족들에 대한 각종 지원으로 위로 및 사기앙양",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "제주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001979&wlfareInfoReldBztpCd=02",
-      "contact": "1998",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.343372+09:00",
-      "hook_title": "참전용사 TV수신료 무료 지원",
-      "hook_desc": "국가유공자와 유족이 받을 수 있는 TV수신료 지원 혜택입니다."
     },
     {
       "id": "local_WLF00000594",
@@ -20167,47 +19921,6 @@
       "updated_at": "2026-08-07T09:06:08.343644+09:00",
       "hook_title": "기초생활수급자 명절위문금",
       "hook_desc": "생계·의료 수급자분들이 명절마다 받을 수 있는 위문금으로 생활을 챙겨드립니다."
-    },
-    {
-      "id": "local_WLF00002156",
-      "source": "local",
-      "title": "거동불편 재가노인 식사배달",
-      "organization": "전북특별자치도 남원시 행정복지국 통합돌봄과",
-      "summary": [
-        "거동불편 재가노인 식사배달",
-        "저소득",
-        "전북특별자치도 남원시 행정복"
-      ],
-      "plain_desc": "65세이상 기초생활보장수급자 및 차상위계층노인으로 식사를 거를 우려가 있는 저소득 노인",
-      "categories": [
-        "노인돌봄",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "기초생활수급자"
-      ],
-      "regions": {
-        "sido": [
-          "전북특별자치도"
-        ],
-        "districts": [
-          "남원시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002156&wlfareInfoReldBztpCd=02",
-      "contact": "1754",
-      "support_type": "안전·위기",
-      "support_cycle": "년",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.343758+09:00",
-      "hook_title": "65세 이상 저소득 노인, 집에서 받는 끼니 지원",
-      "hook_desc": "기초생활보장수급자·차상위계층 노인이 식사 준비가 어려울 때 끼니를 배달받을 수 있습니다."
     },
     {
       "id": "local_WLF00000214",
@@ -20375,46 +20088,6 @@
       "hook_desc": "위탁 아동의 생활비를 매달 지원해 건강하게 자랄 수 있도록 도와드립니다."
     },
     {
-      "id": "local_WLF00001846",
-      "source": "local",
-      "title": "보육료 부모부담금 지원",
-      "organization": "강원도 복지국 복지정책과",
-      "summary": [
-        "보육료 부모부담금 지원",
-        "정부미지원 어린이집 이용 아동에게 추",
-        "강원도 복지국 복지정책과"
-      ],
-      "plain_desc": "정부미지원 어린이집 이용 아동에게 추가보육료 지원을 통해 부모 보육비용 부담 완화",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "강원특별자치도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001846&wlfareInfoReldBztpCd=02",
-      "contact": "2210",
-      "support_type": "입양·위탁",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.347331+09:00",
-      "hook_title": "정부 미지원 어린이집, 추가보육료 지원",
-      "hook_desc": "0~6세 아동을 정부 미지원 어린이집에 보낼 때 부모가 내는 보육비를 도와드립니다."
-    },
-    {
       "id": "local_WLF00000244",
       "source": "local",
       "title": "장애인의 날 행사 지원",
@@ -20458,48 +20131,6 @@
       "updated_at": "2026-08-07T09:06:08.347451+09:00",
       "hook_title": "장애인의 날 함께 나누는 행사 참여 안내",
       "hook_desc": "장애인의 날을 맞아 모두가 함께하는 화합 행사에 참여할 수 있습니다."
-    },
-    {
-      "id": "local_WLF00001975",
-      "source": "local",
-      "title": "비장애아 방과후 보육료",
-      "organization": "강원도 복지국 복지정책과",
-      "summary": [
-        "비장애아 방과후 보육료",
-        "한부모·조손",
-        "강원도 복지국 복지정책과"
-      ],
-      "plain_desc": "저소득층 비장애아 취학아동이 방과후 어린이집을 이용 시 보육료 지원",
-      "categories": [
-        "임신·출산·육아",
-        "장애인지원",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "강원특별자치도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001975&wlfareInfoReldBztpCd=02",
-      "contact": "1868",
-      "support_type": "",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.347619+09:00",
-      "hook_title": "저소득 초등학생 방과후 보육료 지원",
-      "hook_desc": "저소득층 초등학생이 방과후 어린이집 이용 시 보육료를 도와드립니다."
     },
     {
       "id": "local_WLF00001313",
@@ -20665,48 +20296,6 @@
       "hook_desc": "도시가스 미설치지역의 취약계층과 국가유공자가 난방·취사용 연료비를 지원받을 수 있습니다."
     },
     {
-      "id": "local_WLF00002163",
-      "source": "local",
-      "title": "산모신생아 건강관리 이용료 지원",
-      "organization": "전북특별자치도 고창군 보건소",
-      "summary": [
-        "산모신생아 건강관리 이용료 지원",
-        "출산가정에 산모・신생아 건강관리사를 ",
-        "전북특별자치도 고창군 보건소"
-      ],
-      "plain_desc": "출산가정에 산모・신생아 건강관리사를 파견하여 산모의 산후회복과 신생아의 양육을 지원하고 출산가정의 경제적 부담을 경감하고자 함",
-      "categories": [
-        "의료·건강",
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "청년(19-34세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "전북특별자치도"
-        ],
-        "districts": [
-          "고창군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002163&wlfareInfoReldBztpCd=02",
-      "contact": "4515",
-      "support_type": "서민금융, 입양·위탁",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.350825+09:00",
-      "hook_title": "출산 후 산모와 아기 돌봄, 비용 지원받으세요",
-      "hook_desc": "출산가정에 전문 건강관리사를 보내 산후회복과 육아를 도와드립니다."
-    },
-    {
       "id": "local_WLF00000564",
       "source": "local",
       "title": "100세어르신 마을 큰잔치",
@@ -20825,47 +20414,6 @@
       "updated_at": "2026-08-07T09:06:08.351691+09:00",
       "hook_title": "타지에서 집으로 돌아가는 비용을 도와드립니다",
       "hook_desc": "집을 떠나 생활하다 어려워진 분들의 귀가 비용을 파주시에서 지원합니다."
-    },
-    {
-      "id": "local_WLF00002013",
-      "source": "local",
-      "title": "저소득주민 국민건강보험료 지원",
-      "organization": "서울특별시 성북구 복지교육국 생활보장과",
-      "summary": [
-        "저소득주민 국민건강보험료 지원",
-        "노령 및 질병 등으로 일상샐활에 어려",
-        "서울특별시 성북구 복지교육국"
-      ],
-      "plain_desc": "노령 및 질병 등으로 일상샐활에 어려움을 겪고 있으나 「국민기초생활보장법」제5조의 규정에 의한 수급자에 해당하지 아니한 저소득 주민에 대하여 국민건강보험료 및 노인장기요양보험료를 지원함으로써 저소득 주민의 건강증진과 복지향상을 도모",
-      "categories": [
-        "의료·건강",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "기초생활수급자"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "성북구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002013&wlfareInfoReldBztpCd=02",
-      "contact": "1559",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.351757+09:00",
-      "hook_title": "저소득 주민 건강보험료 지원",
-      "hook_desc": "기초생활수급자가 아닌 저소득층을 위해 건강보험료와 요양보험료를 지원합니다."
     },
     {
       "id": "local_WLF00000592",
@@ -21455,46 +21003,6 @@
       "updated_at": "2026-08-07T09:06:08.358884+09:00",
       "hook_title": "참전유공자 사망시 유족에게 위로금 지급",
       "hook_desc": "국가에 헌신한 참전유공자가 돌아가셨을 때 유족이 받을 수 있는 지원입니다."
-    },
-    {
-      "id": "local_WLF00001984",
-      "source": "local",
-      "title": "사립유치원 누리과정 아동 특별활동비 지원",
-      "organization": "강원특별자치도 영월군 여성가족과",
-      "summary": [
-        "사립유치원 누리과정 아동 특별활동비 ",
-        "사립유치원 아동 특별활동비 지원으로 ",
-        "강원특별자치도 영월군 여성가"
-      ],
-      "plain_desc": "사립유치원 아동 특별활동비 지원으로 부모의 교육부담 경감",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "강원특별자치도"
-        ],
-        "districts": [
-          "영월군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001984&wlfareInfoReldBztpCd=02",
-      "contact": "2019",
-      "support_type": "",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:08.360163+09:00",
-      "hook_title": "사립유치원 특별활동비 지원으로 육아비 줄이기",
-      "hook_desc": "영월군의 사립유치원에 다니는 아동의 특별활동비를 지원받으세요."
     },
     {
       "id": "local_WLF00001636",
@@ -22249,47 +21757,6 @@
       "hook_desc": "인공달팽이관 수술을 받은 아이의 재활치료비를 도와드립니다."
     },
     {
-      "id": "local_WLF00002001",
-      "source": "local",
-      "title": "장애인 차량용 보조기기 구입지원 사업",
-      "organization": "경상북도 복지건강국 장애인복지과",
-      "summary": [
-        "장애인 차량용 보조기기 구입지원 사업",
-        "장애인",
-        "경상북도 복지건강국 장애인복"
-      ],
-      "plain_desc": "장애 정도가 심한 장애인의 이동 편의증진을 위해 자가 또는 보호자 자동차에 차량용 보조기기를 지원함으로써 삶의 질 향상",
-      "categories": [
-        "장애인지원"
-      ],
-      "age_groups": [
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002001&wlfareInfoReldBztpCd=02",
-      "contact": "2427",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.962079+09:00",
-      "hook_title": "장애인 차량용 보조기기 구입비 지원",
-      "hook_desc": "이동이 어려운 장애인이 자동차에 설치하는 보조기기 구입비를 경상북도에서 지원합니다."
-    },
-    {
       "id": "local_WLF00000586",
       "source": "local",
       "title": "취약계층 능력개발 학습지원 사업",
@@ -22412,51 +21879,6 @@
       "hook_desc": "고성군에서 화장을 선택하신 분들을 위한 지원금을 안내합니다."
     },
     {
-      "id": "local_WLF00002157",
-      "source": "local",
-      "title": "저소득 한부모가족 지원(명절격려금, 학습참고서비)",
-      "organization": "서울특별시 성동구 복지국 성평등가족과",
-      "summary": [
-        "저소득 한부모가족 지원(명절격려금, ",
-        "한부모·조손",
-        "서울특별시 성동구 복지국 성"
-      ],
-      "plain_desc": "저소득 한부모가족 명절격려금 및 학습참고서비를 지원하여 자녀양육 환경을 개선하고 가족기능 유지와 생활안정에 기여하고자 함",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "성동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002157&wlfareInfoReldBztpCd=02",
-      "contact": "2096",
-      "support_type": "서민금융",
-      "support_cycle": "반기",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.965038+09:00",
-      "hook_title": "저소득 한부모가족, 명절과 교육비 지원받기",
-      "hook_desc": "저소득 한부모가족이면 명절격려금과 학습참고서를 받을 수 있습니다."
-    },
-    {
       "id": "local_WLF00000711",
       "source": "local",
       "title": "독립유공자 및 유족 위문",
@@ -22536,47 +21958,6 @@
       "updated_at": "2026-08-07T09:06:09.982405+09:00",
       "hook_title": "혼자 사는 어르신, 24시간 안전하게 지켜드립니다",
       "hook_desc": "취약한 독거노인을 위해 기술로 안전을 확인하고 다양한 프로그램을 지원합니다."
-    },
-    {
-      "id": "local_WLF00002021",
-      "source": "local",
-      "title": "산모신생아 건강관리 지원사업",
-      "organization": "서울특별시 시민건강국 건강관리과",
-      "summary": [
-        "산모신생아 건강관리 지원사업",
-        "서울시 모든 출산가정에 산모신생아 건",
-        "서울특별시 시민건강국 건강관"
-      ],
-      "plain_desc": "서울시 모든 출산가정에 산모신생아 건강관리사를 파견하여 산모의 산후 회복과 신생아 양육을 지원하고 출산가정의 경제적 부담 경감",
-      "categories": [
-        "의료·건강",
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002021&wlfareInfoReldBztpCd=02",
-      "contact": "6607",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.983440+09:00",
-      "hook_title": "출산 후 건강관리사가 집으로 와요",
-      "hook_desc": "서울 출산가정이라면 산모 회복과 신생아 돌봄을 도와줄 전문가를 무료로 받을 수 있습니다."
     },
     {
       "id": "local_WLF00001804",
@@ -22783,47 +22164,6 @@
       "updated_at": "2026-08-07T09:06:09.984128+09:00",
       "hook_title": "충주시 최중증 장애인 24시간 활동지원",
       "hook_desc": "활동지원 시간이 부족한 최중증 장애인에게 24시간 활동지원을 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00001963",
-      "source": "local",
-      "title": "산모신생아 건강관리서비스 본인부담금 지원",
-      "organization": "경상남도 진주시 보건소 건강증진과",
-      "summary": [
-        "산모신생아 건강관리서비스 본인부담금 ",
-        "산모신생아 건강관리 지원사업의 본인부",
-        "경상남도 진주시 보건소 건강"
-      ],
-      "plain_desc": "산모신생아 건강관리 지원사업의 본인부담금을 지원하여 산후조리 시 발생하는 경제적 부담을 경감하고 출산을 장려하고자 함",
-      "categories": [
-        "의료·건강",
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상남도"
-        ],
-        "districts": [
-          "진주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001963&wlfareInfoReldBztpCd=02",
-      "contact": "499",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.985499+09:00",
-      "hook_title": "출산 후 조리비 부담, 진주시가 지원해드립니다",
-      "hook_desc": "산모신생아 건강관리 서비스 이용할 때 본인이 내야 할 돈을 지원받을 수 있습니다."
     },
     {
       "id": "local_WLF00000549",
@@ -23113,46 +22453,6 @@
       "hook_desc": "참전유공자가 돌아가신 후 배우자분의 생활을 지원해드립니다."
     },
     {
-      "id": "local_WLF00001833",
-      "source": "local",
-      "title": "참전유공자 배우자 복지수당 지급",
-      "organization": "충청남도 태안군 경제문화복지국 복지증진과",
-      "summary": [
-        "참전유공자 배우자 복지수당 지급",
-        "참전유공자 배우자의 경제적 생활 안정",
-        "충청남도 태안군 경제문화복지"
-      ],
-      "plain_desc": "참전유공자 배우자의 경제적 생활 안정 도모",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "태안군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001833&wlfareInfoReldBztpCd=02",
-      "contact": "1258",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.988046+09:00",
-      "hook_title": "참전유공자 배우자 복지수당 지급",
-      "hook_desc": "참전유공자의 배우자분께 정기적인 생활안정 수당을 지원합니다."
-    },
-    {
       "id": "local_WLF00000760",
       "source": "local",
       "title": "국가보훈대상자 건강증진수당 지원",
@@ -23236,47 +22536,6 @@
       "hook_desc": "7~18세 다문화자녀를 위해 읽기, 언어, 심리 상담을 무료로 제공합니다."
     },
     {
-      "id": "local_WLF00001990",
-      "source": "local",
-      "title": "산모 신생아 건강관리 본인부담금 지원",
-      "organization": "강원도 보건체육국 공공의료과",
-      "summary": [
-        "산모 신생아 건강관리 본인부담금 지원",
-        "산모 신생아 건강관리 지원사업의 본인",
-        "강원도 보건체육국 공공의료과"
-      ],
-      "plain_desc": "산모 신생아 건강관리 지원사업의 본인부담금 일부를 지원하여 출산가정의 경제적 부담 경감 및 아이낳고 키우기 좋은 환경을 조성하고자 함",
-      "categories": [
-        "의료·건강",
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "강원특별자치도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001990&wlfareInfoReldBztpCd=02",
-      "contact": "8872",
-      "support_type": "서민금융, 임신·출산",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.988793+09:00",
-      "hook_title": "출산 후 건강관리비 일부를 지원받으세요",
-      "hook_desc": "산모와 신생아 건강관리 서비스를 받을 때 드는 비용 일부를 강원도에서 지원합니다."
-    },
-    {
       "id": "local_WLF00000566",
       "source": "local",
       "title": "참전명예수당 지원사업",
@@ -23315,46 +22574,6 @@
       "updated_at": "2026-08-07T09:06:09.988897+09:00",
       "hook_title": "참전유공자 생활 안정 지원금",
       "hook_desc": "6.25전쟁과 월남전 참전자를 위한 명예와 생활 지원을 받으세요."
-    },
-    {
-      "id": "local_WLF00001989",
-      "source": "local",
-      "title": "천안시 보훈명예수당 지급",
-      "organization": "충청남도 천안시 동남구 주민복지과",
-      "summary": [
-        "천안시 보훈명예수당 지급",
-        "보훈대상자",
-        "충청남도 천안시 동남구 주민"
-      ],
-      "plain_desc": "국가보훈대상자의 선순위 유족에게 매월 지급되는 금전",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "천안시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001989&wlfareInfoReldBztpCd=02",
-      "contact": "4567",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.988945+09:00",
-      "hook_title": "국가보훈대상자 유족, 매월 명예수당 받기",
-      "hook_desc": "국가보훈대상자의 유족이 매월 일정 금액을 지급받을 수 있습니다."
     },
     {
       "id": "local_WLF00001829",
@@ -23396,47 +22615,6 @@
       "updated_at": "2026-08-07T09:06:09.988997+09:00",
       "hook_title": "기초생활보장수급자·차상위계층 자격증 취득비 지원",
       "hook_desc": "19~64세 저소득층이 자격증 취득비를 지원받아 일자리를 준비할 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002020",
-      "source": "local",
-      "title": "가임기 여성 및 엽산제 지원",
-      "organization": "충청남도 보령시 보건소 건강증진과",
-      "summary": [
-        "가임기 여성 및 엽산제 지원",
-        "ㅇ 목적: 가임기 여성의 임신 전 건",
-        "충청남도 보령시 보건소 건강"
-      ],
-      "plain_desc": "ㅇ 목적: 가임기 여성의 임신 전 건강관리를 위해 건강검진 및 엽산제 지원으로 모성건강증진 도모",
-      "categories": [
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)",
-        "청년(19-34세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "보령시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002020&wlfareInfoReldBztpCd=02",
-      "contact": "1620",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.989215+09:00",
-      "hook_title": "임신 준비 여성을 위한 건강검진과 엽산제",
-      "hook_desc": "19~34세 여성이 임신 전 건강검진을 받고 엽산제를 지원받을 수 있습니다."
     },
     {
       "id": "local_WLF00000560",
@@ -23811,46 +22989,6 @@
       "hook_desc": "울릉군에 사시는 어르신의 건강과 청결을 위해 목욕비와 미용비를 지원합니다."
     },
     {
-      "id": "local_WLF00002150",
-      "source": "local",
-      "title": "참전유공자 명예수당 지급",
-      "organization": "경상북도 구미시 사회복지국 복지정책과",
-      "summary": [
-        "참전유공자 명예수당 지급",
-        "보훈대상자",
-        "경상북도 구미시 사회복지국 "
-      ],
-      "plain_desc": "참전의 명예를 기리고 시민의 애국정신 함양에 이바지함",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "구미시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002150&wlfareInfoReldBztpCd=02",
-      "contact": "1875",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.991728+09:00",
-      "hook_title": "참전유공자 명예수당 지급",
-      "hook_desc": "참전의 명예를 인정받고 국가로부터 명예수당을 받을 수 있습니다."
-    },
-    {
       "id": "local_WLF00000362",
       "source": "local",
       "title": "정부미지원 어린이집 학부모부담금 지원",
@@ -24056,49 +23194,6 @@
       "hook_desc": "국가보훈법에 따른 대상자분들을 위해 연천군에서 매달 명예수당을 지급합니다."
     },
     {
-      "id": "local_WLF00002125",
-      "source": "local",
-      "title": "YMCA장애어린이 수영교실 운영",
-      "organization": "경상북도 구미시 사회복지국 장애인복지과",
-      "summary": [
-        "YMCA장애어린이 수영교실 운영",
-        "장애인",
-        "경상북도 구미시 사회복지국 "
-      ],
-      "plain_desc": "장애 어린이의 건강증진(심폐지구력, 근지구력)을 기르고 재활치료의 기회와 운동기능의 활성화로 심리적 안정과 사회성 개발",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "장애인지원"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "구미시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002125&wlfareInfoReldBztpCd=02",
-      "contact": "2027",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.992959+09:00",
-      "hook_title": "장애 어린이 수영교실, 건강과 재활을 함께",
-      "hook_desc": "구미시의 장애 어린이가 수영을 통해 체력을 키우고 심리 안정을 찾을 수 있습니다."
-    },
-    {
       "id": "local_WLF00000534",
       "source": "local",
       "title": "지적장애인평생교육 및 부모자질 함양교육 운영",
@@ -24140,94 +23235,6 @@
       "hook_desc": "구미지역 발달장애인과 그 가족이 자립과 사회생활을 배우고 부모 역량을 높일 수 있는 교육 프로그램입니다."
     },
     {
-      "id": "local_WLF00002147",
-      "source": "local",
-      "title": "장애인인식개선 강사양성 및 자원봉사자 교육",
-      "organization": "경상북도 구미시 사회복지국 장애인복지과",
-      "summary": [
-        "장애인인식개선 강사양성 및 자원봉사자",
-        "지역사회 안에서 소외계층으로 인식되는",
-        "경상북도 구미시 사회복지국 "
-      ],
-      "plain_desc": "지역사회 안에서 소외계층으로 인식되는 장애인의 인권을 신장하고, 장애인을 향한 편견과 차별의 시선을 완화시켜 비장애인들이 자각하는 장애인식수준을 높이며, 장애인과 비장애인들이 지역사회 안에서 조화롭게 공존하는데 큰 역할을 수행하는 장애인식개선 강사를 양성하는 것, 지역사회 내 자원봉사자 및 해당 교육을 기 수료한 강사들의 역량을 강화하는 것이 「장애인 인식개선 강사양성과정 및 자원봉사자교육」사업의 주요 목적이다.",
-      "categories": [
-        "교육·훈련",
-        "장애인지원"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "구미시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002147&wlfareInfoReldBztpCd=02",
-      "contact": "1637",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.993148+09:00",
-      "hook_title": "장애인식개선 강사 되고 봉사 역량 키우기",
-      "hook_desc": "장애인 차별 줄이는 강사 양성과 자원봉사자 교육을 통해 지역사회를 함께 만드는 활동"
-    },
-    {
-      "id": "local_WLF00002126",
-      "source": "local",
-      "title": "농아인평생교육운영",
-      "organization": "경상북도 구미시 사회복지국 장애인복지과",
-      "summary": [
-        "농아인평생교육운영",
-        "장애인",
-        "경상북도 구미시 사회복지국 "
-      ],
-      "plain_desc": "수화교육을 통하여 비장애인과의 의사소통의 불편함을 해결함으로 농아인의 원활한 사회참여 및 사회적응을 유도하고 특강 등 다체로운 프로그램 운영으로 자신감, 성취감을 향상시키고 가족화합을 이룸.",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "장애인지원"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "구미시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002126&wlfareInfoReldBztpCd=02",
-      "contact": "2191",
-      "support_type": "",
-      "support_cycle": "년",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.993214+09:00",
-      "hook_title": "농아인을 위한 수화교육 및 평생학습 프로그램",
-      "hook_desc": "수화를 배우고 다양한 특강에 참여하며 사회적응을 돕는 평생교육 기회입니다."
-    },
-    {
       "id": "local_WLF00001654",
       "source": "local",
       "title": "저소득층 국민건강보험료 지원",
@@ -24267,87 +23274,6 @@
       "updated_at": "2026-08-07T09:06:09.993738+09:00",
       "hook_title": "저소득층 건강보험료 지원받으세요",
       "hook_desc": "건강보험료 내기 어려우신 분들이 지원을 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002003",
-      "source": "local",
-      "title": "희귀난치성질환 및 중증질환자 도외 병원 수진 교통비 지원",
-      "organization": "제주특별자치도 제주시 복지위생국 기초생활보장과",
-      "summary": [
-        "희귀난치성질환 및 중증질환자 도외 병",
-        "저소득",
-        "제주특별자치도 제주시 복지위"
-      ],
-      "plain_desc": "희귀난치성질환 및 중증질환자을 가진 저소득층 환자들이 지속적인 치료를 위하여 도외 진료 시 교통비를 지원해 줌으로써 경제적 부담 경감",
-      "categories": [
-        "의료·건강",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "제주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002003&wlfareInfoReldBztpCd=02",
-      "contact": "2262",
-      "support_type": "서민금융, 신체건강",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:09.994391+09:00",
-      "hook_title": "희귀난치성질환 환자 도외 진료 교통비 지원",
-      "hook_desc": "희귀난치성질환이나 중증질환이 있는 저소득층이 도외 병원 치료받을 때 교통비를 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002135",
-      "source": "local",
-      "title": "청소년 건전육성",
-      "organization": "서울특별시 강동구 복지가족국 아동청소년과",
-      "summary": [
-        "청소년 건전육성",
-        "청소년증 발급과 청소년 이용시설의 이",
-        "서울특별시 강동구 복지가족국"
-      ],
-      "plain_desc": "청소년증 발급과 청소년 이용시설의 이용료 할인 제고를 통해 청소년들의 교통편의 및 문화활동을 증진함으로써 청소년의 건강한 성장 지원",
-      "categories": [
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "강동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002135&wlfareInfoReldBztpCd=02",
-      "contact": "2532",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.424704+09:00",
-      "hook_title": "청소년증으로 교통·문화시설 할인받기",
-      "hook_desc": "7~18세 청소년이 청소년증을 발급받아 교통과 문화시설 이용료를 할인받을 수 있습니다."
     },
     {
       "id": "local_WLF00001652",
@@ -24481,134 +23407,6 @@
       "hook_desc": "이동이 어려운 장애인이 운전면허를 취득할 때 필요한 비용을 지원받을 수 있습니다."
     },
     {
-      "id": "local_WLF00002134",
-      "source": "local",
-      "title": "저소득 한부모 가정지원",
-      "organization": "서울특별시 강동구 복지가족국 가족정책과",
-      "summary": [
-        "저소득 한부모 가정지원",
-        "한부모·조손",
-        "서울특별시 강동구 복지가족국"
-      ],
-      "plain_desc": "저소득 한부모 가족에게 복지서비스를 지원하여 생활안정 도모",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "강동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002134&wlfareInfoReldBztpCd=02",
-      "contact": "6354",
-      "support_type": "서민금융, 입양·위탁",
-      "support_cycle": "년",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.425673+09:00",
-      "hook_title": "한부모 가정 생활비·교육비 지원",
-      "hook_desc": "저소득 한부모 가족이 복지 서비스를 받아 생활을 안정적으로 꾸릴 수 있도록 지원합니다."
-    },
-    {
-      "id": "local_WLF00002009",
-      "source": "local",
-      "title": "조손가정 수당지원",
-      "organization": "충청남도 천안시 동남구 주민복지과",
-      "summary": [
-        "조손가정 수당지원",
-        "한부모·조손",
-        "충청남도 천안시 동남구 주민"
-      ],
-      "plain_desc": "조부모와 손자,녀(18세미만)로만 구성된 세대의 실질적인 최저 생활보장과 아동의 건강한 성장 지원",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "천안시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002009&wlfareInfoReldBztpCd=02",
-      "contact": "4468",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.425741+09:00",
-      "hook_title": "조손가정 아이들 생활비 지원",
-      "hook_desc": "할머니, 할아버지와 사는 18세 미만 손자녀 있으신가요? 생활비를 지원해드립니다."
-    },
-    {
-      "id": "local_WLF00002008",
-      "source": "local",
-      "title": "보훈대상자 장례비 지원",
-      "organization": "충청남도 천안시 동남구 주민복지과",
-      "summary": [
-        "보훈대상자 장례비 지원",
-        "보훈대상자",
-        "충청남도 천안시 동남구 주민"
-      ],
-      "plain_desc": "국가보훈대상자 사망자 장례비 지원",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "천안시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002008&wlfareInfoReldBztpCd=02",
-      "contact": "6129",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.425797+09:00",
-      "hook_title": "국가보훈대상자 사망 시 장례비 지원받기",
-      "hook_desc": "국가보훈대상자가 돌아가셨을 때 장례비를 지원받을 수 있습니다."
-    },
-    {
       "id": "local_WLF00000402",
       "source": "local",
       "title": "효도수당 지급",
@@ -24729,48 +23527,6 @@
       "hook_desc": "지체장애인이 이동할 때 필요한 특장차량 운영비를 지원해드립니다."
     },
     {
-      "id": "local_WLF00001974",
-      "source": "local",
-      "title": "청각장애아동인공달팽이관 수술 및 재활치료비 지원",
-      "organization": "충청남도 공주시 문화복지국 경로장애인과",
-      "summary": [
-        "청각장애아동인공달팽이관 수술 및 재활",
-        "장애인",
-        "충청남도 공주시 문화복지국 "
-      ],
-      "plain_desc": "청각장애 아동의 인공달팽이관 수술비 및 치료비 지원으로 생활안정 도모",
-      "categories": [
-        "의료·건강",
-        "임신·출산·육아",
-        "장애인지원"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "공주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001974&wlfareInfoReldBztpCd=02",
-      "contact": "1715",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.426802+09:00",
-      "hook_title": "청각장애 아이 인공달팽이관 수술비 지원",
-      "hook_desc": "청각장애 아동의 수술비와 재활치료비를 공주시에서 도와드립니다."
-    },
-    {
       "id": "local_WLF00001433",
       "source": "local",
       "title": "행려자 관리",
@@ -24809,48 +23565,6 @@
       "updated_at": "2026-08-07T09:06:11.427138+09:00",
       "hook_title": "거리에서 생활하는 어려운 분들을 돕습니다",
       "hook_desc": "노숙이나 거리 생활로 어려움을 겪고 있다면 대전시 중구에서 지원받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002141",
-      "source": "local",
-      "title": "공공근로사업",
-      "organization": "충청남도 예산군 산업건설국 경제과",
-      "summary": [
-        "공공근로사업",
-        "실업",
-        "충청남도 예산군 산업건설국 "
-      ],
-      "plain_desc": "실업,실직자 및 청년 등 취약계층 일자리 제공 확대 생활안정 도모 및 자립의식 고취로 지역사회 발전에 참여",
-      "categories": [
-        "의료·건강",
-        "취업·창업"
-      ],
-      "age_groups": [
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "예산군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002141&wlfareInfoReldBztpCd=02",
-      "contact": "2331",
-      "support_type": "서민금융, 신체건강",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.427885+09:00",
-      "hook_title": "실직자·청년을 위한 공공근로 일자리",
-      "hook_desc": "실업 상태인 청년과 중장년이 지역사회 발전에 참여하며 생활비를 벌 수 있습니다."
     },
     {
       "id": "local_WLF00000255",
@@ -24973,46 +23687,6 @@
       "hook_desc": "연고자가 없는 사망자의 장례 비용을 논산시에서 지원합니다."
     },
     {
-      "id": "local_WLF00002148",
-      "source": "local",
-      "title": "고립 위기가구 건강음료배달 지원사업",
-      "organization": "경상북도 구미시 사회복지국 복지정책과",
-      "summary": [
-        "고립 위기가구 건강음료배달 지원사업",
-        "취약계층(고립 위기가구)에 건강음료 ",
-        "경상북도 구미시 사회복지국 "
-      ],
-      "plain_desc": "취약계층(고립 위기가구)에 건강음료 배달을 통해 각종 안전사고 및 위기상황을 사전에 대비함으로써 촘촘한 사회안전망 구축 및 복지사각지대 해소",
-      "categories": [
-        "의료·건강"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "구미시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002148&wlfareInfoReldBztpCd=02",
-      "contact": "2019",
-      "support_type": "",
-      "support_cycle": "주",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.429200+09:00",
-      "hook_title": "고립된 어르신들께 건강음료 무료 배달",
-      "hook_desc": "위기 상황에 있는 취약계층에게 정기적으로 건강음료를 배달하며 안전을 살핍니다."
-    },
-    {
       "id": "local_WLF00000535",
       "source": "local",
       "title": "행려자 귀가 구호비 및 무연고 사망자 공영장례 지원",
@@ -25051,47 +23725,6 @@
       "updated_at": "2026-08-07T09:06:11.429261+09:00",
       "hook_title": "집 없는 분들의 귀가 지원, 장례까지 챙깁니다",
       "hook_desc": "집이 없거나 연고가 없는 분들을 위해 귀가 비용과 장례를 지원해드립니다."
-    },
-    {
-      "id": "local_WLF00002133",
-      "source": "local",
-      "title": "장애인 이동기기 수리지원 사업",
-      "organization": "서울특별시 강동구 복지가족국 장애인복지과",
-      "summary": [
-        "장애인 이동기기 수리지원 사업",
-        "장애인",
-        "서울특별시 강동구 복지가족국"
-      ],
-      "plain_desc": "장애인의 기본적인 이동권 확보, 사회활동 참여 증진 및 안정적인 이동기기 사용을 위해 이용자의 이동기기(전동휠체어, 수동휠체어, 전동스쿠터) 수리비용을 지원, 경제적 부담을 완화시키고자 함",
-      "categories": [
-        "장애인지원",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "강동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002133&wlfareInfoReldBztpCd=02",
-      "contact": "1875",
-      "support_type": "",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.430222+09:00",
-      "hook_title": "휠체어·이동기기 수리비 지원받기",
-      "hook_desc": "장애인이 휠체어나 전동스쿠터 수리할 때 드는 비용을 지원받을 수 있습니다."
     },
     {
       "id": "local_WLF00000897",
@@ -25379,46 +24012,6 @@
       "updated_at": "2026-08-07T09:06:11.439371+09:00",
       "hook_title": "부천시 대안학교 다니는 학생, 교복비 지원받기",
       "hook_desc": "부천시 대안교육기관에 다니는 7~18세 학생이 교복비를 지원받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00001994",
-      "source": "local",
-      "title": "천안시 아빠 육아휴직 장려금 지원",
-      "organization": "충청남도 천안시 복지문화국 여성가족과",
-      "summary": [
-        "천안시 아빠 육아휴직 장려금 지원",
-        "육아휴직에 따른 소득감소분 보전으로 ",
-        "충청남도 천안시 복지문화국 "
-      ],
-      "plain_desc": "육아휴직에 따른 소득감소분 보전으로 남성의 육아휴직 사용률 증진 및 양성평등 양육 문화 확산 여성의 경력단절 예방및 남성육아참여 확대로 일가정 균형 실현",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "천안시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001994&wlfareInfoReldBztpCd=02",
-      "contact": "4756",
-      "support_type": "임신·출산, 서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.439623+09:00",
-      "hook_title": "천안시 아빠 육아휴직 장려금",
-      "hook_desc": "육아휴직 중 소득 감소분을 보전받을 수 있습니다."
     },
     {
       "id": "local_WLF00001248",
@@ -26108,86 +24701,6 @@
       "hook_desc": "대일항쟁기 강제동원 피해 여성근로자분들의 생활을 돕는 보조비를 받을 수 있습니다."
     },
     {
-      "id": "local_WLF00001992",
-      "source": "local",
-      "title": "출산장려금지원",
-      "organization": "충청남도 공주시 교육복지국 청년인구정책과",
-      "summary": [
-        "출산장려금지원",
-        "출산장려사업을 통한 경제적 부담 경감",
-        "충청남도 공주시 교육복지국 "
-      ],
-      "plain_desc": "출산장려사업을 통한 경제적 부담 경감 및 출산 친화분위기 조성",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "공주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001992&wlfareInfoReldBztpCd=02",
-      "contact": "2245",
-      "support_type": "서민금융, 임신·출산, 입양·위탁",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.443321+09:00",
-      "hook_title": "아이 낳으면 받는 출산장려금",
-      "hook_desc": "공주시에서 출산한 가정의 경제 부담을 덜어주는 지원금입니다."
-    },
-    {
-      "id": "local_WLF00001995",
-      "source": "local",
-      "title": "출산축하선물지급",
-      "organization": "충청남도 공주시 교육복지국 청년인구정책과",
-      "summary": [
-        "출산축하선물지급",
-        "출산장려사업을 통한 경제적 부담 경감",
-        "충청남도 공주시 교육복지국 "
-      ],
-      "plain_desc": "출산장려사업을 통한 경제적 부담 경감 및 출산 친화분위기 조성",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "공주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001995&wlfareInfoReldBztpCd=02",
-      "contact": "2109",
-      "support_type": "임신·출산",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.443371+09:00",
-      "hook_title": "출산한 아이 한 명당 축하선물 받기",
-      "hook_desc": "공주시에서 출산한 가정에 축하선물을 지급해 경제적 부담을 덜어드립니다."
-    },
-    {
       "id": "local_WLF00000393",
       "source": "local",
       "title": "국가유공자 수당 지원(국가유공자 사망위로금)",
@@ -26389,87 +24902,6 @@
       "updated_at": "2026-08-07T09:06:11.444137+09:00",
       "hook_title": "임실군 노인 목욕비 지원받기",
       "hook_desc": "임실군에 사는 노인분들이 목욕비 지원을 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002155",
-      "source": "local",
-      "title": "자살시도자 및 정신질환자 응급의료비 지원",
-      "organization": "전북특별자치도 남원시 보건소 치매안심과",
-      "summary": [
-        "자살시도자 및 정신질환자 응급의료비 ",
-        "자살시도자 및 정신질환자에 대한 적극",
-        "전북특별자치도 남원시 보건소"
-      ],
-      "plain_desc": "자살시도자 및 정신질환자에 대한 적극적 개입으로 빠른 회복 및 재활치료로 건강한 사회인으로 복귀를 위해 응급의료비 지원",
-      "categories": [
-        "의료·건강"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "전북특별자치도"
-        ],
-        "districts": [
-          "남원시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002155&wlfareInfoReldBztpCd=02",
-      "contact": "2383",
-      "support_type": "서민금융",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.444190+09:00",
-      "hook_title": "자살시도·정신질환 응급의료비 지원",
-      "hook_desc": "자살시도나 정신질환으로 응급의료가 필요할 때 의료비를 지원받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002144",
-      "source": "local",
-      "title": "산모신생아건강관리 확대지원",
-      "organization": "충청남도 예산군 보건소 건강증진과",
-      "summary": [
-        "산모신생아건강관리 확대지원",
-        "출산 가정에 산모신생아 건강관리사 비",
-        "충청남도 예산군 보건소 건강"
-      ],
-      "plain_desc": "출산 가정에 산모신생아 건강관리사 비용을 지원하여 출산 가정의 경제적 부담 경감",
-      "categories": [
-        "의료·건강",
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "예산군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002144&wlfareInfoReldBztpCd=02",
-      "contact": "2491",
-      "support_type": "임신·출산",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.444746+09:00",
-      "hook_title": "출산 후 산모·신생아 관리비 지원받기",
-      "hook_desc": "출산한 가정이 산모신생아 건강관리사 비용을 지원받을 수 있습니다."
     },
     {
       "id": "local_WLF00001249",
@@ -26674,86 +25106,6 @@
       "hook_desc": "노숙 상태에 있다면 고향으로 돌아가는 데 드는 비용을 지원받을 수 있습니다."
     },
     {
-      "id": "local_WLF00001972",
-      "source": "local",
-      "title": "참전유공자 참전명예수당 지원",
-      "organization": "충청남도 공주시 문화복지국 복지정책과",
-      "summary": [
-        "참전유공자 참전명예수당 지원",
-        "보훈대상자",
-        "충청남도 공주시 문화복지국 "
-      ],
-      "plain_desc": "국가보훈대상자 예우 및 지원",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "공주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001972&wlfareInfoReldBztpCd=02",
-      "contact": "1584",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.446567+09:00",
-      "hook_title": "참전유공자를 위한 참전명예수당 지원",
-      "hook_desc": "국가보훈대상자가 신청해 참전명예수당을 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002011",
-      "source": "local",
-      "title": "공동주택관리지원사업",
-      "organization": "충청남도 금산군 경제산업국 도시건축과",
-      "summary": [
-        "공동주택관리지원사업",
-        "공동주택 관리비용 지원",
-        "충청남도 금산군 경제산업국 "
-      ],
-      "plain_desc": "공동주택 관리비용 지원",
-      "categories": [
-        "주거·임대"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "금산군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002011&wlfareInfoReldBztpCd=02",
-      "contact": "1782",
-      "support_type": "서민금융",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.446605+09:00",
-      "hook_title": "공동주택 관리비 지원받기",
-      "hook_desc": "금산군의 공동주택 거주자들을 위한 관리비용 지원 프로그램입니다."
-    },
-    {
       "id": "local_WLF00000567",
       "source": "local",
       "title": "[시분]기초생활수급자 법정지원금 지원(행려인)",
@@ -26792,48 +25144,6 @@
       "updated_at": "2026-08-07T09:06:11.447042+09:00",
       "hook_title": "행려인 기초생활수급 법정지원금",
       "hook_desc": "집이 없는 분들을 위한 기초생활수급 지원입니다. 문경시에 문의하세요."
-    },
-    {
-      "id": "local_WLF00001977",
-      "source": "local",
-      "title": "저소득 한부모가족 생활안정지원",
-      "organization": "제주특별자치도 제주시 복지위생국 기초생활보장과",
-      "summary": [
-        "저소득 한부모가족 생활안정지원",
-        "한부모·조손",
-        "제주특별자치도 제주시 복지위"
-      ],
-      "plain_desc": "○ 저소득 한부모가족이 건강하고 문화적인 생활을 영위할 수 있도록 내실있는 지원사업을 수행함으로써 ○ 한부모가족의 생활안정 및 자립기반 조성과 복지증진에 기여",
-      "categories": [
-        "교육·훈련",
-        "취업·창업",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "제주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001977&wlfareInfoReldBztpCd=02",
-      "contact": "6946",
-      "support_type": "서민금융, 교육, 일자리",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.447505+09:00",
-      "hook_title": "저소득 한부모가족 생활안정 지원",
-      "hook_desc": "한부모가족이 건강한 생활을 유지할 수 있도록 생활비, 교육, 취업을 지원합니다."
     },
     {
       "id": "local_WLF00001250",
@@ -26997,87 +25307,6 @@
       "updated_at": "2026-08-07T09:06:11.449226+09:00",
       "hook_title": "기초생활보장 수급자, 종량제봉투 구입비 지원받기",
       "hook_desc": "기초생활보장 수급자라면 쓰레기봉투 구입비를 울산 북구에서 지원받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00001834",
-      "source": "local",
-      "title": "다자녀가정 입학준비금(중학생) 지원사업",
-      "organization": "대구광역시 달서구 복지국 가족정책과",
-      "summary": [
-        "다자녀가정 입학준비금(중학생) 지원사",
-        "다자녀",
-        "대구광역시 달서구 복지국 가"
-      ],
-      "plain_desc": "둘째 자녀 이상 가정에 중학생 입학준비금을 지원하여 양육과 교육에 소요되는 경제적 부담을 경감함으로써 출산장려 도모",
-      "categories": [
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "다자녀가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "대구광역시"
-        ],
-        "districts": [
-          "달서구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001834&wlfareInfoReldBztpCd=02",
-      "contact": "14323",
-      "support_type": "서민금융, 교육",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.452674+09:00",
-      "hook_title": "둘째 이상 자녀, 중학 입학금 받으세요",
-      "hook_desc": "둘째 이상 자녀가 중학에 입학할 때 준비금을 지원해 드립니다."
-    },
-    {
-      "id": "local_WLF00002004",
-      "source": "local",
-      "title": "동두천시 초등학생 입학 축하금 지원",
-      "organization": "경기도 동두천시 미래교육진흥원",
-      "summary": [
-        "동두천시 초등학생 입학 축하금 지원",
-        "동두천 관내 거주 초등학생 입학 축하",
-        "경기도 동두천시 미래교육진흥"
-      ],
-      "plain_desc": "동두천 관내 거주 초등학생 입학 축하금 지원",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경기도"
-        ],
-        "districts": [
-          "동두천시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002004&wlfareInfoReldBztpCd=02",
-      "contact": "2426",
-      "support_type": "서민금융, 교육",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:11.452880+09:00",
-      "hook_title": "동두천 초등학생 입학 축하금 받기",
-      "hook_desc": "동두천에 사는 초등학생 입학할 때 축하금을 받을 수 있어요."
     },
     {
       "id": "local_WLF00001316",
@@ -27650,46 +25879,6 @@
       "hook_desc": "기초생활수급자 중 중증장애인이 매달 생활비를 받을 수 있습니다."
     },
     {
-      "id": "local_WLF00002168",
-      "source": "local",
-      "title": "장난감도서관 운영",
-      "organization": "서울특별시 중랑구 생활복지국 보육지원과",
-      "summary": [
-        "장난감도서관 운영",
-        "영유아들에게 다양한 놀잇감을 접할 수",
-        "서울특별시 중랑구 생활복지국"
-      ],
-      "plain_desc": "영유아들에게 다양한 놀잇감을 접할 수 있는 기회를 제공하고 장난감구매에 따른 경제적 부담을 경감시켜 양질의 보육환경을 제공",
-      "categories": [
-        "문화·여가"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "중랑구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002168&wlfareInfoReldBztpCd=02",
-      "contact": "2235",
-      "support_type": "서민금융",
-      "support_cycle": "년",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.011385+09:00",
-      "hook_title": "아이 놀잇감 무료로 빌려 쓰기",
-      "hook_desc": "서울 중랑구 영유아라면 장난감도서관에서 다양한 놀잇감을 무료로 이용할 수 있습니다."
-    },
-    {
       "id": "local_WLF00001479",
       "source": "local",
       "title": "효사랑 지원금",
@@ -27931,47 +26120,6 @@
       "hook_desc": "저소득층 아이들이 민간 병원의 A형간염 백신을 무료로 맞을 수 있습니다."
     },
     {
-      "id": "local_WLF00001970",
-      "source": "local",
-      "title": "예비,신혼부부 및 임부 검사",
-      "organization": "충청남도 공주시 보건소 건강관리과",
-      "summary": [
-        "예비,신혼부부 및 임부 검사",
-        "예비",
-        "충청남도 공주시 보건소 건강"
-      ],
-      "plain_desc": "예비,신혼부부 및 임부의 건강상태를 확인하는 기회를 제공하기 위한 검사비를 지원하여 건강한 출산 도모 및 저출산 극복에 기여하고자 함",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "공주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001970&wlfareInfoReldBztpCd=02",
-      "contact": "3301",
-      "support_type": "임신·출산",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.014409+09:00",
-      "hook_title": "예비·신혼부부·임부 건강검진비 지원",
-      "hook_desc": "예비·신혼부부와 임부가 건강검진을 받을 때 검사비를 지원합니다."
-    },
-    {
       "id": "local_WLF00001605",
       "source": "local",
       "title": "보훈명예수당",
@@ -28178,47 +26326,6 @@
       "hook_desc": "나라를 위해 헌신하신 참전유공자와 그 유족분들을 위한 지원금입니다."
     },
     {
-      "id": "local_WLF00001958",
-      "source": "local",
-      "title": "아토피·천식·비염 예방관리",
-      "organization": "인천광역시 동구 보건소 건강증진과",
-      "summary": [
-        "아토피·천식·비염 예방관리",
-        "알레르기질환 환자 조기 발견",
-        "인천광역시 동구 보건소 건강"
-      ],
-      "plain_desc": "알레르기질환 환자 조기 발견, 적정 치료, 지속 관리를 통한 진행 억제 및 악화 방지",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "인천광역시"
-        ],
-        "districts": [
-          "동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001958&wlfareInfoReldBztpCd=02",
-      "contact": "1750",
-      "support_type": "서민금융",
-      "support_cycle": "년",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.020193+09:00",
-      "hook_title": "아이의 아토피·천식·비염 조기 발견과 관리",
-      "hook_desc": "0~18세 아이들의 알레르기질환을 조기에 찾아 적절히 치료받고 계속 관리할 수 있도록 지원합니다."
-    },
-    {
       "id": "local_WLF00001640",
       "source": "local",
       "title": "어린이집 생애최초 입학준비금 지원",
@@ -28259,46 +26366,6 @@
       "hook_desc": "처음 어린이집에 보내는 부모님을 위해 입학준비금을 군포시에서 지원합니다."
     },
     {
-      "id": "local_WLF00002012",
-      "source": "local",
-      "title": "경북 청년 사랑채움사업",
-      "organization": "경상북도 지방시대정책국 청년정책과",
-      "summary": [
-        "경북 청년 사랑채움사업",
-        "가",
-        "경상북도 지방시대정책국 청년"
-      ],
-      "plain_desc": "가. 미혼 청년근로자의 목돈마련을 통한 결혼 유도 및 출산율 제고 나. 중소·중견기업 청년근로자의 미래 자산형성 지원으로 조기 이직 방지",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "청년(19-34세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002012&wlfareInfoReldBztpCd=02",
-      "contact": "12102",
-      "support_type": "서민금융",
-      "support_cycle": "분기",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.020510+09:00",
-      "hook_title": "경북 청년, 월 최대 30만원 목돈 모으기",
-      "hook_desc": "경상북도의 미혼 청년근로자가 매달 일정액을 모으면 목돈을 마련할 수 있습니다."
-    },
-    {
       "id": "local_WLF00001796",
       "source": "local",
       "title": "어르신 품위유지비 지원사업",
@@ -28337,46 +26404,6 @@
       "updated_at": "2026-08-07T09:06:13.020577+09:00",
       "hook_title": "매달 어르신 품위유지비 받기",
       "hook_desc": "동구 거주 어르신이 동구사랑상품권으로 월정액을 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00001839",
-      "source": "local",
-      "title": "둘째아 이상 임산부 초음파 검사비 지원",
-      "organization": "경상북도 경산시 보건소 건강증진과",
-      "summary": [
-        "둘째아 이상 임산부 초음파 검사비 지",
-        "관내 둘째아 이상 출산산모에게 초음파",
-        "경상북도 경산시 보건소 건강"
-      ],
-      "plain_desc": "관내 둘째아 이상 출산산모에게 초음파 검사비를 지원하여 경제적 부담 경감",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "경산시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001839&wlfareInfoReldBztpCd=02",
-      "contact": "2652",
-      "support_type": "임신·출산, 서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.020630+09:00",
-      "hook_title": "둘째아 이상 임산부 초음파 검사비 지원",
-      "hook_desc": "경산시 거주 둘째아 이상 임산부를 위해 초음파 검사비를 지원해드립니다."
     },
     {
       "id": "local_WLF00001798",
@@ -28420,47 +26447,6 @@
       "hook_desc": "다문화가족 지원 활동을 하는 단체가 인천 중구에서 운영비를 받을 수 있습니다."
     },
     {
-      "id": "local_WLF00001836",
-      "source": "local",
-      "title": "한방난임부부지원사업",
-      "organization": "대구광역시 청년여성교육국 출산보육과",
-      "summary": [
-        "한방난임부부지원사업",
-        "난임부부를 대상으로 한방치료지원으로 ",
-        "대구광역시 청년여성교육국 출"
-      ],
-      "plain_desc": "난임부부를 대상으로 한방치료지원으로 건강한 임신을 유도하여 저출산 극복 및 함께 더불어 살아가는 사회 분위기 조성",
-      "categories": [
-        "의료·건강",
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "청년(19-34세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "대구광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001836&wlfareInfoReldBztpCd=02",
-      "contact": "2575",
-      "support_type": "임신·출산, 신체건강",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.022054+09:00",
-      "hook_title": "난임 부부를 위한 한방치료 지원",
-      "hook_desc": "난임으로 어려움을 겪는 부부에게 한방치료비를 지원해드립니다."
-    },
-    {
       "id": "local_WLF00001776",
       "source": "local",
       "title": "의사상자 지원제도",
@@ -28499,91 +26485,6 @@
       "updated_at": "2026-08-07T09:06:13.022578+09:00",
       "hook_title": "남을 구하다 다친 분들을 위한 지원금",
       "hook_desc": "다른 사람을 구하다 사망하거나 다친 의사상자와 유족이 받을 수 있는 보상과 예우입니다."
-    },
-    {
-      "id": "local_WLF00002005",
-      "source": "local",
-      "title": "노인고용촉진장려금 지원",
-      "organization": "제주특별자치도 서귀포시 복지위생국 노인복지과",
-      "summary": [
-        "노인고용촉진장려금 지원",
-        "○ 노인의 능력과 적성에 맞는 사회적",
-        "제주특별자치도 서귀포시 복지"
-      ],
-      "plain_desc": "○ 노인의 능력과 적성에 맞는 사회적 일자리 창출을 통한 사회참여 유도 ○ 노인인력 활용에 대한 사회적 인식개선 및 민간참여 도모 ○ 노인을 지속적으로 고용하는 사업체에 대하여 장려금을 지원함으로써 사업체의 적극 참여 유도",
-      "categories": [
-        "취업·창업",
-        "노인돌봄"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "서귀포시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002005&wlfareInfoReldBztpCd=02",
-      "contact": "10360",
-      "support_type": "일자리, 서민금융",
-      "support_cycle": "분기",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.022715+09:00",
-      "hook_title": "노인 고용하는 사업체, 장려금 받으세요",
-      "hook_desc": "어르신을 지속적으로 고용한 사업체가 장려금을 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00001848",
-      "source": "local",
-      "title": "사회복지신문 구독 지원",
-      "organization": "강원특별자치도 복지보건국 복지정책과",
-      "summary": [
-        "사회복지신문 구독 지원",
-        "사회복지시설·기관",
-        "강원특별자치도 복지보건국 복"
-      ],
-      "plain_desc": "사회복지시설·기관, 사회복지분야 우수 자원봉사자 등에게 사회복지관련 시책 등 각종 정보를 제공함으로써 자원봉사 활성화에 기여하고자 함",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "강원특별자치도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001848&wlfareInfoReldBztpCd=02",
-      "contact": "1699",
-      "support_type": "",
-      "support_cycle": "년",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.022878+09:00",
-      "hook_title": "사회복지시설·자원봉사자에게 무료로 신문 제공",
-      "hook_desc": "사회복지관련 정보를 정기적으로 받을 수 있는 구독 지원 프로그램입니다."
     },
     {
       "id": "local_WLF00001434",
@@ -28710,47 +26611,6 @@
       "hook_desc": "호국보훈의 달을 맞아 국가유공자분들께 위문금을 드립니다."
     },
     {
-      "id": "local_WLF00002010",
-      "source": "local",
-      "title": "저소득주민건강보험료지원",
-      "organization": "충청남도 논산시 행정복지국 복지정책과",
-      "summary": [
-        "저소득주민건강보험료지원",
-        "한부모·조손",
-        "충청남도 논산시 행정복지국 "
-      ],
-      "plain_desc": "「국민기초생활 보장법」상의 수급자가 아닌 노인 및 장애인 세대, 한부모가족 등으로 인하여 생활에 어려움을 겪고 있는 저소득 주민에게 국민건강보험료 및 장기요양보험료를 지원함으로써 시민의 건강증진과 사회복지 향상을 도모하기 위한 사업입니다.",
-      "categories": [
-        "의료·건강",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "기초생활수급자"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "논산시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002010&wlfareInfoReldBztpCd=02",
-      "contact": "1759",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.023791+09:00",
-      "hook_title": "저소득 어르신·장애인, 건강보험료 지원받기",
-      "hook_desc": "기초생활 수급자가 아닌 저소득 가구의 건강보험료를 논산시에서 대신 내드립니다."
-    },
-    {
       "id": "local_WLF00001607",
       "source": "local",
       "title": "보훈가족 등 위문사업",
@@ -28871,89 +26731,6 @@
       "hook_desc": "경기도 군포시에서 어린이의 건강한 성장을 위한 행사를 운영합니다."
     },
     {
-      "id": "local_WLF00001837",
-      "source": "local",
-      "title": "노인 성인용보행기 지원사업",
-      "organization": "경기도 김포시 복지교육국 노인장애인과",
-      "summary": [
-        "노인 성인용보행기 지원사업",
-        "저소득",
-        "경기도 김포시 복지교육국 노"
-      ],
-      "plain_desc": "김포시에 거주하는 보행이 어려운 어르신들에게 보행기를 지원을 통하여 보행 불편 해소와 이동편의 증진을 도모, 어르신의 삶의 질 향상",
-      "categories": [
-        "의료·건강",
-        "노인돌봄",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경기도"
-        ],
-        "districts": [
-          "김포시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001837&wlfareInfoReldBztpCd=02",
-      "contact": "3150",
-      "support_type": "신체건강, 서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.027278+09:00",
-      "hook_title": "보행이 어려운 어르신, 보행기 무료 지원",
-      "hook_desc": "김포시에 사시는 보행 불편한 어르신들이 보행기를 받아 안전하게 다닐 수 있도록 지원합니다."
-    },
-    {
-      "id": "local_WLF00001968",
-      "source": "local",
-      "title": "하나원 수료 최초 정착 탈북민 생활안정 및 적응을 위한 지역상품권 지급",
-      "organization": "경기도 성남시 행정기획조정실 자치행정과",
-      "summary": [
-        "하나원 수료 최초 정착 탈북민 생활안",
-        "다문화·탈북민",
-        "경기도 성남시 행정기획조정실"
-      ],
-      "plain_desc": "하나원 수료 후 최초 정착 탈북민 생활안정 및 사회적응을 위한 지역상품권 지급",
-      "categories": [
-        "문화·여가"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "다자녀가구",
-        "다문화가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경기도"
-        ],
-        "districts": [
-          "성남시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001968&wlfareInfoReldBztpCd=02",
-      "contact": "1437",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.027333+09:00",
-      "hook_title": "탈북민 정착 지원, 지역상품권 받기",
-      "hook_desc": "하나원 수료 후 처음 정착하는 탈북민을 위해 지역상품권을 지급합니다."
-    },
-    {
       "id": "local_WLF00000960",
       "source": "local",
       "title": "가스안전장치(타이머콕) 보급 지원사업",
@@ -28994,46 +26771,6 @@
       "updated_at": "2026-08-07T09:06:13.028288+09:00",
       "hook_title": "65세 이상 독거노인, 가스안전장치 무료 설치",
       "hook_desc": "가스사고 위험이 높은 어르신과 장애인을 위해 안전장치를 무료로 설치해드립니다."
-    },
-    {
-      "id": "local_WLF00001845",
-      "source": "local",
-      "title": "독립유공자·유족 의료비 지원",
-      "organization": "강원도 복지국 복지정책과",
-      "summary": [
-        "독립유공자·유족 의료비 지원",
-        "보훈대상자",
-        "강원도 복지국 복지정책과"
-      ],
-      "plain_desc": "독립유공자 및 유족들에게 의료비를 지원함으로써 자긍심 고취 및 생활안정기여",
-      "categories": [
-        "의료·건강"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "강원특별자치도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001845&wlfareInfoReldBztpCd=02",
-      "contact": "1960",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.028439+09:00",
-      "hook_title": "독립유공자·유족 의료비 지원",
-      "hook_desc": "독립유공자와 유족분들이 의료비 부담을 줄일 수 있도록 지원해드립니다."
     },
     {
       "id": "local_WLF00000918",
@@ -29293,46 +27030,6 @@
       "hook_desc": "저소득 가정이 건강보험료를 낼 수 있도록 경기도 양평군에서 지원해줍니다."
     },
     {
-      "id": "local_WLF00001949",
-      "source": "local",
-      "title": "노숙인 보호 및 지원(응급진료비, 귀향여비 등)",
-      "organization": "경기도 군포시 복지국 복지정책과",
-      "summary": [
-        "노숙인 보호 및 지원(응급진료비, 귀",
-        "노숙인 및 행려자 보호 및 복지 증진",
-        "경기도 군포시 복지국 복지정"
-      ],
-      "plain_desc": "노숙인 및 행려자 보호 및 복지 증진",
-      "categories": [
-        "의료·건강"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경기도"
-        ],
-        "districts": [
-          "군포시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001949&wlfareInfoReldBztpCd=02",
-      "contact": "3438",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:13.033046+09:00",
-      "hook_title": "노숙인·행려자 응급진료비, 귀향여비 지원",
-      "hook_desc": "어려운 형편의 노숙인과 행려자분께 응급진료비와 귀향여비를 지원하고 있습니다."
-    },
-    {
       "id": "local_WLF00000589",
       "source": "local",
       "title": "중·고등학교 신입생 교복비 지원사업",
@@ -29454,46 +27151,6 @@
       "updated_at": "2026-08-07T09:06:13.034172+09:00",
       "hook_title": "국가유공자와 유족을 위한 생활비 지원",
       "hook_desc": "나라를 위해 헌신한 국가유공자와 그 가족이 받을 수 있는 예우와 지원을 안내합니다."
-    },
-    {
-      "id": "local_WLF00001983",
-      "source": "local",
-      "title": "부산청년 일하는 기쁨카드 지원사업",
-      "organization": "부산광역시 청년산학국 청년정책과",
-      "summary": [
-        "부산청년 일하는 기쁨카드 지원사업",
-        "중소기업에 근무하는 청년근로자의 문화",
-        "부산광역시 청년산학국 청년정"
-      ],
-      "plain_desc": "중소기업에 근무하는 청년근로자의 문화여가, 자기계발, 건강관리, 생활지원 등 복지 지원으로 장기재직 유도",
-      "categories": [
-        "취업·창업"
-      ],
-      "age_groups": [
-        "청년(19-34세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "부산광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001983&wlfareInfoReldBztpCd=02",
-      "contact": "7861",
-      "support_type": "일자리",
-      "support_cycle": "반기",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:14.834191+09:00",
-      "hook_title": "부산 중소기업 청년에게 월 10만원 지원",
-      "hook_desc": "부산 중소기업에서 일하는 19~34세 청년이 문화생활, 공부, 건강관리 비용으로 쓸 수 있어요."
     },
     {
       "id": "local_WLF00001629",
@@ -29703,47 +27360,6 @@
       "hook_desc": "신생아 출산 가정에 산모와 아기 건강관리 비용을 지원해드립니다."
     },
     {
-      "id": "local_WLF00002017",
-      "source": "local",
-      "title": "논산맘 산모사랑꾸러미 지원",
-      "organization": "충청남도 논산시 보건소 건강증진과",
-      "summary": [
-        "논산맘 산모사랑꾸러미 지원",
-        "인고의 노력으로 출산한 가정에 건강한",
-        "충청남도 논산시 보건소 건강"
-      ],
-      "plain_desc": "인고의 노력으로 출산한 가정에 건강한 회복을 위해 소고기와 미역 지원",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "청년(19-34세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "논산시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002017&wlfareInfoReldBztpCd=02",
-      "contact": "2933",
-      "support_type": "임신·출산",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:14.835568+09:00",
-      "hook_title": "출산한 산모에게 소고기·미역 꾸러미 지원",
-      "hook_desc": "논산시에서 출산 가정의 건강한 회복을 위해 영양식을 지원해드립니다."
-    },
-    {
       "id": "local_WLF00000562",
       "source": "local",
       "title": "백내장 의료비 지원사업",
@@ -29824,46 +27440,6 @@
       "hook_desc": "참전유공자가 사망했을 때 유족에게 위로금을 드립니다."
     },
     {
-      "id": "local_WLF00002169",
-      "source": "local",
-      "title": "임신축하용품(마더박스) 지원",
-      "organization": "전북특별자치도 부안군 보건소 건강증진과",
-      "summary": [
-        "임신축하용품(마더박스) 지원",
-        "임신",
-        "전북특별자치도 부안군 보건소"
-      ],
-      "plain_desc": "임신, 출산자에게 신생아에 필요한 물품을 지원함으로써 경제적 부담을 경감하고 임신, 출산을 축하하는 분위기 조성",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "전북특별자치도"
-        ],
-        "districts": [
-          "부안군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002169&wlfareInfoReldBztpCd=02",
-      "contact": "2275",
-      "support_type": "임신·출산, 입양·위탁",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:14.836273+09:00",
-      "hook_title": "임신·출산 축하물품 받기",
-      "hook_desc": "부안군 임신 출산 예정자에게 신생아 필요물품을 무료로 지원합니다."
-    },
-    {
       "id": "local_WLF00000954",
       "source": "local",
       "title": "노인의치(틀니)사업",
@@ -29903,50 +27479,6 @@
       "updated_at": "2026-08-07T09:06:14.836823+09:00",
       "hook_title": "저소득 어르신 틀니 지원",
       "hook_desc": "저소득층 노인이 틀니 시술을 받을 수 있도록 비용을 지원합니다."
-    },
-    {
-      "id": "local_WLF00001965",
-      "source": "local",
-      "title": "장애인활동지원제도 추가지원사업",
-      "organization": "전라북도 복지여성보건국 장애인복지과",
-      "summary": [
-        "장애인활동지원제도 추가지원사업",
-        "장애인",
-        "전라북도 복지여성보건국 장애"
-      ],
-      "plain_desc": "국비지원 장애인활동지원사업만으로는 부족한 중증장애인에게 도비 추가지원으로 상시 돌봄지원체계 구축 및 장애인 자립생활지원과 중증장애인 가족의 부담을 경감시키고자 함",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "장애인지원"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "전북특별자치도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001965&wlfareInfoReldBztpCd=02",
-      "contact": "2886",
-      "support_type": "",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:14.837098+09:00",
-      "hook_title": "중증장애인 활동지원 추가비용 지원",
-      "hook_desc": "국비만으로 부족한 중증장애인에게 도비로 추가 돌봄비를 지원합니다."
     },
     {
       "id": "local_WLF00000422",
@@ -30560,46 +28092,6 @@
       "updated_at": "2026-08-07T09:06:14.857200+09:00",
       "hook_title": "난임 한의약 치료비 지원받기",
       "hook_desc": "난임으로 힘들어하는 부부를 위해 한의약 치료비의 경제적 부담을 덜어드립니다."
-    },
-    {
-      "id": "local_WLF00002022",
-      "source": "local",
-      "title": "출산축하금",
-      "organization": "경상북도 안동시 평생복지국 인구정책과",
-      "summary": [
-        "출산축하금",
-        "출산을 장려하고 신생아의 탄생을 축하",
-        "경상북도 안동시 평생복지국 "
-      ],
-      "plain_desc": "출산을 장려하고 신생아의 탄생을 축하하기 위하여 지원사업",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "안동시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002022&wlfareInfoReldBztpCd=02",
-      "contact": "3324",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:14.857851+09:00",
-      "hook_title": "신생아 탄생을 축하하는 출산축하금",
-      "hook_desc": "안동시에서 출산한 가정에 축하금을 지원합니다."
     },
     {
       "id": "local_WLF00000017",
@@ -32278,47 +29770,6 @@
       "hook_desc": "학교를 그만둔 저소득층과 자녀에게 공부비를 지원하고 합격 시 자립금을 드립니다."
     },
     {
-      "id": "local_WLF00002146",
-      "source": "local",
-      "title": "장애인 휠체어 등 수리지원 사업",
-      "organization": "경상북도 구미시 사회복지국 장애인복지과",
-      "summary": [
-        "장애인 휠체어 등 수리지원 사업",
-        "저소득",
-        "경상북도 구미시 사회복지국 "
-      ],
-      "plain_desc": "장애인의 경제적 부담을 경감시키고 원활한 이동권보장을 위한 휠체어 등 수리비지원 대금을 지원",
-      "categories": [
-        "장애인지원",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "구미시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002146&wlfareInfoReldBztpCd=02",
-      "contact": "2326",
-      "support_type": "",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:16.570538+09:00",
-      "hook_title": "휠체어 수리비 지원받기",
-      "hook_desc": "장애인이 휠체어 수리비를 지원받아 이동권을 보장받을 수 있습니다."
-    },
-    {
       "id": "local_WLF00000179",
       "source": "local",
       "title": "어린이날 위문",
@@ -32854,47 +30305,6 @@
       "hook_desc": "다자녀 가정 아이들이 지역 체험시설을 이용할 때 비용을 지원해드립니다."
     },
     {
-      "id": "local_WLF00001842",
-      "source": "local",
-      "title": "저소득 장애인 무료급식 지원 사업",
-      "organization": "서울특별시 동대문구 주민복지국 장애인복지과",
-      "summary": [
-        "저소득 장애인 무료급식 지원 사업",
-        "저소득",
-        "서울특별시 동대문구 주민복지"
-      ],
-      "plain_desc": "결식 우려가 있는 저소득 장애인을 대상으로 식사지원을 함으로써 장애인의 건강 증진 및 재활 의욕을 높임",
-      "categories": [
-        "장애인지원",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "동대문구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001842&wlfareInfoReldBztpCd=02",
-      "contact": "1628",
-      "support_type": "안전·위기",
-      "support_cycle": "주",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:16.585431+09:00",
-      "hook_title": "저소득 장애인을 위한 무료 끼니 지원",
-      "hook_desc": "생활이 어려운 장애인분이 끼니 걱정 없이 건강한 생활을 할 수 있도록 식사를 무료로 지원합니다."
-    },
-    {
       "id": "local_WLF00001775",
       "source": "local",
       "title": "산모·신생아 건강관리 지원 확대(본인부담금 지원)",
@@ -33016,46 +30426,6 @@
       "hook_desc": "6.25전쟁에 참전했던 분들을 위한 명예수당을 받을 수 있습니다."
     },
     {
-      "id": "local_WLF00002161",
-      "source": "local",
-      "title": "현역병 문화체육활동지원",
-      "organization": "서울특별시 성동구 복지국 아동청년과",
-      "summary": [
-        "현역병 문화체육활동지원",
-        "성동구 거주 현역병을 대상으로 문화체",
-        "서울특별시 성동구 복지국 아"
-      ],
-      "plain_desc": "성동구 거주 현역병을 대상으로 문화체육활동비를 지원하여 휴가기간 중 재충전의 기회를 제공함으로써 현역병의 사기진작을 도모하여 병역의무이행을 지원하고자 함",
-      "categories": [
-        "문화·여가"
-      ],
-      "age_groups": [
-        "청년(19-34세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "성동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002161&wlfareInfoReldBztpCd=02",
-      "contact": "2074",
-      "support_type": "서민금융",
-      "support_cycle": "년",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:16.586672+09:00",
-      "hook_title": "성동구 현역병, 휴가 때 문화생활비 받기",
-      "hook_desc": "성동구에 사는 현역병이 휴가 중 문화·체육활동에 쓸 수 있는 지원금을 받을 수 있어요."
-    },
-    {
       "id": "local_WLF00000753",
       "source": "local",
       "title": "저소득주민 명절위문금 지급",
@@ -33175,92 +30545,6 @@
       "updated_at": "2026-08-07T09:06:16.587629+09:00",
       "hook_title": "기초수급 어르신, 생일에 축하금 받으세요",
       "hook_desc": "만 65세 이상 기초생활수급자라면 생일마다 축하금을 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00001847",
-      "source": "local",
-      "title": "보호아동 생활안정 지원",
-      "organization": "강원특별자치도 복지보건국 복지정책과",
-      "summary": [
-        "보호아동 생활안정 지원",
-        "한부모·조손",
-        "강원특별자치도 복지보건국 복"
-      ],
-      "plain_desc": "보호아동의 권리 및 복지증진과 대학교 진학한 보호아동의 학업포기방지와 보호종결 후 독립하여 생활할 수 있는 여건조성으로 건전한 사회인 육성",
-      "categories": [
-        "주거·임대",
-        "임신·출산·육아",
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)",
-        "청년(19-34세)"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "강원특별자치도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001847&wlfareInfoReldBztpCd=02",
-      "contact": "2547",
-      "support_type": "보호·돌봄, 입양·위탁, 주거, 서민금융, 교육",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:16.587731+09:00",
-      "hook_title": "보호아동 대학진학·자립 지원",
-      "hook_desc": "보호아동과 보호종결 청년의 주거, 교육, 생활안정을 돕습니다."
-    },
-    {
-      "id": "local_WLF00002142",
-      "source": "local",
-      "title": "다문화가족 자녀입학금 지원",
-      "organization": "충청남도 예산군 행정복지국 가족지원과",
-      "summary": [
-        "다문화가족 자녀입학금 지원",
-        "다문화·탈북민",
-        "충청남도 예산군 행정복지국 "
-      ],
-      "plain_desc": "다문화가족 자녀 입학금 지원하여 안정적인 가족생활을 영위하고 삶의 질 향상과 우리사회에 더불어 살아갈 수 있는 여건을 조성",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "문화·여가"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "다자녀가구",
-        "다문화가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "예산군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002142&wlfareInfoReldBztpCd=02",
-      "contact": "2153",
-      "support_type": "서민금융, 교육",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:16.587889+09:00",
-      "hook_title": "다문화가족 자녀 입학금 지원",
-      "hook_desc": "다문화가족 자녀의 입학금을 지원해 안정적인 가족생활과 교육 기회를 돕습니다."
     },
     {
       "id": "local_WLF00001655",
@@ -33593,134 +30877,6 @@
       "hook_desc": "노숙 위기에 처한 분들이 고향으로 돌아갈 때 필요한 여비를 지원합니다."
     },
     {
-      "id": "local_WLF00002158",
-      "source": "local",
-      "title": "저소득주민 국민건강보험료 지원",
-      "organization": "서울특별시 성동구 복지국 기초복지과",
-      "summary": [
-        "저소득주민 국민건강보험료 지원",
-        "장애인",
-        "서울특별시 성동구 복지국 기"
-      ],
-      "plain_desc": "의료 사각지대에 놓여 있는 저소득 노인 및 장애인에게 건강보험료 등을 지원함으로써 실질적인 복지혜택을 제공하고 더불어 사는 사회분위기 조성",
-      "categories": [
-        "의료·건강",
-        "장애인지원",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "성동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002158&wlfareInfoReldBztpCd=02",
-      "contact": "1980",
-      "support_type": "",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.374063+09:00",
-      "hook_title": "저소득 노인·장애인 건강보험료 지원",
-      "hook_desc": "의료비 부담이 큰 저소득 노인과 장애인의 건강보험료를 지원받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002159",
-      "source": "local",
-      "title": "저소득주민 명절 위문 (기초수급자)",
-      "organization": "서울특별시 성동구 복지국 기초복지과",
-      "summary": [
-        "저소득주민 명절 위문 (기초수급자)",
-        "저소득",
-        "서울특별시 성동구 복지국 기"
-      ],
-      "plain_desc": "민족 고유의 명절을 맞이하여 기초생활보장수급자 세대에게 명절위문금을 전달하여 훈훈한 명절을 보낼 수 있도록 지원하고자 함",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "장애인지원",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "기초생활수급자"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "성동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002159&wlfareInfoReldBztpCd=02",
-      "contact": "2187",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.374141+09:00",
-      "hook_title": "명절에 기초수급자 가정에 위문금 지원",
-      "hook_desc": "기초생활보장수급자 세대를 대상으로 명절 위문금을 전달해드립니다."
-    },
-    {
-      "id": "local_WLF00002160",
-      "source": "local",
-      "title": "출생축하금지원사업(셋째아 이상)",
-      "organization": "서울특별시 성동구 복지국 성평등가족과",
-      "summary": [
-        "출생축하금지원사업(셋째아 이상)",
-        "다자녀",
-        "서울특별시 성동구 복지국 성"
-      ],
-      "plain_desc": "출산율 저하와 인구노령화 등 사회문제에 적극 대처하고 출산장려 분위기 조성을 위하여 영아 출산가정에 대한 출생축하금을 지원",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "영유아(0-6세)"
-      ],
-      "household_types": [
-        "다자녀가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "성동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002160&wlfareInfoReldBztpCd=02",
-      "contact": "2874",
-      "support_type": "서민금융, 입양·위탁",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.374212+09:00",
-      "hook_title": "셋째 아이 출산하면 축하금 받으세요",
-      "hook_desc": "셋째 아이 이상을 낳은 가정에서 출생축하금을 지원받을 수 있습니다."
-    },
-    {
       "id": "local_WLF00000020",
       "source": "local",
       "title": "신혼부부 및 청년 주택자금 대출이자 지원 사업",
@@ -33759,46 +30915,6 @@
       "updated_at": "2026-08-07T09:06:18.374590+09:00",
       "hook_title": "신혼부부·청년 대출이자 지원받기",
       "hook_desc": "주택자금 대출받은 신혼부부·청년(19-34세)의 이자를 정읍시가 일부 지원합니다."
-    },
-    {
-      "id": "local_WLF00002015",
-      "source": "local",
-      "title": "의왕시 화장장려금 지원",
-      "organization": "경기도 의왕시 복지문화국 노인장애인과",
-      "summary": [
-        "의왕시 화장장려금 지원",
-        "화장을 장려하여 장례문화를 개선하고 ",
-        "경기도 의왕시 복지문화국 노"
-      ],
-      "plain_desc": "화장을 장려하여 장례문화를 개선하고 국토훼손을 방지하기 위함",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경기도"
-        ],
-        "districts": [
-          "의왕시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002015&wlfareInfoReldBztpCd=02",
-      "contact": "2837",
-      "support_type": "서민금융, 안전·위기",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.375848+09:00",
-      "hook_title": "의왕시 화장장려금 지원",
-      "hook_desc": "의왕시 주민이 화장을 선택할 때 지원금을 받을 수 있습니다."
     },
     {
       "id": "local_WLF00000582",
@@ -34003,46 +31119,6 @@
       "hook_desc": "70세 이상 노인이 농어촌 버스를 더 쉽고 저렴하게 이용할 수 있습니다."
     },
     {
-      "id": "local_WLF00002000",
-      "source": "local",
-      "title": "준법정신 실천 우수학교 육성지원",
-      "organization": "충청남도 부여군 행정복지국 가족행복과",
-      "summary": [
-        "준법정신 실천 우수학교 육성지원",
-        "법무부 청소년범죄예방위원 부여지구 주",
-        "충청남도 부여군 행정복지국 "
-      ],
-      "plain_desc": "법무부 청소년범죄예방위원 부여지구 주관으로 준법정신 및 학교폭력 근절 노력의 정도등을 고려하여 심사 후 선정",
-      "categories": [
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "부여군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002000&wlfareInfoReldBztpCd=02",
-      "contact": "1336",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.381728+09:00",
-      "hook_title": "학교폭력 예방에 힘쓰는 학교에 지원금",
-      "hook_desc": "준법정신과 학교폭력 근절 활동이 우수한 학교를 선정해 지원합니다."
-    },
-    {
       "id": "local_WLF00001623",
       "source": "local",
       "title": "평택시 다자녀가정 양육지원금 지급",
@@ -34122,47 +31198,6 @@
       "updated_at": "2026-08-07T09:06:18.382314+09:00",
       "hook_title": "사립유치원 아이 1명당 월 5만원 지원",
       "hook_desc": "통영시 사립유치원에 다니는 만3~5세 아이가 있으면 매달 5만원을 받을 수 있어요."
-    },
-    {
-      "id": "local_WLF00001956",
-      "source": "local",
-      "title": "임산부를 위한 마더박스 (출산축하용품) 지원",
-      "organization": "경상남도 통영시 보건소 건강증진과",
-      "summary": [
-        "임산부를 위한 마더박스 (출산축하용품",
-        "저 출산을 극복하고 출산을 장려하여 ",
-        "경상남도 통영시 보건소 건강"
-      ],
-      "plain_desc": "저 출산을 극복하고 출산을 장려하여 아이의 출생을 함께 축하하는 마더박스 지원을 통하여 출산 친화적인 사회 분위기 조성에 앞장서고자 함.",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상남도"
-        ],
-        "districts": [
-          "통영시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001956&wlfareInfoReldBztpCd=02",
-      "contact": "4075",
-      "support_type": "임신·출산",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.382473+09:00",
-      "hook_title": "출산 축하 물품 마더박스 받으세요",
-      "hook_desc": "통영시에서 출산을 축하하는 물품 꾸러미를 지원해드립니다."
     },
     {
       "id": "local_WLF00000557",
@@ -34375,49 +31410,6 @@
       "hook_desc": "아동부터 중장년까지 대상별 예방교육을 받고 안전한 지역사회를 함께 만들어요."
     },
     {
-      "id": "local_WLF00001998",
-      "source": "local",
-      "title": "결혼이민자 방문 한국어 교육",
-      "organization": "충청남도 보령시 행정지원국 가족지원과",
-      "summary": [
-        "결혼이민자 방문 한국어 교육",
-        "다문화·탈북민",
-        "충청남도 보령시 행정지원국 "
-      ],
-      "plain_desc": "가족센터 방문이 어려운 결혼이민자 가정에 찾아가는 한국어 교육 서비스 제공",
-      "categories": [
-        "교육·훈련",
-        "문화·여가"
-      ],
-      "age_groups": [
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "다자녀가구",
-        "다문화가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "보령시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001998&wlfareInfoReldBztpCd=02",
-      "contact": "1924",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.385360+09:00",
-      "hook_title": "집에서 배우는 결혼이민자 한국어 교육",
-      "hook_desc": "가정 방문으로 한국어를 배울 수 있는 무료 교육 서비스입니다."
-    },
-    {
       "id": "local_WLF00000767",
       "source": "local",
       "title": "한부모가족 명절 격려금 지급",
@@ -34542,48 +31534,6 @@
       "updated_at": "2026-08-07T09:06:18.387330+09:00",
       "hook_title": "신장장애인 투석 의료비 지원",
       "hook_desc": "투석으로 드는 의료비를 지원받아 경제적 부담을 줄일 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002006",
-      "source": "local",
-      "title": "백내장수술비지원사업(보건소사업)",
-      "organization": "제주특별자치도 서귀포시 서귀포보건소",
-      "summary": [
-        "백내장수술비지원사업(보건소사업)",
-        "저소득",
-        "제주특별자치도 서귀포시 서귀"
-      ],
-      "plain_desc": "만 65세 이상 노인의 백내장 수술비를 지원하여 의료비 부담 경감에 기여 - 대상: 만65세 이상 노인중(기초연금수급자, 기초생활수급자, 등록장애인, 국가유공자(본인)) - 지원금액: 1인당 연1회 1안구 120천원이내(본인부담금)",
-      "categories": [
-        "의료·건강",
-        "장애인지원",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "1인가구"
-      ],
-      "income_levels": [
-        "기초생활수급자"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "서귀포시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002006&wlfareInfoReldBztpCd=02",
-      "contact": "118824",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.388203+09:00",
-      "hook_title": "65세 이상 백내장수술비 최대 120만원 지원",
-      "hook_desc": "기초연금·생활보조금 수급자, 장애인이라면 1년에 한 번 안구당 수술비를 받을 수 있습니다."
     },
     {
       "id": "local_WLF00000731",
@@ -34834,87 +31784,6 @@
       "hook_desc": "난방비, 교재비, 이사비 등 필요한 비용을 지원받을 수 있습니다."
     },
     {
-      "id": "local_WLF00002025",
-      "source": "local",
-      "title": "아동급식지원",
-      "organization": "제주특별자치도 서귀포시 복지위생국 여성가족과",
-      "summary": [
-        "아동급식지원",
-        "저소득가정 아동들이 건강하고 행복하게",
-        "제주특별자치도 서귀포시 복지"
-      ],
-      "plain_desc": "저소득가정 아동들이 건강하고 행복하게 자라날 수 있도록 지역실정과 아동의 가정환경 및 욕구에 맞는 급식을 효율적으로 제공함",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "서귀포시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002025&wlfareInfoReldBztpCd=02",
-      "contact": "4501",
-      "support_type": "안전·위기",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.389144+09:00",
-      "hook_title": "저소득 아동에게 끼니 지원",
-      "hook_desc": "7-18세 저소득 아이들이 학기 중·방학 중 끼니를 챙길 수 있도록 지원합니다."
-    },
-    {
-      "id": "local_WLF00001953",
-      "source": "local",
-      "title": "중증장애인 의료비 지원",
-      "organization": "제주특별자치도 제주시 복지위생국 장애인복지과",
-      "summary": [
-        "중증장애인 의료비 지원",
-        "장애인",
-        "제주특별자치도 제주시 복지위"
-      ],
-      "plain_desc": "ㅇ 장애로 인하여 의료비 지출이 높은 중증장애인의 의료비를 지원함으로써 장애인과 그 가족의 정신적 고통과 경제적 부담을 경감 ㅇ 경제적 조건 없이 의료비를 지원하여 중증 장애인의 소외감 해소",
-      "categories": [
-        "의료·건강",
-        "장애인지원"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "제주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001953&wlfareInfoReldBztpCd=02",
-      "contact": "10643",
-      "support_type": "서민금융, 입양·위탁",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.389544+09:00",
-      "hook_title": "중증장애인 의료비 지원",
-      "hook_desc": "중증장애인이라면 경제 상황과 상관없이 의료비를 지원받을 수 있습니다."
-    },
-    {
       "id": "local_WLF00001786",
       "source": "local",
       "title": "장애인 자동차운전면허 취득교육비 지원",
@@ -35044,46 +31913,6 @@
       "updated_at": "2026-08-07T09:06:18.391051+09:00",
       "hook_title": "저소득층 건강보험료 지원",
       "hook_desc": "일정 소득 기준 이하라면 건강보험료를 지원받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00002162",
-      "source": "local",
-      "title": "국가보훈대상자 예우 및 공훈선양",
-      "organization": "서울특별시 광진구 복지국 복지정책과",
-      "summary": [
-        "국가보훈대상자 예우 및 공훈선양",
-        "보훈대상자",
-        "서울특별시 광진구 복지국 복"
-      ],
-      "plain_desc": "광진구 거주 국가 보훈대상자를 격려하고 지원하기 위한 사업",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "광진구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002162&wlfareInfoReldBztpCd=02",
-      "contact": "1701",
-      "support_type": "서민금융",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.391268+09:00",
-      "hook_title": "광진구 국가보훈대상자 지원금",
-      "hook_desc": "광진구에 사는 국가보훈대상자분께 생활 지원금을 드립니다."
     },
     {
       "id": "local_WLF00000356",
@@ -35557,47 +32386,6 @@
       "hook_desc": "고창군에서 분만산부인과 이용 시 출산 비용을 지원해드립니다."
     },
     {
-      "id": "local_WLF00002165",
-      "source": "local",
-      "title": "차상위계층 등 건강보험료지원",
-      "organization": "전북특별자치도 고창군 자치행정국 사회복지과",
-      "summary": [
-        "차상위계층 등 건강보험료지원",
-        "저소득",
-        "전북특별자치도 고창군 자치행"
-      ],
-      "plain_desc": "군민의 삶의 질 향상",
-      "categories": [
-        "의료·건강",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "전북특별자치도"
-        ],
-        "districts": [
-          "고창군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002165&wlfareInfoReldBztpCd=02",
-      "contact": "3903",
-      "support_type": "",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.398526+09:00",
-      "hook_title": "차상위계층 건강보험료 지원받기",
-      "hook_desc": "차상위계층이라면 건강보험료 일부를 지원받을 수 있습니다."
-    },
-    {
       "id": "local_WLF00000916",
       "source": "local",
       "title": "김포청년 내일옷장(면접정장 무료대여)사업",
@@ -35920,47 +32708,6 @@
       "hook_desc": "시각장애인이 녹음된 소리신문을 구독료 걱정 없이 받아볼 수 있습니다."
     },
     {
-      "id": "local_WLF00002138",
-      "source": "local",
-      "title": "공공근로사업",
-      "organization": "경기도 구리시 경제재정국 일자리경제과",
-      "summary": [
-        "공공근로사업",
-        "민간시장으로의 진입이 어려운 취약계층",
-        "경기도 구리시 경제재정국 일"
-      ],
-      "plain_desc": "민간시장으로의 진입이 어려운 취약계층에게 공공 일자리를 제공하여 서민생활 안정화 및 지역 경제 활성화",
-      "categories": [
-        "취업·창업"
-      ],
-      "age_groups": [
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경기도"
-        ],
-        "districts": [
-          "구리시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002138&wlfareInfoReldBztpCd=02",
-      "contact": "3186",
-      "support_type": "서민금융, 일자리",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:18.402219+09:00",
-      "hook_title": "일자리 찾기 어려운 당신을 위한 공공 일자리",
-      "hook_desc": "19세~64세 취약계층에게 공공 일자리를 제공해 안정적인 소득을 만들 수 있도록 지원합니다."
-    },
-    {
       "id": "local_WLF00000891",
       "source": "local",
       "title": "사망 참전유공자 배우자 복지수당",
@@ -36245,46 +32992,6 @@
       "updated_at": "2026-08-07T09:06:20.444680+09:00",
       "hook_title": "가정위탁 아이들의 건강한 성장을 지원합니다",
       "hook_desc": "위탁가정에서 자라는 아이들이 필요한 지원을 받을 수 있도록 홍천군에서 돕고 있습니다."
-    },
-    {
-      "id": "local_WLF00001982",
-      "source": "local",
-      "title": "행려자구호 및 무연고자 관리",
-      "organization": "강원특별자치도 영월군 주민복지과",
-      "summary": [
-        "행려자구호 및 무연고자 관리",
-        "행려자에 대한 숙박 여비를 지급하여 ",
-        "강원특별자치도 영월군 주민복"
-      ],
-      "plain_desc": "행려자에 대한 숙박 여비를 지급하여 노숙을 방지하고 안전한 귀향을 도모하고자 함 관내 발생한 무연고 사망자 사체를 처리 및 연고자 찾을 수 있도록 절차 시행",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "강원특별자치도"
-        ],
-        "districts": [
-          "영월군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001982&wlfareInfoReldBztpCd=02",
-      "contact": "1296",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:20.444755+09:00",
-      "hook_title": "노숙인 숙박비 지원, 안전한 귀향 도움",
-      "hook_desc": "집이 없는 분들의 숙박비를 지원하고 고향으로 돌아갈 수 있도록 돕습니다."
     },
     {
       "id": "local_WLF00001262",
@@ -36617,50 +33324,6 @@
       "updated_at": "2026-08-07T09:06:20.451064+09:00",
       "hook_title": "참전유공자 유족에게 드리는 사망위로금",
       "hook_desc": "참전유공자가 돌아가셨을 때 유족에게 위로금을 지원합니다."
-    },
-    {
-      "id": "local_WLF00001835",
-      "source": "local",
-      "title": "걸인구호비",
-      "organization": "경상북도 성주군 주민복지과",
-      "summary": [
-        "걸인구호비",
-        "관내에서 발생하는 행려자 대한 행정조",
-        "경상북도 성주군 주민복지과"
-      ],
-      "plain_desc": "관내에서 발생하는 행려자 대한 행정조치",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상북도"
-        ],
-        "districts": [
-          "성주군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001835&wlfareInfoReldBztpCd=02",
-      "contact": "1222",
-      "support_type": "",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:20.451107+09:00",
-      "hook_title": "생활 어려운 행려자 긴급 지원",
-      "hook_desc": "성주군에서 주거·생활이 어려운 분들을 위한 구호비를 지원합니다."
     },
     {
       "id": "local_WLF00000565",
@@ -37330,46 +33993,6 @@
       "hook_desc": "요보호아동을 가정에서 양육할 때 필요한 비용을 지원해드립니다."
     },
     {
-      "id": "local_WLF00001996",
-      "source": "local",
-      "title": "4대이상가정 효도수당",
-      "organization": "충청남도 보령시 행정지원국 경로장애인과",
-      "summary": [
-        "4대이상가정 효도수당",
-        "경로효친의 건전한 가족제도 정착과 지",
-        "충청남도 보령시 행정지원국 "
-      ],
-      "plain_desc": "경로효친의 건전한 가족제도 정착과 지역사회의 효문화 확산",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청남도"
-        ],
-        "districts": [
-          "보령시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001996&wlfareInfoReldBztpCd=02",
-      "contact": "1619",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:20.458807+09:00",
-      "hook_title": "4대 이상 함께 사는 가정, 월 효도수당 받기",
-      "hook_desc": "할아버지·할머니와 함께 사는 4대 이상 가정에 드리는 생활비 지원입니다."
-    },
-    {
       "id": "local_WLF00001630",
       "source": "local",
       "title": "산모 신생아 건강관리 서비스 본인부담금 지원",
@@ -37699,46 +34322,6 @@
       "updated_at": "2026-08-07T09:06:20.464223+09:00",
       "hook_title": "요양보험 본인부담금 지원으로 부담 덜기",
       "hook_desc": "장기요양보험을 쓰는 어르신들의 본인부담금을 청양군에서 도와드립니다."
-    },
-    {
-      "id": "local_WLF00001980",
-      "source": "local",
-      "title": "행려자 귀향여비 지원",
-      "organization": "제주특별자치도 제주시 복지위생국 장애인복지과",
-      "summary": [
-        "행려자 귀향여비 지원",
-        "귀향 희망 행려자 여객선비 지원을 통",
-        "제주특별자치도 제주시 복지위"
-      ],
-      "plain_desc": "귀향 희망 행려자 여객선비 지원을 통하여 노숙인 발생 방지",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "제주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001980&wlfareInfoReldBztpCd=02",
-      "contact": "1660",
-      "support_type": "",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:20.464835+09:00",
-      "hook_title": "집으로 돌아가고 싶은 분들의 배편비 지원",
-      "hook_desc": "제주에서 거주지로 돌아가려는 노숙인 분들의 여객선 요금을 지원해드립니다."
     },
     {
       "id": "local_WLF00000218",
@@ -38561,47 +35144,6 @@
       "hook_desc": "부산진구 학생이면 교복 구입비를 받을 수 있어요."
     },
     {
-      "id": "local_WLF00001957",
-      "source": "local",
-      "title": "산모·신생아 건강관리 확대지원 사업",
-      "organization": "경상남도 거창군 보건소 건강증진과",
-      "summary": [
-        "산모·신생아 건강관리 확대지원 사업",
-        "기존 산모·신생아 건강관리 지원사업의",
-        "경상남도 거창군 보건소 건강"
-      ],
-      "plain_desc": "기존 산모·신생아 건강관리 지원사업의 수혜 대상자 확대를 통해 출산가정의 경제적·심적 부담 경감",
-      "categories": [
-        "의료·건강",
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "경상남도"
-        ],
-        "districts": [
-          "거창군"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001957&wlfareInfoReldBztpCd=02",
-      "contact": "2199",
-      "support_type": "임신·출산, 서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:22.484724+09:00",
-      "hook_title": "출산 후 건강관리와 육아 지원받기",
-      "hook_desc": "산모와 신생아를 위한 건강관리 서비스를 받을 수 있습니다. 거창군 보건소에 문의하세요."
-    },
-    {
       "id": "local_WLF00001638",
       "source": "local",
       "title": "산모신생아 건강관리사업 확대",
@@ -38845,93 +35387,6 @@
       "updated_at": "2026-08-07T09:06:22.486478+09:00",
       "hook_title": "참전유공자 사망 시 위로금 지원",
       "hook_desc": "참전유공자가 돌아가셨을 때 유족이 받을 수 있는 위로금입니다."
-    },
-    {
-      "id": "local_WLF00001951",
-      "source": "local",
-      "title": "아동급식지원사업",
-      "organization": "제주특별자치도 제주시 복지위생국 주민복지과",
-      "summary": [
-        "아동급식지원사업",
-        "한부모·조손",
-        "제주특별자치도 제주시 복지위"
-      ],
-      "plain_desc": "저소득가정의 아동들이 건강하고 행복하게 자랄 수 있도록 가정환경 및 욕구에 맞는 급식을 효율적으로 제공하고자 아동급식 사업 추진계획을 수립하고 시행하고자함.",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "제주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001951&wlfareInfoReldBztpCd=02",
-      "contact": "20550",
-      "support_type": "안전·위기",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:22.486981+09:00",
-      "hook_title": "저소득 아이들, 끼니 걱정 없이",
-      "hook_desc": "7~18세 저소득가정 아동이 학교 쉬는 날씨와 방학 중 급식을 받을 수 있습니다."
-    },
-    {
-      "id": "local_WLF00001976",
-      "source": "local",
-      "title": "저소득층 특별생계비 지원",
-      "organization": "제주특별자치도 제주시 복지위생국 주민복지과",
-      "summary": [
-        "저소득층 특별생계비 지원",
-        "실질적으로 생활이 곤란하지만 여러가지",
-        "제주특별자치도 제주시 복지위"
-      ],
-      "plain_desc": "실질적으로 생활이 곤란하지만 여러가지 조건 등으로 기초수급자 선정기준에 부적합하여 급여지원을 받지 못하는 저소득층에게 한시적으로 생계비를 지원함으로써 생활안정 도모",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)",
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "기초생활수급자"
-      ],
-      "regions": {
-        "sido": [
-          "제주특별자치도"
-        ],
-        "districts": [
-          "제주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001976&wlfareInfoReldBztpCd=02",
-      "contact": "3365",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:22.487107+09:00",
-      "hook_title": "기초수급자 아닌 저소득층, 생계비 지원받기",
-      "hook_desc": "생활이 어렵지만 기초수급자 기준에 맞지 않는 분들을 위해 한시적 생계비를 지원합니다."
     },
     {
       "id": "local_WLF00000183",
@@ -40045,48 +36500,6 @@
       "hook_desc": "휠체어를 쓰는 장애인분들이 학교, 일, 생활을 계속할 수 있도록 수리비를 지원합니다."
     },
     {
-      "id": "local_WLF00002016",
-      "source": "local",
-      "title": "학교 밖 청소년 교육참여수당",
-      "organization": "서울특별시교육청 민주시민생활교육과",
-      "summary": [
-        "학교 밖 청소년 교육참여수당",
-        "○ 학교 밖 청소년이 학업을 지속할 ",
-        "서울특별시교육청 민주시민생활"
-      ],
-      "plain_desc": "○ 학교 밖 청소년이 학업을 지속할 수 있도록 교육참여수당 지급 ○ 의무교육단계 학업중단학생 학습지원 시범사업 등 학교 밖 청소년의 학력인정을 위한 지역사회의 다양한 학교 밖 학습경험 지원 ○ 상담, 교육, 진로프로그램 등 학습 환경을 제공하고 다양한 학교 밖 학습경험을 통해 학업지속 및 학업복귀 지원",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "서울특별시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002016&wlfareInfoReldBztpCd=02",
-      "contact": "5455",
-      "support_type": "교육",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-07T09:06:22.500678+09:00",
-      "hook_title": "학교 밖 청소년, 공부하며 수당 받기",
-      "hook_desc": "학교를 다니지 않는 청소년이 교육에 참여하면 수당을 받을 수 있습니다."
-    },
-    {
       "id": "local_WLF00000716",
       "source": "local",
       "title": "외국인주민 한국어 교육",
@@ -40125,49 +36538,6 @@
       "updated_at": "2026-08-07T09:06:22.501630+09:00",
       "hook_title": "외국인주민을 위한 무료 한국어 교육",
       "hook_desc": "지역에 사는 외국인주민이 한국어를 배워 생활에 빨리 적응할 수 있도록 지원합니다."
-    },
-    {
-      "id": "local_WLF00001843",
-      "source": "local",
-      "title": "다문화가족 자녀 방문학습지 지원",
-      "organization": "강원특별자치도 복지보건국 여성청소년가족과",
-      "summary": [
-        "다문화가족 자녀 방문학습지 지원",
-        "다문화·탈북민",
-        "강원특별자치도 복지보건국 여"
-      ],
-      "plain_desc": "다문화가정의 한글습득기 자녀들에게 한글 교육을 지원함으로써 한글 학습 능력 향상",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련",
-        "문화·여가"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "다자녀가구",
-        "다문화가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "강원특별자치도"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001843&wlfareInfoReldBztpCd=02",
-      "contact": "646",
-      "support_type": "",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-11T04:02:14.858241+09:00",
-      "hook_title": "다문화가족 자녀 한글 방문학습 지원",
-      "hook_desc": "한글을 배우는 다문화가정 아이들에게 맞춤형 학습을 지원합니다."
     },
     {
       "id": "local_WLF00001819",
@@ -40663,86 +37033,6 @@
       "hook_desc": "7~18세 저소득 장애아동이 건강음료와 학습 지도비를 받을 수 있습니다."
     },
     {
-      "id": "local_WLF00001948",
-      "source": "local",
-      "title": "행려자노숙인 지원",
-      "organization": "전남광주통합특별시 동구 주민복지국 복지정책과",
-      "summary": [
-        "행려자노숙인 지원",
-        "주거지가 아닌 타지방에서 숙식할 능력",
-        "전남광주통합특별시 동구 주민"
-      ],
-      "plain_desc": "주거지가 아닌 타지방에서 숙식할 능력이 없고 일정한 거소가 없는 자가 연고지로 귀향을 희망할 경우 귀향여비를 지급함으로써 위기에 처한 행려자(노숙인)를 안전하게 구호하는 것을 목적으로 함.",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "동구"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001948&wlfareInfoReldBztpCd=02",
-      "contact": "1412",
-      "support_type": "",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.563267+09:00",
-      "hook_title": "집이 없는데 고향으로 돌아가고 싶다면",
-      "hook_desc": "거동이 어려운 분들의 귀향 비용을 지원해드립니다."
-    },
-    {
-      "id": "local_WLF00002131",
-      "source": "local",
-      "title": "화장장려금 지원",
-      "organization": "전남광주통합특별시 장흥군 노인아동과",
-      "summary": [
-        "화장장려금 지원",
-        "매장 및 개장에 따른 무분별한 국토의",
-        "전남광주통합특별시 장흥군 노"
-      ],
-      "plain_desc": "매장 및 개장에 따른 무분별한 국토의 잠식 및 훼손을 방지하고, 화장문화의 조기정착 및 장사문화 개선을 위하여 화장에 필요한 비용 일부를 지원하는 화장장려금의 지원에 필요한 사항을 규정함을 목적으로 한다",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002131&wlfareInfoReldBztpCd=02",
-      "contact": "7258",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.563459+09:00",
-      "hook_title": "화장 비용 일부를 지원받으세요",
-      "hook_desc": "화장을 선택하신 분들을 위해 필요한 비용의 일부를 장흥군에서 지원합니다."
-    },
-    {
       "id": "local_WLF00000236",
       "source": "local",
       "title": "산모신생아건강관리사 인력양성지원",
@@ -40909,47 +37199,6 @@
       "hook_desc": "곡성읍·석곡면·옥과면 거주 취약계층이 대중목욕장 이용료를 지원받을 수 있습니다."
     },
     {
-      "id": "local_WLF00002153",
-      "source": "local",
-      "title": "국가유공자 보훈명예수당 및 사망위로금 지원 사업",
-      "organization": "전남광주통합특별시 강진군 주민복지실",
-      "summary": [
-        "국가유공자 보훈명예수당 및 사망위로금",
-        "국가와 민족을 위해 헌신한 국가유공자",
-        "전남광주통합특별시 강진군 주"
-      ],
-      "plain_desc": "국가와 민족을 위해 헌신한 국가유공자의 명예를 선양하고 호국정신을 기리기 위하여 국가유공자 보훈명예수당 및 사망위로금 지원 사업 추진",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002153&wlfareInfoReldBztpCd=02",
-      "contact": "2374",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.565384+09:00",
-      "hook_title": "국가유공자 명예수당과 사망위로금",
-      "hook_desc": "국가유공자분들을 위한 명예수당과 사망 시 위로금을 지원합니다."
-    },
-    {
       "id": "local_WLF00000603",
       "source": "local",
       "title": "참전유공자 명예수당 및 사망위로금 지원",
@@ -40988,47 +37237,6 @@
       "updated_at": "2026-08-14T04:12:40.565540+09:00",
       "hook_title": "참전유공자 명예수당 및 사망위로금",
       "hook_desc": "참전유공자와 그 유족이 받을 수 있는 명예수당과 위로금 지원입니다."
-    },
-    {
-      "id": "local_WLF00002152",
-      "source": "local",
-      "title": "자활기금 융자지원",
-      "organization": "전남광주통합특별시 강진군 주민복지과",
-      "summary": [
-        "자활기금 융자지원",
-        "저소득층에게 융자하여 자활자립도모",
-        "전남광주통합특별시 강진군 주"
-      ],
-      "plain_desc": "저소득층에게 융자하여 자활자립도모",
-      "categories": [
-        "교육·훈련",
-        "취업·창업"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002152&wlfareInfoReldBztpCd=02",
-      "contact": "2256",
-      "support_type": "교육, 일자리, 안전·위기",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.566438+09:00",
-      "hook_title": "저소득층 사업 자금, 낮은 금리로 빌려드립니다",
-      "hook_desc": "일자리 창출이나 사업을 시작하려는 저소득층이 자활기금을 낮은 금리로 빌릴 수 있습니다."
     },
     {
       "id": "local_WLF00000200",
@@ -41410,47 +37618,6 @@
       "hook_desc": "저소득 청각장애인의 인공달팽이관 이식과 재활에 필요한 비용을 지원해드립니다."
     },
     {
-      "id": "local_WLF00002154",
-      "source": "local",
-      "title": "저소득 한부모가족 가구주 생신챙겨드리기 사업",
-      "organization": "전남광주통합특별시 강진군 군민행복과",
-      "summary": [
-        "저소득 한부모가족 가구주 생신챙겨드리",
-        "한부모·조손",
-        "전남광주통합특별시 강진군 군"
-      ],
-      "plain_desc": "？ 저소득 한부모가정 가구주의 생신을 챙겨드림으로써 소외감 해소에 기여 ？ 가정방문을 통해서 생활실태를 파악하고 애로사항 청취 및 해결함으로써 한부모가족의 복지체감도 증진",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "청년(19-34세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "한부모가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002154&wlfareInfoReldBztpCd=02",
-      "contact": "1712",
-      "support_type": "",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.573465+09:00",
-      "hook_title": "저소득 한부모가족, 생신날 챙겨드립니다",
-      "hook_desc": "저소득 한부모가정 가구주의 생일을 기념하고 생활 애로사항을 함께 살펴봅니다."
-    },
-    {
       "id": "local_WLF00000211",
       "source": "local",
       "title": "생활불편사항기동처리반운영",
@@ -41495,47 +37662,6 @@
       "hook_desc": "취약 계층의 일상생활 어려움을 광양시가 직접 챙겨서 빠르게 도와드립니다."
     },
     {
-      "id": "local_WLF00002132",
-      "source": "local",
-      "title": "결혼이민자가정 정착금 지원",
-      "organization": "전남광주통합특별시 강진군 군민행복과",
-      "summary": [
-        "결혼이민자가정 정착금 지원",
-        "다문화·탈북민",
-        "전남광주통합특별시 강진군 군"
-      ],
-      "plain_desc": "결혼장려금 지급함으로써 농촌촌각 결혼 촉진및 안정 정착 지원",
-      "categories": [
-        "문화·여가"
-      ],
-      "age_groups": [
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "다자녀가구",
-        "다문화가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002132&wlfareInfoReldBztpCd=02",
-      "contact": "2434",
-      "support_type": "서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.573720+09:00",
-      "hook_title": "결혼이민자 정착금 지원",
-      "hook_desc": "결혼이민자가정이 안정적으로 정착할 수 있도록 정착금을 지원합니다."
-    },
-    {
       "id": "local_WLF00000195",
       "source": "local",
       "title": "보훈단체 및 유공자 지원",
@@ -41577,90 +37703,6 @@
       "hook_desc": "보훈대상자와 그 가족이 받을 수 있는 생활비 지원 프로그램입니다."
     },
     {
-      "id": "local_WLF00001969",
-      "source": "local",
-      "title": "어려운이웃위문",
-      "organization": "전남광주통합특별시 함평군 주민복지과",
-      "summary": [
-        "어려운이웃위문",
-        "다문화·탈북민",
-        "전남광주통합특별시 함평군 주"
-      ],
-      "plain_desc": "명절 어려운 이웃 위문",
-      "categories": [
-        "주거·임대",
-        "문화·여가"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "한부모가구",
-        "다자녀가구",
-        "다문화가구"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001969&wlfareInfoReldBztpCd=02",
-      "contact": "1315",
-      "support_type": "보호·돌봄, 입양·위탁, 주거",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.574419+09:00",
-      "hook_title": "명절에 어려운 이웃 돕는 위문금",
-      "hook_desc": "함평군에서 생활이 어려운 주민에게 명절마다 위문금을 드립니다."
-    },
-    {
-      "id": "local_WLF00002127",
-      "source": "local",
-      "title": "목포복지재단 운영 보조",
-      "organization": "전남광주통합특별시 목포시 자치행정복지국 사회복지과",
-      "summary": [
-        "목포복지재단 운영 보조",
-        "목포복지재단 운영 보조금 지원하여 복",
-        "전남광주통합특별시 목포시 자"
-      ],
-      "plain_desc": "목포복지재단 운영 보조금 지원하여 복지사업의 활성화 및 복지사각지대 해소를 위한 근간 마련",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)",
-        "중장년(35-64세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002127&wlfareInfoReldBztpCd=02",
-      "contact": "2766",
-      "support_type": "서민금융",
-      "support_cycle": "수시",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.575130+09:00",
-      "hook_title": "목포 지역 복지사업 지원금",
-      "hook_desc": "목포복지재단을 통해 지역 주민의 복지 사각지대를 채우는 지원사업입니다."
-    },
-    {
       "id": "local_WLF00000396",
       "source": "local",
       "title": "호국 보훈의 달 국가유공자 위문",
@@ -41699,47 +37741,6 @@
       "updated_at": "2026-08-14T04:12:40.575330+09:00",
       "hook_title": "국가유공자 위문금 지원",
       "hook_desc": "국가유공자와 보훈가족을 위해 여수시에서 위문 지원을 시행합니다."
-    },
-    {
-      "id": "local_WLF00002130",
-      "source": "local",
-      "title": "저소득 주민 건강보험료 지원",
-      "organization": "전남광주통합특별시 여수시 복지교육국 사회복지과",
-      "summary": [
-        "저소득 주민 건강보험료 지원",
-        "최저보험료 이하인 저소득 주민에게 국",
-        "전남광주통합특별시 여수시 복"
-      ],
-      "plain_desc": "최저보험료 이하인 저소득 주민에게 국민건강보험료를 지원하여 저소득 세대의 건강 증진과 사회복지 향상에 기여하고자 함.",
-      "categories": [
-        "의료·건강",
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002130&wlfareInfoReldBztpCd=02",
-      "contact": "1658",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.575582+09:00",
-      "hook_title": "저소득층 건강보험료 지원받기",
-      "hook_desc": "최저보험료 이하인 저소득 주민에게 건강보험료를 지원해 부담을 덜어드립니다."
     },
     {
       "id": "local_WLF00001286",
@@ -42227,46 +38228,6 @@
       "hook_desc": "고흥군 학생이면 농어촌버스를 100원에 탈 수 있어요."
     },
     {
-      "id": "local_WLF00002019",
-      "source": "local",
-      "title": "교육비 및 교복구입비 지원 사업",
-      "organization": "전남광주통합특별시 곡성군 인구정책과",
-      "summary": [
-        "교육비 및 교복구입비 지원 사업",
-        "관내 중고등학교에 다닌 학생 교복비 ",
-        "전남광주통합특별시 곡성군 인"
-      ],
-      "plain_desc": "관내 중고등학교에 다닌 학생 교복비 및 교육비 지원으로 교육부담 경감",
-      "categories": [
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002019&wlfareInfoReldBztpCd=02",
-      "contact": "1706",
-      "support_type": "서민금융, 교육",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.582440+09:00",
-      "hook_title": "중고등학생 교복비·교육비 지원받기",
-      "hook_desc": "곡성군 학생이면 교복과 교육비를 지원받아 가정의 교육 부담을 줄일 수 있습니다."
-    },
-    {
       "id": "local_WLF00000229",
       "source": "local",
       "title": "산모·신생아 건강관리사업 본인부담금 확대 지원",
@@ -42346,48 +38307,6 @@
       "updated_at": "2026-08-14T04:12:40.583196+09:00",
       "hook_title": "국가보훈대상자 명예수당과 사망위로금",
       "hook_desc": "국가보훈대상자분들이 받을 수 있는 정기 수당과 위로금 지원입니다."
-    },
-    {
-      "id": "local_WLF00002128",
-      "source": "local",
-      "title": "임신부 철분제 지원",
-      "organization": "전남광주통합특별시 목포시 보건소 건강정책과",
-      "summary": [
-        "임신부 철분제 지원",
-        "임신부와 태아의 건강을 보호하여 차세",
-        "전남광주통합특별시 목포시 보"
-      ],
-      "plain_desc": "임신부와 태아의 건강을 보호하여 차세대 건강한 인적자원 확보 및 저출산 극복에 기여",
-      "categories": [
-        "임신·출산·육아",
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "아동·청소년(7-18세)",
-        "청년(19-34세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002128&wlfareInfoReldBztpCd=02",
-      "contact": "1674",
-      "support_type": "입양·위탁",
-      "support_cycle": "분기",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.583249+09:00",
-      "hook_title": "임신부에게 철분제 무료로 지원합니다",
-      "hook_desc": "임신 중 필요한 철분제를 목포시 보건소에서 지원받을 수 있습니다."
     },
     {
       "id": "local_WLF00000204",
@@ -42628,46 +38547,6 @@
       "updated_at": "2026-08-14T04:12:40.584364+09:00",
       "hook_title": "혼자라도 괜찮아, 공영장례지원",
       "hook_desc": "가족이 없거나 어렵다면 지자체가 장례절차와 비용을 도와드립니다."
-    },
-    {
-      "id": "local_WLF00002129",
-      "source": "local",
-      "title": "참전유공자 명예수당 및 사망위로금 지급",
-      "organization": "전남광주통합특별시 목포시 자치행정복지국 사회복지과",
-      "summary": [
-        "참전유공자 명예수당 및 사망위로금 지",
-        "보훈대상자",
-        "전남광주통합특별시 목포시 자"
-      ],
-      "plain_desc": "국가에 헌신 공헌한 참전유공자에 대하여 예우와 지원을 함으로써 참전유공자의 명예를 기리고 애국정신 함양에 이바지하기 위함",
-      "categories": [
-        "생활비·소득"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002129&wlfareInfoReldBztpCd=02",
-      "contact": "1521",
-      "support_type": "서민금융",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-08-14T04:12:40.584798+09:00",
-      "hook_title": "참전유공자 명예수당 및 사망위로금",
-      "hook_desc": "나라를 위해 헌신하신 참전유공자분께 명예수당과 사망 시 위로금을 지급합니다."
     },
     {
       "id": "local_WLF00000203",
