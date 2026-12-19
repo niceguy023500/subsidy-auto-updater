@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-20T06:08:28.641836+09:00",
+    "last_updated": "2026-12-20T06:08:30.526365+09:00",
     "last_updated_kst": "2026년 12월 20일 06:08",
-    "total_count": 4961,
+    "total_count": 5061,
     "total_fetched_from_api": 5061
   },
   "items": [
@@ -195858,6 +195858,3885 @@
       "support_cycle": "월",
       "gemini_ok": true,
       "updated_at": "2026-12-20T06:08:28.641662+09:00"
+    },
+    {
+      "id": "local_WLF00005761",
+      "source": "local",
+      "title": "중장년 국가자격증 응시료 지원",
+      "organization": "경상남도 사천시 우주항공국 지역경제과",
+      "summary": [
+        "중장년 국가자격증 응시료 지원",
+        "국가자격증 응시료 지원을 통해 중장년",
+        "경상남도 사천시 우주항공국 "
+      ],
+      "plain_desc": "국가자격증 응시료 지원을 통해 중장년층의 취업역량 및 전문성 강화를 위한 취업능력 개발 지원",
+      "categories": [
+        "취업·창업"
+      ],
+      "age_groups": [
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경상남도"
+        ],
+        "districts": [
+          "사천시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005761&wlfareInfoReldBztpCd=02",
+      "contact": "4775",
+      "support_type": "일자리, 서민금융",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.519661+09:00"
+    },
+    {
+      "id": "local_WLF00005762",
+      "source": "local",
+      "title": "(BIG3) 1천만원+HAPPY I정책",
+      "organization": "제주특별자치도 복지가족국 복지정책과",
+      "summary": [
+        "(BIG3) 1천만원+HAPPY I정",
+        "출산",
+        "제주특별자치도 복지가족국 복"
+      ],
+      "plain_desc": "출산, 양육의 주 걸림돌인 양육.주거부담을 해소하기 위하여 육아지원금(또는 주거임차비)을 지원하여 부모의 경제적 부담경감으로 삶의 질 개선",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)",
+        "청년(19-34세)",
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "제주특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005762&wlfareInfoReldBztpCd=02",
+      "contact": "9992",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.519788+09:00"
+    },
+    {
+      "id": "local_WLF00005763",
+      "source": "local",
+      "title": "아이돌봄지원사업 본인부담금 지원",
+      "organization": "제주특별자치도 제주시 복지위생국 여성가족과",
+      "summary": [
+        "아이돌봄지원사업 본인부담금 지원",
+        "장애인",
+        "제주특별자치도 제주시 복지위"
+      ],
+      "plain_desc": "가정의 아이돌봄을 지원하여 아이의 복지증진 및 보호자의 일가정양립을 통한 양육친화적 사회환경 조성",
+      "categories": [
+        "장애인지원"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "제주특별자치도"
+        ],
+        "districts": [
+          "제주시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005763&wlfareInfoReldBztpCd=02",
+      "contact": "4130",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.519912+09:00"
+    },
+    {
+      "id": "local_WLF00005764",
+      "source": "local",
+      "title": "아이돌봄지원사업 본인부담금 지원",
+      "organization": "제주특별자치도 서귀포시 복지위생국 여성가족과",
+      "summary": [
+        "아이돌봄지원사업 본인부담금 지원",
+        "가정의 아이돌봄을 지원하여 아이의 복",
+        "제주특별자치도 서귀포시 복지"
+      ],
+      "plain_desc": "가정의 아이돌봄을 지원하여 아이의 복지증진 및 보호자의 일가정양립을 통한 양육친화적 사회환경 조성",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "제주특별자치도"
+        ],
+        "districts": [
+          "서귀포시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005764&wlfareInfoReldBztpCd=02",
+      "contact": "4214",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520015+09:00"
+    },
+    {
+      "id": "local_WLF00005765",
+      "source": "local",
+      "title": "전라남도 청년부부 결혼축하금 지원사업",
+      "organization": "전남광주통합특별시 인구청년이민국 청년희망과",
+      "summary": [
+        "전라남도 청년부부 결혼축하금 지원사업",
+        "도내 거주중인 청년층의 결혼 초기 경",
+        "전남광주통합특별시 인구청년이"
+      ],
+      "plain_desc": "도내 거주중인 청년층의 결혼 초기 경제적 부담 완화 및 안정적인 지역 정착을 지원",
+      "categories": [
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)",
+        "청년(19-34세)",
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005765&wlfareInfoReldBztpCd=02",
+      "contact": "24575",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520130+09:00"
+    },
+    {
+      "id": "local_WLF00005766",
+      "source": "local",
+      "title": "전라남도 난임부부 친환경농산물 꾸러미 지원사업",
+      "organization": "전남광주통합특별시 농축산식품국 친환경농업과",
+      "summary": [
+        "전라남도 난임부부 친환경농산물 꾸러미",
+        "* 난임부부에게 친환경농산물을 공급하",
+        "전남광주통합특별시 농축산식품"
+      ],
+      "plain_desc": "* 난임부부에게 친환경농산물을 공급하여 친환경농산물의 지속적인 소비를 촉진하고 저출산 극복에 기여",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "청년(19-34세)",
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005766&wlfareInfoReldBztpCd=02",
+      "contact": "5462",
+      "support_type": "임신·출산",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520193+09:00"
+    },
+    {
+      "id": "local_WLF00005767",
+      "source": "local",
+      "title": "전라남도 임산부 친환경농산물 지원사업",
+      "organization": "전남광주통합특별시 농축산식품국 친환경농업과",
+      "summary": [
+        "전라남도 임산부 친환경농산물 지원사업",
+        "* 미래 세대의 건강을 위해 임산부에",
+        "전남광주통합특별시 농축산식품"
+      ],
+      "plain_desc": "* 미래 세대의 건강을 위해 임산부에게 친환경농산물을 공급하여 우리 농산물의 지속적인 소비를 촉진하고 생산농가 활성화 기여",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)",
+        "청년(19-34세)",
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005767&wlfareInfoReldBztpCd=02",
+      "contact": "10513",
+      "support_type": "임신·출산",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520256+09:00"
+    },
+    {
+      "id": "local_WLF00005768",
+      "source": "local",
+      "title": "난임부부 시술비 지원",
+      "organization": "충청남도 인구전략국 인구정책과",
+      "summary": [
+        "난임부부 시술비 지원",
+        "난임부부 대상 인공수정",
+        "충청남도 인구전략국 인구정책"
+      ],
+      "plain_desc": "난임부부 대상 인공수정, 체외수정(신선 및 동결배아) 시술비 본인부담금 중 90%, 배아동결비(최대30만원, 착상보조제 및 유산방지제(각 최대 20만원) 등 각 시술별 지원 금액 산한범위 내 지원",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "충청남도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005768&wlfareInfoReldBztpCd=02",
+      "contact": "3762",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520329+09:00"
+    },
+    {
+      "id": "local_WLF00005769",
+      "source": "local",
+      "title": "산모신생아 건강관리 지원",
+      "organization": "충청남도 인구전략국 인구정책과",
+      "summary": [
+        "산모신생아 건강관리 지원",
+        "기준 중위소득 150%이하 출산가정 ",
+        "충청남도 인구전략국 인구정책"
+      ],
+      "plain_desc": "기준 중위소득 150%이하 출산가정 대상 가정방문 산후조리서비스 제공을 통해 임신출산가구 가계 부담 경감",
+      "categories": [
+        "의료·건강",
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "중위소득50%이하"
+      ],
+      "regions": {
+        "sido": [
+          "충청남도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005769&wlfareInfoReldBztpCd=02",
+      "contact": "4366",
+      "support_type": "임신·출산",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520387+09:00"
+    },
+    {
+      "id": "local_WLF00005770",
+      "source": "local",
+      "title": "대전형 지역사회통합돌봄",
+      "organization": "대전광역시 복지국 복지정책과",
+      "summary": [
+        "대전형 지역사회통합돌봄",
+        "돌봄이 필요한 시민 누구나 필요할 때",
+        "대전광역시 복지국 복지정책과"
+      ],
+      "plain_desc": "돌봄이 필요한 시민 누구나 필요할 때 병원이나 시설이 아닌 자신이 살던 곳에서 돌봄 서비스를 받음으로 건강한 여생을 보낼 수 있도록 지원하는 사업임",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "대전광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005770&wlfareInfoReldBztpCd=02",
+      "contact": "8925",
+      "support_type": "",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520617+09:00"
+    },
+    {
+      "id": "local_WLF00005771",
+      "source": "local",
+      "title": "치매치료관리비 지원",
+      "organization": "대전광역시 체육건강국 질병관리과",
+      "summary": [
+        "치매치료관리비 지원",
+        "치매를 조기에 지속적으로 치료·관리함",
+        "대전광역시 체육건강국 질병관"
+      ],
+      "plain_desc": "치매를 조기에 지속적으로 치료·관리함으로써 효과적으로 치매증상 호전 및 증상 심화를 방지하여 삶의 질 제고 및 사회경제적 비용 절감에 기여",
+      "categories": [
+        "의료·건강"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "대전광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005771&wlfareInfoReldBztpCd=02",
+      "contact": "3498",
+      "support_type": "신체건강, 서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520685+09:00"
+    },
+    {
+      "id": "local_WLF00005772",
+      "source": "local",
+      "title": "저소득 장애인부모 건강검진비 지원",
+      "organization": "경상남도 보건의료국 의료정책과",
+      "summary": [
+        "저소득 장애인부모 건강검진비 지원",
+        "저소득",
+        "경상남도 보건의료국 의료정책"
+      ],
+      "plain_desc": "장애인 자녀를 돌보는 취약계층 부모에게 종합건강검진비를 지원하여 돌봄 부담이 큰 장애인 가족의 건강증진 도모",
+      "categories": [
+        "의료·건강",
+        "장애인지원",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경상남도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005772&wlfareInfoReldBztpCd=02",
+      "contact": "3102",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520745+09:00"
+    },
+    {
+      "id": "local_WLF00005773",
+      "source": "local",
+      "title": "사천시 지역인재 고용장려금 지원 사업",
+      "organization": "경상남도 사천시 우주항공국 지역경제과",
+      "summary": [
+        "사천시 지역인재 고용장려금 지원 사업",
+        "사천시 청년 취업난 해소와 중소기업체",
+        "경상남도 사천시 우주항공국 "
+      ],
+      "plain_desc": "사천시 청년 취업난 해소와 중소기업체의 인력난 해소",
+      "categories": [
+        "취업·창업"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경상남도"
+        ],
+        "districts": [
+          "사천시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005773&wlfareInfoReldBztpCd=02",
+      "contact": "3766",
+      "support_type": "일자리, 서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520797+09:00"
+    },
+    {
+      "id": "local_WLF00005774",
+      "source": "local",
+      "title": "다자녀가정 다둥이카드 발급(전북은행)",
+      "organization": "전북특별자치도 전주시 인구청년정책국 인구정책과",
+      "summary": [
+        "다자녀가정 다둥이카드 발급(전북은행)",
+        "전주시에 주민등록을 둔 2자녀 이상 ",
+        "전북특별자치도 전주시 인구청"
+      ],
+      "plain_desc": "전주시에 주민등록을 둔 2자녀 이상 가정 중에서 자녀 중 1명 이상이 만 18세 이하인 가정에 경제적 부담 완화 및 출생 장려 환경 조성",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전주시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005774&wlfareInfoReldBztpCd=02",
+      "contact": "12399",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520860+09:00"
+    },
+    {
+      "id": "local_WLF00005775",
+      "source": "local",
+      "title": "셋째아이상 육아용품 구입비 지급",
+      "organization": "전북특별자치도 전주시 전주시보건소 건강증진과",
+      "summary": [
+        "셋째아이상 육아용품 구입비 지급",
+        "다자녀",
+        "전북특별자치도 전주시 전주시"
+      ],
+      "plain_desc": "저출산·고령사회에 대응한 출산장려 분위기 조성 및 다자녀 가정 경제적 부담 경감",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전주시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005775&wlfareInfoReldBztpCd=02",
+      "contact": "4323",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520917+09:00"
+    },
+    {
+      "id": "local_WLF00005776",
+      "source": "local",
+      "title": "군산시 평생학습관 운영",
+      "organization": "전북특별자치도 군산시 자치행정국 교육지원과",
+      "summary": [
+        "군산시 평생학습관 운영",
+        "사업기간 : 연중 사업대상 : 군산시",
+        "전북특별자치도 군산시 자치행"
+      ],
+      "plain_desc": "사업기간 : 연중 사업대상 : 군산시민, 관내 재직자, 재학생, 어린이 등 사업내용 : 전세대에 걸친 시민 평생교육 프로그램 운영",
+      "categories": [
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005776&wlfareInfoReldBztpCd=02",
+      "contact": "2964",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.520977+09:00"
+    },
+    {
+      "id": "local_WLF00005777",
+      "source": "local",
+      "title": "군산근대역사박물관 다자녀가정 관람료 지원",
+      "organization": "전북특별자치도 군산시 시설관리사업소 박물관관리과",
+      "summary": [
+        "군산근대역사박물관 다자녀가정 관람료 ",
+        "다자녀",
+        "전북특별자치도 군산시 시설관"
+      ],
+      "plain_desc": "다자녀가정 문화지원 정책/ 군산근대역사박물관 다자녀가정 관람료 면제",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005777&wlfareInfoReldBztpCd=02",
+      "contact": "2644",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521031+09:00"
+    },
+    {
+      "id": "local_WLF00005778",
+      "source": "local",
+      "title": "셋째아 이상 육아용품 지원",
+      "organization": "전북특별자치도 군산시 복지환경국 여성가족청소년과",
+      "summary": [
+        "셋째아 이상 육아용품 지원",
+        "저출산 시대에 다자녀 출산가정에 실질",
+        "전북특별자치도 군산시 복지환"
+      ],
+      "plain_desc": "저출산 시대에 다자녀 출산가정에 실질적인 인센티브를 제공하여 경제적 부담 경감 및 출산장려 분위기 조성",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005778&wlfareInfoReldBztpCd=02",
+      "contact": "2725",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521118+09:00"
+    },
+    {
+      "id": "local_WLF00005779",
+      "source": "local",
+      "title": "읍면동 찾아가는 보건복지서비스 사업비",
+      "organization": "전남광주통합특별시 순천시 황전면",
+      "summary": [
+        "읍면동 찾아가는 보건복지서비스 사업비",
+        " 지역주민과 가장 가까운 읍ㆍ면ㆍ동",
+        "전남광주통합특별시 순천시 황"
+      ],
+      "plain_desc": " 지역주민과 가장 가까운 읍ㆍ면ㆍ동이 도움이 필요한 분이 누락되지 않도록 찾아 현장에서 신속하게 대응하는 “찾아가는 보건복지서비스” 체계 구축  찾아가는 보건복지상담, 지역의 자원 발굴 및 연계, 위기가구 발굴 및 지원, 방문건강관리 등 보다 적극적으로 필요한 지역 주민에게 서비스 제공  통합사례관리 대상자 발굴에서 종결까지 사례관리 진행에 필요한 운영비 및 사업비 지원으로 통합사례관리 사업의 효과성 제고",
+      "categories": [
+        "의료·건강"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005779&wlfareInfoReldBztpCd=02",
+      "contact": "3375",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521230+09:00"
+    },
+    {
+      "id": "local_WLF00005780",
+      "source": "local",
+      "title": "주민자치센터 프로그램 수강료 감면",
+      "organization": "전북특별자치도 군산시 기획행정국 행정지원과",
+      "summary": [
+        "주민자치센터 프로그램 수강료 감면",
+        "주민자치센터를 이용하는 다자녀 가구에",
+        "전북특별자치도 군산시 기획행"
+      ],
+      "plain_desc": "주민자치센터를 이용하는 다자녀 가구에 문화 및 여가를 즐길 수 있도록 수강료 감면",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005780&wlfareInfoReldBztpCd=02",
+      "contact": "3184",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521283+09:00"
+    },
+    {
+      "id": "local_WLF00005781",
+      "source": "local",
+      "title": "다자녀 육아용품 지원(셋째아 이상)",
+      "organization": "전북특별자치도 고창군 관광복지국 인재양성과",
+      "summary": [
+        "다자녀 육아용품 지원(셋째아 이상)",
+        "다자녀",
+        "전북특별자치도 고창군 관광복"
+      ],
+      "plain_desc": "저출산 극복을 위해 관내 셋째아 이상 출산아동 가정에 육아용품(또는 구입비) 지원",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "고창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005781&wlfareInfoReldBztpCd=02",
+      "contact": "3055",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521350+09:00"
+    },
+    {
+      "id": "local_WLF00005782",
+      "source": "local",
+      "title": "육아용품 지원 사업",
+      "organization": "전북특별자치도 임실군 복지환경국 다문화교류과",
+      "summary": [
+        "육아용품 지원 사업",
+        "다자녀",
+        "전북특별자치도 임실군 복지환"
+      ],
+      "plain_desc": "- 출산 및 양육에 소요되는 경제적 부담경감으로 출산분위기 조성 - 저출산 고령화에 따른 사회문제에 적극 대처",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005782&wlfareInfoReldBztpCd=02",
+      "contact": "5204",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521414+09:00"
+    },
+    {
+      "id": "local_WLF00005783",
+      "source": "local",
+      "title": "군산시 수도요금 감면",
+      "organization": "전북특별자치도 군산시 수도사업소 수도과",
+      "summary": [
+        "군산시 수도요금 감면",
+        "다자녀",
+        "전북특별자치도 군산시 수도사"
+      ],
+      "plain_desc": "취약계층인 기초생활수급자 및 장애인 등에 대한 복지 증진 및 다자녀 가정 상수도 요금 감면으로 경제적 부담 경감",
+      "categories": [
+        "장애인지원",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "기초생활수급자"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005783&wlfareInfoReldBztpCd=02",
+      "contact": "3727",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521479+09:00"
+    },
+    {
+      "id": "local_WLF00005785",
+      "source": "local",
+      "title": "상수도 사용량 감면",
+      "organization": "전북특별자치도 무주군 산업건설국 상하수도과",
+      "summary": [
+        "상수도 사용량 감면",
+        "다자녀",
+        "전북특별자치도 무주군 산업건"
+      ],
+      "plain_desc": "'상수도 사용량 감면' 서비스입니다. 자세한 내용은 전북특별자치도 무주군 산업건설국 상하수도과에 문의하세요.",
+      "categories": [
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "무주군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005785&wlfareInfoReldBztpCd=02",
+      "contact": "2617",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521527+09:00"
+    },
+    {
+      "id": "local_WLF00005786",
+      "source": "local",
+      "title": "장난감대여점 이용지원( 두자녀 이상 연회비 면제)",
+      "organization": "전북특별자치도 정읍시 복지환경국 여성가족과",
+      "summary": [
+        "장난감대여점 이용지원( 두자녀 이상 ",
+        "다자녀",
+        "전북특별자치도 정읍시 복지환"
+      ],
+      "plain_desc": "영유아의 창의력 증진과 장난감 구매의 경제적 부담 절감 등 시민복지 증진",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "정읍시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005786&wlfareInfoReldBztpCd=02",
+      "contact": "2670",
+      "support_type": "",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521586+09:00"
+    },
+    {
+      "id": "local_WLF00005789",
+      "source": "local",
+      "title": "온종일 돌봄 서비스 비용 지원",
+      "organization": "전북특별자치도 정읍시 복지환경국 여성가족과",
+      "summary": [
+        "온종일 돌봄 서비스 비용 지원",
+        "다자녀",
+        "전북특별자치도 정읍시 복지환"
+      ],
+      "plain_desc": "다함께돌봄센터 이용 아동 보호자의 경제적 부담 경감 및 돌봄서비스 질 향상",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "정읍시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005789&wlfareInfoReldBztpCd=02",
+      "contact": "2998",
+      "support_type": "",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521645+09:00"
+    },
+    {
+      "id": "local_WLF00005790",
+      "source": "local",
+      "title": "군산시 공영주차장 요금 감면",
+      "organization": "전북특별자치도 군산시 안전건설국 교통행정과",
+      "summary": [
+        "군산시 공영주차장 요금 감면",
+        "다자녀",
+        "전북특별자치도 군산시 안전건"
+      ],
+      "plain_desc": "'군산시 공영주차장 요금 감면' 서비스입니다. 자세한 내용은 전북특별자치도 군산시 안전건설국 교통행정과에 문의하세요.",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005790&wlfareInfoReldBztpCd=02",
+      "contact": "3187",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521690+09:00"
+    },
+    {
+      "id": "local_WLF00005791",
+      "source": "local",
+      "title": "군산시 캠핑장 사용료 감면(30%)",
+      "organization": "전북특별자치도 군산시 문화관광국 관광진흥과",
+      "summary": [
+        "군산시 캠핑장 사용료 감면(30%)",
+        "다자녀",
+        "전북특별자치도 군산시 문화관"
+      ],
+      "plain_desc": "'군산시 캠핑장 사용료 감면(30%)' 서비스입니다. 자세한 내용은 전북특별자치도 군산시 문화관광국 관광진흥과에 문의하세요.",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005791&wlfareInfoReldBztpCd=02",
+      "contact": "2596",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521735+09:00"
+    },
+    {
+      "id": "local_WLF00005792",
+      "source": "local",
+      "title": "군산 새만금 시티투어 이용료 감면(50%)",
+      "organization": "전북특별자치도 군산시 문화관광국 관광진흥과",
+      "summary": [
+        "군산 새만금 시티투어 이용료 감면(5",
+        "도내 다자녀가정을 대상으로 시티투어버",
+        "전북특별자치도 군산시 문화관"
+      ],
+      "plain_desc": "도내 다자녀가정을 대상으로 시티투어버스를 통해 군산관광을 저렴하게 이용할 수 있는 혜택 제공",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005792&wlfareInfoReldBztpCd=02",
+      "contact": "2543",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521789+09:00"
+    },
+    {
+      "id": "local_WLF00005793",
+      "source": "local",
+      "title": "하수도요금 감면",
+      "organization": "전북특별자치도 군산시 수도사업소 하수과",
+      "summary": [
+        "하수도요금 감면",
+        "다자녀",
+        "전북특별자치도 군산시 수도사"
+      ],
+      "plain_desc": "「군산시 인구정책 기본 조례」 제2조제2호에 따른 다자녀 가정(주민등록표상 동일 세대원인 경우에 한함)에게 요금을 감면할 수 있다",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005793&wlfareInfoReldBztpCd=02",
+      "contact": "6693",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521847+09:00"
+    },
+    {
+      "id": "local_WLF00005794",
+      "source": "local",
+      "title": "셋째아 이상 육아용품 지원",
+      "organization": "전북특별자치도 정읍시 복지환경국 여성가족과",
+      "summary": [
+        "셋째아 이상 육아용품 지원",
+        "다자녀 출산가정에 실질적인 인센티브를",
+        "전북특별자치도 정읍시 복지환"
+      ],
+      "plain_desc": "다자녀 출산가정에 실질적인 인센티브를 제공하여 경제적 부담 경감 및 출산 장려",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005794&wlfareInfoReldBztpCd=02",
+      "contact": "2936",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521903+09:00"
+    },
+    {
+      "id": "local_WLF00005796",
+      "source": "local",
+      "title": "다자녀 가정 진료비 감면 사업",
+      "organization": "전북특별자치도 부안군 보건소 건강증진과",
+      "summary": [
+        "다자녀 가정 진료비 감면 사업",
+        "다자녀",
+        "전북특별자치도 부안군 보건소"
+      ],
+      "plain_desc": "다자녀 가정의 건강 유지 및 관리에 따른 경제적 부담을 경감하고 실질적 도움을 줄 수 있는 보건의료체계 확립",
+      "categories": [
+        "의료·건강"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "부안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005796&wlfareInfoReldBztpCd=02",
+      "contact": "2708",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.521963+09:00"
+    },
+    {
+      "id": "local_WLF00005797",
+      "source": "local",
+      "title": "출산장려금 지원",
+      "organization": "전북특별자치도 진안군 보건소",
+      "summary": [
+        "출산장려금 지원",
+        "출산",
+        "전북특별자치도 진안군 보건소"
+      ],
+      "plain_desc": "출산, 양육에 따른 양육비 부담 경감 및 출산장려 분위기 조성",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "진안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005797&wlfareInfoReldBztpCd=02",
+      "contact": "2808",
+      "support_type": "서민금융",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522010+09:00"
+    },
+    {
+      "id": "local_WLF00005798",
+      "source": "local",
+      "title": "진안 국민체육센터 사용료 감면",
+      "organization": "전북특별자치도 진안군 행정복지국 문화체육과",
+      "summary": [
+        "진안 국민체육센터 사용료 감면",
+        "다자녀",
+        "전북특별자치도 진안군 행정복"
+      ],
+      "plain_desc": "'진안 국민체육센터 사용료 감면' 서비스입니다. 자세한 내용은 전북특별자치도 진안군 행정복지국 문화체육과에 문의하세요.",
+      "categories": [
+        "문화·여가"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "진안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005798&wlfareInfoReldBztpCd=02",
+      "contact": "2306",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522056+09:00"
+    },
+    {
+      "id": "local_WLF00005799",
+      "source": "local",
+      "title": "소룡동 어린이 장난감도서관 운영",
+      "organization": "전북특별자치도 군산시 복지환경국 아동정책과",
+      "summary": [
+        "소룡동 어린이 장난감도서관 운영",
+        "부모의 자녀 양육 부담을 경감하고 다",
+        "전북특별자치도 군산시 복지환"
+      ],
+      "plain_desc": "부모의 자녀 양육 부담을 경감하고 다양한 장난감을 접할 수 있는 기회와 장소를 제공함으로써 영유아의 건강과 복지 지원",
+      "categories": [
+        "임신·출산·육아",
+        "문화·여가"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005799&wlfareInfoReldBztpCd=02",
+      "contact": "2522",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522142+09:00"
+    },
+    {
+      "id": "local_WLF00005800",
+      "source": "local",
+      "title": "장난감도서관 운영",
+      "organization": "전북특별자치도 진안군 행정복지국 가족행복과",
+      "summary": [
+        "장난감도서관 운영",
+        "지역 아동의 신체·정서·사회성 발달에",
+        "전북특별자치도 진안군 행정복"
+      ],
+      "plain_desc": "지역 아동의 신체·정서·사회성 발달에 필요한 놀잇감 및 육아용품 대여를 통해 공평한 기회를 보장하여 행복한 사회 구성으로 건강히 자랄 수 있도록 지원",
+      "categories": [
+        "임신·출산·육아",
+        "문화·여가"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "진안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005800&wlfareInfoReldBztpCd=02",
+      "contact": "2592",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522205+09:00"
+    },
+    {
+      "id": "local_WLF00005801",
+      "source": "local",
+      "title": "2자녀이상 다자녀 가구 수도요금 감면",
+      "organization": "전북특별자치도 부안군 상하수도사업소",
+      "summary": [
+        "2자녀이상 다자녀 가구 수도요금 감면",
+        "다자녀",
+        "전북특별자치도 부안군 상하수"
+      ],
+      "plain_desc": "0에서 19세 2자녀이상 다자녀 가구 수도요금 감면",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "부안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005801&wlfareInfoReldBztpCd=02",
+      "contact": "4822",
+      "support_type": "",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522259+09:00"
+    },
+    {
+      "id": "local_WLF00005802",
+      "source": "local",
+      "title": "다자녀가정 수도요금 감면",
+      "organization": "전북특별자치도 진안군 안전환경국 상하수도과",
+      "summary": [
+        "다자녀가정 수도요금 감면",
+        "2자녀이상 10톤까지 상수도요금 감면",
+        "전북특별자치도 진안군 안전환"
+      ],
+      "plain_desc": "2자녀이상 10톤까지 상수도요금 감면 (막내가 만 18세 이상시 종료)",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "진안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005802&wlfareInfoReldBztpCd=02",
+      "contact": "13211",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522312+09:00"
+    },
+    {
+      "id": "local_WLF00005803",
+      "source": "local",
+      "title": "진안장학숙 입사생 다자녀(2인 이상) 가산점",
+      "organization": "전북특별자치도 진안군 행정복지국 행정지원과",
+      "summary": [
+        "진안장학숙 입사생 다자녀(2인 이상)",
+        "다자녀",
+        "전북특별자치도 진안군 행정복"
+      ],
+      "plain_desc": "장학숙 입사생 선발시 가산하여 평점(가산점 5점)",
+      "categories": [
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)",
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "진안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005803&wlfareInfoReldBztpCd=02",
+      "contact": "2918",
+      "support_type": "",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522364+09:00"
+    },
+    {
+      "id": "local_WLF00005804",
+      "source": "local",
+      "title": "다자녀가구 및 한부모가정 군산시 체육시설 사용료 및 이용료 감면",
+      "organization": "전북특별자치도 군산시 문화관광국 체육진흥과",
+      "summary": [
+        "다자녀가구 및 한부모가정 군산시 체육",
+        "다자녀",
+        "전북특별자치도 군산시 문화관"
+      ],
+      "plain_desc": "다자녀가구 및 한부모가족 공공체육시설 이용 혜택 지원 - 50% 감면",
+      "categories": [
+        "교육·훈련",
+        "문화·여가"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "한부모가구",
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005804&wlfareInfoReldBztpCd=02",
+      "contact": "3293",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522427+09:00"
+    },
+    {
+      "id": "local_WLF00005805",
+      "source": "local",
+      "title": "셋째아 이상 건강관리비 지원",
+      "organization": "전북특별자치도 부안군 보건소 건강증진과",
+      "summary": [
+        "셋째아 이상 건강관리비 지원",
+        "셋쨰아 이상 출산가정의 경제적 부담 ",
+        "전북특별자치도 부안군 보건소"
+      ],
+      "plain_desc": "셋쨰아 이상 출산가정의 경제적 부담 경감",
+      "categories": [
+        "의료·건강",
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "부안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005805&wlfareInfoReldBztpCd=02",
+      "contact": "2517",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522478+09:00"
+    },
+    {
+      "id": "local_WLF00005806",
+      "source": "local",
+      "title": "부안국민체육센터(수영장) 다자녀 가정 사용료 감면",
+      "organization": "전북특별자치도 부안군 문화체육시설사업소",
+      "summary": [
+        "부안국민체육센터(수영장) 다자녀 가정",
+        "다자녀",
+        "전북특별자치도 부안군 문화체"
+      ],
+      "plain_desc": "'부안국민체육센터(수영장) 다자녀 가정 사용료 감면' 서비스입니다. 자세한 내용은 전북특별자치도 부안군 문화체육시설사업소에 문의하세요.",
+      "categories": [
+        "문화·여가"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "부안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005806&wlfareInfoReldBztpCd=02",
+      "contact": "2650",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522525+09:00"
+    },
+    {
+      "id": "local_WLF00005807",
+      "source": "local",
+      "title": "부안미디어센터 다자녀 가정 사용료 감면",
+      "organization": "전북특별자치도 부안군 문화체육시설사업소",
+      "summary": [
+        "부안미디어센터 다자녀 가정 사용료 감",
+        "다자녀",
+        "전북특별자치도 부안군 문화체"
+      ],
+      "plain_desc": "다자녀 가정 사용료 감면",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "부안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005807&wlfareInfoReldBztpCd=02",
+      "contact": "2268",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522572+09:00"
+    },
+    {
+      "id": "local_WLF00005808",
+      "source": "local",
+      "title": "변산 오토캠핑장 관리·운영",
+      "organization": "전북특별자치도 부안군 관광복지국 관광과",
+      "summary": [
+        "변산 오토캠핑장 관리·운영",
+        "보훈대상자",
+        "전북특별자치도 부안군 관광복"
+      ],
+      "plain_desc": "부안군 캠핑장 시설을 관리·운영함으로써 변산해수욕장 대표 관광지 활성화 및 여가생활 보장 등",
+      "categories": [
+        "장애인지원",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "부안군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005808&wlfareInfoReldBztpCd=02",
+      "contact": "2671",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522632+09:00"
+    },
+    {
+      "id": "local_WLF00005809",
+      "source": "local",
+      "title": "여수시 출생기본소득",
+      "organization": "전남광주통합특별시 여수시 복지교육국 여성가족과",
+      "summary": [
+        "여수시 출생기본소득",
+        "'24년 1월 1일 출생하여 전남에 ",
+        "전남광주통합특별시 여수시 복"
+      ],
+      "plain_desc": "'24년 1월 1일 출생하여 전남에 출생신고를 하고 주민등록 주소를 둔 모든 아이에게 1~18세까지 18년간 월 10만원의 출생소득을 지원함으로써 양육부담 경감 및 결혼·출산에 대한 긍정적 인식 확산으로 도내 출생률 제고 및 지방소멸 위기 극복",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005809&wlfareInfoReldBztpCd=02",
+      "contact": "5334",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522709+09:00"
+    },
+    {
+      "id": "local_WLF00005810",
+      "source": "local",
+      "title": "둘째이상자녀 아이돌봄서비스 무료지원",
+      "organization": "전북특별자치도 남원시 자치행정국 여성가족과",
+      "summary": [
+        "둘째이상자녀 아이돌봄서비스 무료지원",
+        "- 양육공백 가정에 찾아가는 돌봄 서",
+        "전북특별자치도 남원시 자치행"
+      ],
+      "plain_desc": "- 양육공백 가정에 찾아가는 돌봄 서비스 제공으로 아이의 복지증진 및 보호자의 일, 가정 양립을 통한 가족구성원의 삶의 질 향상과양육친화적인 사회환경 조성 - 양육가정의 경제적 부담 완화로 양육부담 경감",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "남원시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005810&wlfareInfoReldBztpCd=02",
+      "contact": "4011",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522784+09:00"
+    },
+    {
+      "id": "local_WLF00005811",
+      "source": "local",
+      "title": "공공시설 이용료 면제",
+      "organization": "전북특별자치도 무주군 산업건설국 시설체육운영과",
+      "summary": [
+        "공공시설 이용료 면제",
+        "다자녀",
+        "전북특별자치도 무주군 산업건"
+      ],
+      "plain_desc": "다자녀 세대 공공시설 이용료 면제(수달수영장, 건승체련관, 반디랜드 곤충박물관, 반디랜드 천문과학관)",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "무주군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005811&wlfareInfoReldBztpCd=02",
+      "contact": "2400",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522839+09:00"
+    },
+    {
+      "id": "local_WLF00005812",
+      "source": "local",
+      "title": "영아기 육아용품 무상대여",
+      "organization": "전북특별자치도 장수군 보건의료원 의료지원과",
+      "summary": [
+        "영아기 육아용품 무상대여",
+        "영아기 양육에 필요한 육아용품의 무상",
+        "전북특별자치도 장수군 보건의"
+      ],
+      "plain_desc": "영아기 양육에 필요한 육아용품의 무상대여로 육아에 따른 가정경제의 부담완화 및 아이 키우기 좋은출산장려 환경조성",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "장수군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005812&wlfareInfoReldBztpCd=02",
+      "contact": "2816",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522907+09:00"
+    },
+    {
+      "id": "local_WLF00005813",
+      "source": "local",
+      "title": "시립예술단 기획공연 감면(50%)",
+      "organization": "전북특별자치도 군산시 시설관리사업소 예술의전당관리과",
+      "summary": [
+        "시립예술단 기획공연 감면(50%)",
+        "군산시는 다자녀(둘 이상의 자녀) 가",
+        "전북특별자치도 군산시 시설관"
+      ],
+      "plain_desc": "군산시는 다자녀(둘 이상의 자녀) 가정에 대해 시립예술단 기획공연(유료공연에 한함) 관람료의 50%를 감면함으로써 시민이 체감할 수 있는 실질적인 인구정책을 추진하고, 가족 중심의 문화 향유 기회를 확대하여 지역사회 내 여가 및 문화 활동 활성화를 도모하고자 함.",
+      "categories": [
+        "문화·여가"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005813&wlfareInfoReldBztpCd=02",
+      "contact": "2181",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.522984+09:00"
+    },
+    {
+      "id": "local_WLF00005814",
+      "source": "local",
+      "title": "작은목욕탕 관리 및 운영",
+      "organization": "전북특별자치도 장수군 행정복지국 재무과",
+      "summary": [
+        "작은목욕탕 관리 및 운영",
+        "장수군민의 건강과 복지 증진을 위하여",
+        "전북특별자치도 장수군 행정복"
+      ],
+      "plain_desc": "장수군민의 건강과 복지 증진을 위하여 작은목욕탕을 설치하고 그 관리 및 운영에 필요한 사항을 규정",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "장수군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005814&wlfareInfoReldBztpCd=02",
+      "contact": "2374",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523037+09:00"
+    },
+    {
+      "id": "local_WLF00005815",
+      "source": "local",
+      "title": "출산장려금 지원",
+      "organization": "전북특별자치도 순창군 보건의료원 보건사업과",
+      "summary": [
+        "출산장려금 지원",
+        "출산을 장려하고 산모와 신생아의 건강",
+        "전북특별자치도 순창군 보건의"
+      ],
+      "plain_desc": "출산을 장려하고 산모와 신생아의 건강관리를 위해 지원해주며 저출산 극복에 기여",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "순창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005815&wlfareInfoReldBztpCd=02",
+      "contact": "3837",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523114+09:00"
+    },
+    {
+      "id": "local_WLF00005816",
+      "source": "local",
+      "title": "다자녀 상수도 요금감면",
+      "organization": "전북특별자치도 고창군 상하수도사업소",
+      "summary": [
+        "다자녀 상수도 요금감면",
+        "다자녀",
+        "전북특별자치도 고창군 상하수"
+      ],
+      "plain_desc": "다자녀 가정의 생활에 밀접한 복지 서비스(감면)제공",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "고창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005816&wlfareInfoReldBztpCd=02",
+      "contact": "15434",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523172+09:00"
+    },
+    {
+      "id": "local_WLF00005817",
+      "source": "local",
+      "title": "시설 이용료 50% 할인",
+      "organization": "전북특별자치도 익산시 경제관광국 체육진흥과",
+      "summary": [
+        "시설 이용료 50% 할인",
+        "다자녀",
+        "전북특별자치도 익산시 경제관"
+      ],
+      "plain_desc": "다자녀 가구(2자녀 이상 가정의 부모 및 19세 미만의 자녀)에 대해 체육시설 이용 시 경제적 부담 경감 및 출산 장려",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "익산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005817&wlfareInfoReldBztpCd=02",
+      "contact": "3843",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523242+09:00"
+    },
+    {
+      "id": "local_WLF00005819",
+      "source": "local",
+      "title": "익산시 공공승마장 이용료 50% 감면(익산시민)",
+      "organization": "전북특별자치도 익산시 바이오농정국 축산과",
+      "summary": [
+        "익산시 공공승마장 이용료 50% 감면",
+        "다자녀",
+        "전북특별자치도 익산시 바이오"
+      ],
+      "plain_desc": "익산시민 기본 50% 할인 익산시민 중 13세 미만인 자녀가 2명 이상인 다자녀 가구에 대해 승마장 이용 시 경제적 부담 경감 및 출산 장려를 통한 승마인구 저변 확대와 국민 건강 증진 도모",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "익산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005819&wlfareInfoReldBztpCd=02",
+      "contact": "3156",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523319+09:00"
+    },
+    {
+      "id": "local_WLF00005820",
+      "source": "local",
+      "title": "다자녀가정 종량제봉투 지원",
+      "organization": "전북특별자치도 김제시 복지환경국 자원순환과",
+      "summary": [
+        "다자녀가정 종량제봉투 지원",
+        "다자녀",
+        "전북특별자치도 김제시 복지환"
+      ],
+      "plain_desc": "종량제봉투를 지원하여 다자녀 가정의 경제적 부담을 완화하고자 함",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "김제시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005820&wlfareInfoReldBztpCd=02",
+      "contact": "15012",
+      "support_type": "",
+      "support_cycle": "분기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523373+09:00"
+    },
+    {
+      "id": "local_WLF00005821",
+      "source": "local",
+      "title": "순창군 여성보건위생물품 지원",
+      "organization": "전북특별자치도 순창군 행정복지국 주민복지과",
+      "summary": [
+        "순창군 여성보건위생물품 지원",
+        "저소득",
+        "전북특별자치도 순창군 행정복"
+      ],
+      "plain_desc": "저소득층 여성에게 보건위생에 필요한 생리용품을 지원하여 여성들의 건강권 보장과 생리용품 가격 상승으로 인한 경제적 부담을 덜어주기 위함",
+      "categories": [
+        "의료·건강",
+        "임신·출산·육아",
+        "교육·훈련",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)",
+        "청년(19-34세)",
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "한부모가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "순창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005821&wlfareInfoReldBztpCd=02",
+      "contact": "2815",
+      "support_type": "",
+      "support_cycle": "반기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523440+09:00"
+    },
+    {
+      "id": "local_WLF00005822",
+      "source": "local",
+      "title": "다자녀가정 셋째아 고등학생 학자금 지원",
+      "organization": "전북특별자치도 정읍시 복지환경국 인재양성과",
+      "summary": [
+        "다자녀가정 셋째아 고등학생 학자금 지",
+        "다자녀",
+        "전북특별자치도 정읍시 복지환"
+      ],
+      "plain_desc": "교육비 부담으로 출산을 기피함에 따라 다자녀 가정에 학자금 지원",
+      "categories": [
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "정읍시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005822&wlfareInfoReldBztpCd=02",
+      "contact": "3336",
+      "support_type": "교육, 서민금융",
+      "support_cycle": "분기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523497+09:00"
+    },
+    {
+      "id": "local_WLF00005823",
+      "source": "local",
+      "title": "산모 신생아 건강관리 서비스 이용료 지원",
+      "organization": "전북특별자치도 임실군 보건의료원 보건사업과",
+      "summary": [
+        "산모 신생아 건강관리 서비스 이용료 ",
+        "산모의 산후 회복과 신생아의 양육을 ",
+        "전북특별자치도 임실군 보건의"
+      ],
+      "plain_desc": "산모의 산후 회복과 신생아의 양육을 지원하고, 출산 가정의 경제적 부담을 경감",
+      "categories": [
+        "의료·건강",
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "임실군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005823&wlfareInfoReldBztpCd=02",
+      "contact": "4001",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523547+09:00"
+    },
+    {
+      "id": "local_WLF00005824",
+      "source": "local",
+      "title": "전북특별자치도 다자녀가정 지원에 관한 조례",
+      "organization": "전북특별자치도 어린이창의체험관",
+      "summary": [
+        "전북특별자치도 다자녀가정 지원에 관한",
+        "다자녀",
+        "전북특별자치도 어린이창의체험"
+      ],
+      "plain_desc": "전북특별자치도민 다자녀가구 헤택",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005824&wlfareInfoReldBztpCd=02",
+      "contact": "2411",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523595+09:00"
+    },
+    {
+      "id": "local_WLF00005825",
+      "source": "local",
+      "title": "군산시 문화재 시설 이용료 및 관람료 면제",
+      "organization": "전북특별자치도 군산시 문화관광국 문화예술과",
+      "summary": [
+        "군산시 문화재 시설 이용료 및 관람료",
+        "다자녀",
+        "전북특별자치도 군산시 문화관"
+      ],
+      "plain_desc": "군산시 문화재 시설관리 및 운영에 관한 조례에 따라 다자녀 가정(시에 주민등록을 두고 있는 세대 중, 둘 이상의 자녀를 출산 또는 입양하여 양육하는 가정을 말한다. 이 경우 막내가 18세 이하)에 대해서 문화 접근성 확대 및 편의 제공으로 다자녀 가구 문화생활을 확대를 목적으로 한다.",
+      "categories": [
+        "문화·여가"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005825&wlfareInfoReldBztpCd=02",
+      "contact": "2549",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523690+09:00"
+    },
+    {
+      "id": "local_WLF00005826",
+      "source": "local",
+      "title": "임산부·다자녀가족 할인가맹점 운영",
+      "organization": "전북특별자치도 김제시 성장전략실",
+      "summary": [
+        "임산부·다자녀가족 할인가맹점 운영",
+        "다자녀",
+        "전북특별자치도 김제시 성장전"
+      ],
+      "plain_desc": "출산친화·다자녀 우대 분위기 조성",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "김제시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005826&wlfareInfoReldBztpCd=02",
+      "contact": "3036",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523735+09:00"
+    },
+    {
+      "id": "local_WLF00005827",
+      "source": "local",
+      "title": "여성문화관 사용료 및 수강료 면제",
+      "organization": "전북특별자치도 정읍시 복지환경국 인재양성과",
+      "summary": [
+        "여성문화관 사용료 및 수강료 면제",
+        "보훈대상자",
+        "전북특별자치도 정읍시 복지환"
+      ],
+      "plain_desc": "여성문화관 관리와 다양한 교육 운영으로 시민의 문화 활동 증진과 건강한 삶의 질 향상 도모",
+      "categories": [
+        "장애인지원",
+        "문화·여가",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "정읍시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005827&wlfareInfoReldBztpCd=02",
+      "contact": "2726",
+      "support_type": "서민금융",
+      "support_cycle": "반기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523797+09:00"
+    },
+    {
+      "id": "local_WLF00005828",
+      "source": "local",
+      "title": "순창군 아이랜드",
+      "organization": "전북특별자치도 순창군 행정복지국 주민복지과",
+      "summary": [
+        "순창군 아이랜드",
+        "아동을 양육하는 부모들의 경제적 부담",
+        "전북특별자치도 순창군 행정복"
+      ],
+      "plain_desc": "아동을 양육하는 부모들의 경제적 부담을 덜어주고 장난감도서관 및 실내놀이터를 제공하여 건강한 성장 발달 지원 및 쾌적한 보육환경 조성",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "순창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005828&wlfareInfoReldBztpCd=02",
+      "contact": "3164",
+      "support_type": "",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523859+09:00"
+    },
+    {
+      "id": "local_WLF00005829",
+      "source": "local",
+      "title": "순창군 아동행복수당 지원",
+      "organization": "전북특별자치도 순창군 행정복지국 주민복지과",
+      "summary": [
+        "순창군 아동행복수당 지원",
+        "순창군 아동행복수당을 시행하여 출산장",
+        "전북특별자치도 순창군 행정복"
+      ],
+      "plain_desc": "순창군 아동행복수당을 시행하여 출산장려와 아동양육환경에 대한 경제적 부담을 경감하고 안정된 양육환경을 조성하여 순창군의 저출산 극복에 기여하고자 함",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "순창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005829&wlfareInfoReldBztpCd=02",
+      "contact": "3768",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523921+09:00"
+    },
+    {
+      "id": "local_WLF00005831",
+      "source": "local",
+      "title": "행복드림 1:1 매칭사업",
+      "organization": "전북특별자치도 김제시 성장전략실",
+      "summary": [
+        "행복드림 1:1 매칭사업",
+        "다자녀",
+        "전북특별자치도 김제시 성장전"
+      ],
+      "plain_desc": "다자녀 가정과 관내 기업,단체 간 행복드림 매칭으로 지역 공동육아 분위기 확산 및 아이 키우기 좋은 환경 조성",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "김제시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005831&wlfareInfoReldBztpCd=02",
+      "contact": "2670",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.523980+09:00"
+    },
+    {
+      "id": "local_WLF00005832",
+      "source": "local",
+      "title": "국민여가캠핑장 요금 감면",
+      "organization": "전북특별자치도 정읍시 문화행정국 관광과",
+      "summary": [
+        "국민여가캠핑장 요금 감면",
+        "다자녀",
+        "전북특별자치도 정읍시 문화행"
+      ],
+      "plain_desc": "다자녀 기준 완화에 따른 캠핑장 감면 혜택 확대 제공",
+      "categories": [
+        "문화·여가"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005832&wlfareInfoReldBztpCd=02",
+      "contact": "2946",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524029+09:00"
+    },
+    {
+      "id": "local_WLF00005833",
+      "source": "local",
+      "title": "임실군 체육시설관리 운영",
+      "organization": "전북특별자치도 임실군 시설사업소",
+      "summary": [
+        "임실군 체육시설관리 운영",
+        "저출생 대응을 위한 다자녀 가구 지원",
+        "전북특별자치도 임실군 시설사"
+      ],
+      "plain_desc": "저출생 대응을 위한 다자녀 가구 지원",
+      "categories": [
+        "문화·여가"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "임실군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005833&wlfareInfoReldBztpCd=02",
+      "contact": "2192",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524099+09:00"
+    },
+    {
+      "id": "local_WLF00005834",
+      "source": "local",
+      "title": "다자녀(셋째이상) 공무원 복지포인트 지급",
+      "organization": "전북특별자치도 남원시 자치행정국 행정지원과",
+      "summary": [
+        "다자녀(셋째이상) 공무원 복지포인트 ",
+        "다자녀",
+        "전북특별자치도 남원시 자치행"
+      ],
+      "plain_desc": "ㅇ 건강하고 안정적인 직장생활을 통한 일·가정 양립 추구 ㅇ 출산 직원에 대한 복지포인트 추가 지급으로 양육에 따른 경제적 부담 경감 및 활기찬 직장 분위기 조성",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "남원시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005834&wlfareInfoReldBztpCd=02",
+      "contact": "6191",
+      "support_type": "",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524173+09:00"
+    },
+    {
+      "id": "local_WLF00005835",
+      "source": "local",
+      "title": "다자녀 인플루엔자 예방접종 지원",
+      "organization": "전북특별자치도 고창군 보건소",
+      "summary": [
+        "다자녀 인플루엔자 예방접종 지원",
+        "계절 인플루엔자 예방접종을 통해 군민",
+        "전북특별자치도 고창군 보건소"
+      ],
+      "plain_desc": "계절 인플루엔자 예방접종을 통해 군민 질병 예방 및 건강증진 도모",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "고창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005835&wlfareInfoReldBztpCd=02",
+      "contact": "2574",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524223+09:00"
+    },
+    {
+      "id": "local_WLF00005836",
+      "source": "local",
+      "title": "순창군 용궐산 자연휴양림 관리 및 운영(다자녀 가정 용궐산 자연휴양림 입장료 감면)",
+      "organization": "전북특별자치도 순창군 경제산업국 산림공원과",
+      "summary": [
+        "순창군 용궐산 자연휴양림 관리 및 운",
+        "다자녀",
+        "전북특별자치도 순창군 경제산"
+      ],
+      "plain_desc": "다자녀 가정(현재 만19세미만 자녀 2인이상) 및 난임부부에 대한 입장료 면제를 통한 복지서비스 제공",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)",
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "순창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005836&wlfareInfoReldBztpCd=02",
+      "contact": "3645",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524295+09:00"
+    },
+    {
+      "id": "local_WLF00005837",
+      "source": "local",
+      "title": "출산장려금 지원",
+      "organization": "전북특별자치도 고창군 보건소 건강증진과",
+      "summary": [
+        "출산장려금 지원",
+        "고창군에 거주하는 임산부와 영유아의 ",
+        "전북특별자치도 고창군 보건소"
+      ],
+      "plain_desc": "고창군에 거주하는 임산부와 영유아의 건강 유지, 증진 및 출산율 감소에 따른 경제적 부담 해소",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "고창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005837&wlfareInfoReldBztpCd=02",
+      "contact": "3902",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524350+09:00"
+    },
+    {
+      "id": "local_WLF00005838",
+      "source": "local",
+      "title": "다자녀 차량 구입에 대한 취득세 감면",
+      "organization": "전북특별자치도 남원시 자치행정국 재정과",
+      "summary": [
+        "다자녀 차량 구입에 대한 취득세 감면",
+        "다자녀",
+        "전북특별자치도 남원시 자치행"
+      ],
+      "plain_desc": "다자녀 가정 차량 구입 시 취득세 감면으로 비용 부담 완화",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "남원시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005838&wlfareInfoReldBztpCd=02",
+      "contact": "15251",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524403+09:00"
+    },
+    {
+      "id": "local_WLF00005839",
+      "source": "local",
+      "title": "임신출생축하용품 지원",
+      "organization": "전북특별자치도 고창군 보건소 건강증진과",
+      "summary": [
+        "임신출생축하용품 지원",
+        "고창군에 거주하는 임산부와 영유아의 ",
+        "전북특별자치도 고창군 보건소"
+      ],
+      "plain_desc": "고창군에 거주하는 임산부와 영유아의 건강 유지·증진 및 출산율 저하에 따른 경제적 부담을 해소",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "고창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005839&wlfareInfoReldBztpCd=02",
+      "contact": "2891",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524458+09:00"
+    },
+    {
+      "id": "local_WLF00005840",
+      "source": "local",
+      "title": "다자녀 가구 상수도, 하수도 요금 감면",
+      "organization": "전북특별자치도 남원시 상수도사업소",
+      "summary": [
+        "다자녀 가구 상수도, 하수도 요금 감",
+        "다자녀",
+        "전북특별자치도 남원시 상수도"
+      ],
+      "plain_desc": "다자녀가구에 상수도 요금을 감면하여 출산, 육아에 따른 경제적 부담 감소 효과 기대",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "남원시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005840&wlfareInfoReldBztpCd=02",
+      "contact": "6403",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524517+09:00"
+    },
+    {
+      "id": "local_WLF00005841",
+      "source": "local",
+      "title": "둘째아 이상 가정 체육시설 이용료 50%감면",
+      "organization": "전북특별자치도 정읍시 관광체육국 시설운영과",
+      "summary": [
+        "둘째아 이상 가정 체육시설 이용료 5",
+        "다자녀 지원 정책 사업",
+        "전북특별자치도 정읍시 관광체"
+      ],
+      "plain_desc": "다자녀 지원 정책 사업",
+      "categories": [
+        "교육·훈련",
+        "문화·여가"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "정읍시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005841&wlfareInfoReldBztpCd=02",
+      "contact": "2755",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524563+09:00"
+    },
+    {
+      "id": "local_WLF00005842",
+      "source": "local",
+      "title": "산후조리비 지원",
+      "organization": "전북특별자치도 고창군 보건소 건강증진과",
+      "summary": [
+        "산후조리비 지원",
+        "고창군에 거주하는 출산모의 산후 건강",
+        "전북특별자치도 고창군 보건소"
+      ],
+      "plain_desc": "고창군에 거주하는 출산모의 산후 건강관리를 위한 산후조리비 지원으로 경제적 부담 완화와 출산환경 조성",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "고창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005842&wlfareInfoReldBztpCd=02",
+      "contact": "2830",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524613+09:00"
+    },
+    {
+      "id": "local_WLF00005843",
+      "source": "local",
+      "title": "다자녀 상수도 요금감면",
+      "organization": "전북특별자치도 순창군 경제산업국 상하수도과",
+      "summary": [
+        "다자녀 상수도 요금감면",
+        "다자녀",
+        "전북특별자치도 순창군 경제산"
+      ],
+      "plain_desc": "다자녀 가정의 생할에 밀접한 복지 서비스(감면)제공",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "순창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005843&wlfareInfoReldBztpCd=02",
+      "contact": "4869",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524665+09:00"
+    },
+    {
+      "id": "local_WLF00005846",
+      "source": "local",
+      "title": "아이돌봄서비스 본인부담금 지원",
+      "organization": "전북특별자치도 고창군 관광복지국 인재양성과",
+      "summary": [
+        "아이돌봄서비스 본인부담금 지원",
+        "다문화·탈북민",
+        "전북특별자치도 고창군 관광복"
+      ],
+      "plain_desc": "- 아이돌봄서비스 이용자 본인부담금 지원으로 자녀 양육의 경제부담 경감 - 일·가정 양립 지원으로 가족구성원의 삶의 질 향상 및 저출산 해소",
+      "categories": [
+        "임신·출산·육아",
+        "문화·여가"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "한부모가구",
+        "다자녀가구",
+        "다문화가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "고창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005846&wlfareInfoReldBztpCd=02",
+      "contact": "4042",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524737+09:00"
+    },
+    {
+      "id": "local_WLF00005847",
+      "source": "local",
+      "title": "강진품애(愛) 청년 주거비 지원사업",
+      "organization": "전남광주통합특별시 강진군 기획행정국 인구정책과",
+      "summary": [
+        "강진품애(愛) 청년 주거비 지원사업",
+        "다문화·탈북민",
+        "전남광주통합특별시 강진군 기"
+      ],
+      "plain_desc": "강진군으로 전입한 청년층의 월세 비용을 지원하여 외부 인구 유입 활성화 도모, 청년층의 실 지출 비용 중 부담이 가장 큰 주거비를 지원하여 경제적 부담 경감",
+      "categories": [
+        "주거·임대",
+        "문화·여가"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "한부모가구",
+        "다자녀가구",
+        "다문화가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005847&wlfareInfoReldBztpCd=02",
+      "contact": "8553",
+      "support_type": "입양·위탁, 서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524815+09:00"
+    },
+    {
+      "id": "local_WLF00005848",
+      "source": "local",
+      "title": "노인요양시설 종사자 특별수당",
+      "organization": "전남광주통합특별시 담양군 행정국 향촌복지과",
+      "summary": [
+        "노인요양시설 종사자 특별수당",
+        "노인요양시설은 장기요양보험시행(200",
+        "전남광주통합특별시 담양군 행"
+      ],
+      "plain_desc": "노인요양시설은 장기요양보험시행(2008. 7.)에 따라 장기요양급여로 운영중이나, 종사자 인건비는 최저임금 수준으로 처우개선을 통한 사기진작 및 서비스 질 향상 도모",
+      "categories": [
+        "노인돌봄",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005848&wlfareInfoReldBztpCd=02",
+      "contact": "8633",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524876+09:00"
+    },
+    {
+      "id": "local_WLF00005849",
+      "source": "local",
+      "title": "서울형 가사서비스 지원사업",
+      "organization": "서울특별시 여성가족실 가족담당관",
+      "summary": [
+        "서울형 가사서비스 지원사업",
+        "다자녀",
+        "서울특별시 여성가족실 가족담"
+      ],
+      "plain_desc": "서울시 거주 중위소득 180%이하 임산부 맞벌이 다자녀 가정에게 가사서비스를 지원하여 일생활균형 지원 및 아이키우기 좋은환경 조성",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "서울특별시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005849&wlfareInfoReldBztpCd=02",
+      "contact": "55990",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.524935+09:00"
+    },
+    {
+      "id": "local_WLF00005850",
+      "source": "local",
+      "title": "전라남도ㆍ시군 출생기본소득 지원",
+      "organization": "전남광주통합특별시 인구청년이민국 인구정책과",
+      "summary": [
+        "전라남도ㆍ시군 출생기본소득 지원",
+        "'24년 1월 1일부터 출생하여 전남",
+        "전남광주통합특별시 인구청년이"
+      ],
+      "plain_desc": "'24년 1월 1일부터 출생하여 전남에 출생신고를 하고 주민등록 주소를 둔 모든 아이에게 1~18세까지 18년간 출생기본소득을 지원함으로써 양육부담 경감 및 결혼·출산에 대한 긍정적 인식 확산으로 도내 출생률 제고 및 지방소멸 위기 극복",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005850&wlfareInfoReldBztpCd=02",
+      "contact": "18995",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525009+09:00"
+    },
+    {
+      "id": "local_WLF00005851",
+      "source": "local",
+      "title": "농촌유학 지원사업",
+      "organization": "전남광주통합특별시 영광군 자치행정국 인구일자리과",
+      "summary": [
+        "농촌유학 지원사업",
+        "농촌 유학 가구 주거비 등 유학경비 ",
+        "전남광주통합특별시 영광군 자"
+      ],
+      "plain_desc": "농촌 유학 가구 주거비 등 유학경비 지원으로 안정적 정착 유도 및 지역 경제활동 가능 인구 유입과 농촌마을 공동체 활성화를 위함",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)",
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005851&wlfareInfoReldBztpCd=02",
+      "contact": "9669",
+      "support_type": "서민금융",
+      "support_cycle": "반기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525090+09:00"
+    },
+    {
+      "id": "local_WLF00005854",
+      "source": "local",
+      "title": "용인시 사랑의집 운영비 지원",
+      "organization": "경기도 용인시 복지여성국 노인복지과",
+      "summary": [
+        "용인시 사랑의집 운영비 지원",
+        "저소득",
+        "경기도 용인시 복지여성국 노"
+      ],
+      "plain_desc": "노후의 안정된 생활을 도모하고자 한다. 또한, 지역사회 복지/보건/교육 등 자원 네트워크를 활용하여 지역주민 및 지역 내 홀몸 어르신들에게 정보를 제공하고, 교육장 등 공간 공유를 통해 지역주민과 더불어 살아가는 지역사회 공동체 실현",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경기도"
+        ],
+        "districts": [
+          "용인시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005854&wlfareInfoReldBztpCd=02",
+      "contact": "2911",
+      "support_type": "",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525176+09:00"
+    },
+    {
+      "id": "local_WLF00005855",
+      "source": "local",
+      "title": "연수구 산후조리비용 지원사업",
+      "organization": "인천광역시 연수구 보건소 건강증진과",
+      "summary": [
+        "연수구 산후조리비용 지원사업",
+        "인천광역시 연수구에 거주하는 산모의 ",
+        "인천광역시 연수구 보건소 건"
+      ],
+      "plain_desc": "인천광역시 연수구에 거주하는 산모의 건강증진을 도모하고 출산에 따른 경제적 부담을 완화하여 출산 친화적인 환경 조성에 기여",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "인천광역시"
+        ],
+        "districts": [
+          "연수구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005855&wlfareInfoReldBztpCd=02",
+      "contact": "8988",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525243+09:00"
+    },
+    {
+      "id": "local_WLF00005857",
+      "source": "local",
+      "title": "부산형 통합돌봄사업",
+      "organization": "부산광역시 사회복지국 돌봄복지과",
+      "summary": [
+        "부산형 통합돌봄사업",
+        "시민 누구나 사는 곳에서 건강하고 행",
+        "부산광역시 사회복지국 돌봄복"
+      ],
+      "plain_desc": "시민 누구나 사는 곳에서 건강하고 행복하게 생활할 수 있도록 가사, 식사, 일상생활돌봄 등 다양한 돌봄 서비스를 제공",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005857&wlfareInfoReldBztpCd=02",
+      "contact": "19006",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525298+09:00"
+    },
+    {
+      "id": "local_WLF00005860",
+      "source": "local",
+      "title": "영천시 청년근로자 월세 지원",
+      "organization": "경상북도 영천시 경제환경산업국 일자리노사과",
+      "summary": [
+        "영천시 청년근로자 월세 지원",
+        "경제적 어려움을 겪는 청년층의 주거비",
+        "경상북도 영천시 경제환경산업"
+      ],
+      "plain_desc": "경제적 어려움을 겪는 청년층의 주거비 부담 경감",
+      "categories": [
+        "주거·임대",
+        "취업·창업"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경상북도"
+        ],
+        "districts": [
+          "영천시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005860&wlfareInfoReldBztpCd=02",
+      "contact": "8547",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525385+09:00"
+    },
+    {
+      "id": "local_WLF00005861",
+      "source": "local",
+      "title": "울부심 생활+ 조부모 손주 돌봄 수당",
+      "organization": "울산광역시 복지보훈여성국 복지정책과",
+      "summary": [
+        "울부심 생활+ 조부모 손주 돌봄 수당",
+        "부모급여를 받는 0~1세 영아와 보육",
+        "울산광역시 복지보훈여성국 복"
+      ],
+      "plain_desc": "부모급여를 받는 0~1세 영아와 보육을 받는 3~5세 유아 사이의 양육 공백을 해소하여 아이 낳고 기르기 좋은 울산의 아동 양육 환경을 조성",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "울산광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005861&wlfareInfoReldBztpCd=02",
+      "contact": "32729",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525450+09:00"
+    },
+    {
+      "id": "local_WLF00006230",
+      "source": "local",
+      "title": "방문의료지원사업",
+      "organization": "전북특별자치도 장수군 행정복지국 주민복지과",
+      "summary": [
+        "방문의료지원사업",
+        "장애인",
+        "전북특별자치도 장수군 행정복"
+      ],
+      "plain_desc": "질병·부상 등으로 거동이 불편한 노인, 장애인, 만성질환자 등이 자신의 집에서 제 때 의료서비스를 받을 수 있도록 지원해 의료 사각지대 해소",
+      "categories": [
+        "의료·건강",
+        "임신·출산·육아",
+        "장애인지원"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "장수군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006230&wlfareInfoReldBztpCd=02",
+      "contact": "6664",
+      "support_type": "신체건강, 임신·출산, 서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525513+09:00"
+    },
+    {
+      "id": "local_WLF00006231",
+      "source": "local",
+      "title": "장수군 도시락 배달 사업",
+      "organization": "전북특별자치도 장수군 행정복지국 주민복지과",
+      "summary": [
+        "장수군 도시락 배달 사업",
+        "장애인",
+        "전북특별자치도 장수군 행정복"
+      ],
+      "plain_desc": "결식 우려가 높은 통합돌봄 대상자에게 영양 도시락을 지원해 영양 결핍 해소 및 건강 증진 도모",
+      "categories": [
+        "의료·건강",
+        "임신·출산·육아",
+        "장애인지원"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "장수군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006231&wlfareInfoReldBztpCd=02",
+      "contact": "4501",
+      "support_type": "신체건강, 임신·출산",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525574+09:00"
+    },
+    {
+      "id": "local_WLF00006232",
+      "source": "local",
+      "title": "퇴원환자 지역사회 연계사업",
+      "organization": "전북특별자치도 장수군 행정복지국 주민복지과",
+      "summary": [
+        "퇴원환자 지역사회 연계사업",
+        "장애인",
+        "전북특별자치도 장수군 행정복"
+      ],
+      "plain_desc": "골절·낙상 등 수술 후 급성기병원 퇴원(예정)환자가 지역사회로 재가복귀 하여 계속해서 건강한 생활을 유지할 수 있도록 신속하게 돌봄서비스 연계할 수 있는 기반 마련",
+      "categories": [
+        "의료·건강",
+        "임신·출산·육아",
+        "장애인지원"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "장수군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006232&wlfareInfoReldBztpCd=02",
+      "contact": "6116",
+      "support_type": "신체건강, 임신·출산",
+      "support_cycle": "기타",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525644+09:00"
+    },
+    {
+      "id": "local_WLF00006233",
+      "source": "local",
+      "title": "장수군 주거환경 개선 사업",
+      "organization": "전북특별자치도 장수군 행정복지국 주민복지과",
+      "summary": [
+        "장수군 주거환경 개선 사업",
+        "장애인",
+        "전북특별자치도 장수군 행정복"
+      ],
+      "plain_desc": "노쇠, 질병, 장애 등으로 거동이 불편한 대상자가 자신의 집에서 안전하게 거주할 수 있도록 주거환경 개선",
+      "categories": [
+        "주거·임대",
+        "의료·건강",
+        "장애인지원"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "장수군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006233&wlfareInfoReldBztpCd=02",
+      "contact": "4403",
+      "support_type": "신체건강",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525702+09:00"
+    },
+    {
+      "id": "local_WLF00006240",
+      "source": "local",
+      "title": "안동시 식사배달",
+      "organization": "경상북도 안동시 평생복지국 노인장애인과",
+      "summary": [
+        "안동시 식사배달",
+        "장기요양급여 제도 진입 전",
+        "경상북도 안동시 평생복지국 "
+      ],
+      "plain_desc": "장기요양급여 제도 진입 전, 식사 지원의 욕구가 있는 통합돌봄 대상자에게 식사 제공 및 배달 서비스를 지원",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경상북도"
+        ],
+        "districts": [
+          "안동시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006240&wlfareInfoReldBztpCd=02",
+      "contact": "8558",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525752+09:00"
+    },
+    {
+      "id": "local_WLF00006243",
+      "source": "local",
+      "title": "안동시 틈새방문요양",
+      "organization": "경상북도 안동시 평생복지국 노인장애인과",
+      "summary": [
+        "안동시 틈새방문요양",
+        "통합돌봄 대상자 방문요양 한시 서비스",
+        "경상북도 안동시 평생복지국 "
+      ],
+      "plain_desc": "통합돌봄 대상자 방문요양 한시 서비스를 제공하여 일상생활 지지",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경상북도"
+        ],
+        "districts": [
+          "안동시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006243&wlfareInfoReldBztpCd=02",
+      "contact": "7707",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525794+09:00"
+    },
+    {
+      "id": "local_WLF00006244",
+      "source": "local",
+      "title": "노숙인시설 종사자 웰빙보조비",
+      "organization": "경기도 화성시 돌봄복지국 복지정책과",
+      "summary": [
+        "노숙인시설 종사자 웰빙보조비",
+        "노숙인 시설 종사자 매월 웰빙보조비 ",
+        "경기도 화성시 돌봄복지국 복"
+      ],
+      "plain_desc": "노숙인 시설 종사자 매월 웰빙보조비 지원을 통한 처우 및 지위 향상",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경기도"
+        ],
+        "districts": [
+          "화성시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006244&wlfareInfoReldBztpCd=02",
+      "contact": "2854",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525843+09:00"
+    },
+    {
+      "id": "local_WLF00006259",
+      "source": "local",
+      "title": "일상생활돌봄(가사지원)",
+      "organization": "경상북도 영양군 행정복지국 주민복지과",
+      "summary": [
+        "일상생활돌봄(가사지원)",
+        "노쇠",
+        "경상북도 영양군 행정복지국 "
+      ],
+      "plain_desc": "노쇠, 장애, 질병, 사고 등으로 일상생활 수행에 어려움을 겪는 사람이 살던 곳에서 계속하여 건강한 생활을 영위할 수 있도록 의료ㆍ요양 등 돌봄 지원을 통합ㆍ연계하여 제공하며, 국민의 건강하고 인간다운 생활을 유지하고 증진하는 데에 이바지함을 목적으로 함",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경상북도"
+        ],
+        "districts": [
+          "영양군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006259&wlfareInfoReldBztpCd=02",
+      "contact": "7996",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525918+09:00"
+    },
+    {
+      "id": "local_WLF00006261",
+      "source": "local",
+      "title": "함양군 통합돌봄사업",
+      "organization": "경상남도 함양군 경제복지국 노인복지과",
+      "summary": [
+        "함양군 통합돌봄사업",
+        "함양 군민들이 함양군에서 계속하여 건",
+        "경상남도 함양군 경제복지국 "
+      ],
+      "plain_desc": "함양 군민들이 함양군에서 계속하여 건강하고 인간다운 생활을 유지하고 증진할 수 있도록 함양‘安’에서 이웃과 함께 안전하고 존엄한 삶을 이어가는 함양형 통합돌봄 실현",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경상남도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006261&wlfareInfoReldBztpCd=02",
+      "contact": "6288",
+      "support_type": "",
+      "support_cycle": "기타",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.525979+09:00"
+    },
+    {
+      "id": "local_WLF00006262",
+      "source": "local",
+      "title": "모바일 뇌건강 프로그램, 브레인핏45",
+      "organization": "서울특별시 시민건강국 정신건강과",
+      "summary": [
+        "모바일 뇌건강 프로그램, 브레인핏45",
+        "45세부터 시작하는 일상 속 치매 예",
+        "서울특별시 시민건강국 정신건"
+      ],
+      "plain_desc": "45세부터 시작하는 일상 속 치매 예방 ․ 관리를 위한 「모바일 뇌 건강 서비스 운영」으로 치매 유병률을 낮추고 사회적 비용 경감 기여하고자 합니다.",
+      "categories": [
+        "의료·건강"
+      ],
+      "age_groups": [
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "서울특별시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006262&wlfareInfoReldBztpCd=02",
+      "contact": "3655",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.526041+09:00"
+    },
+    {
+      "id": "local_WLF00006280",
+      "source": "local",
+      "title": "평창군 노인 목욕비 및 이미용비 지원사업",
+      "organization": "강원특별자치도 평창군 행정지원국 가족복지과",
+      "summary": [
+        "평창군 노인 목욕비 및 이미용비 지원",
+        "어르신들의 개인위생 및 건강증진 도모",
+        "강원특별자치도 평창군 행정지"
+      ],
+      "plain_desc": "어르신들의 개인위생 및 건강증진 도모 및 삶의 질 향상",
+      "categories": [
+        "노인돌봄"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "강원특별자치도"
+        ],
+        "districts": [
+          "평창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006280&wlfareInfoReldBztpCd=02",
+      "contact": "3176",
+      "support_type": "",
+      "support_cycle": "반기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.526119+09:00"
+    },
+    {
+      "id": "local_WLF00006281",
+      "source": "local",
+      "title": "방학기간 초등아동 점심도시락 배달비 지원사업",
+      "organization": "전남광주통합특별시 광양시 교육보육국 여성가족과",
+      "summary": [
+        "방학기간 초등아동 점심도시락 배달비 ",
+        "❍ 방학기간 초등아동 가구에 점심도시",
+        "전남광주통합특별시 광양시 교"
+      ],
+      "plain_desc": "❍ 방학기간 초등아동 가구에 점심도시락 배달을 지원하여 양육부담을 완화하고 맞벌이 가정 등 돌봄공백을 해소 ❍ 방학기간 맞벌이·한부모 가정의 가장 큰 고민인 자녀의 식사 걱정 해결 및 소득 수준 무관 초등아동들의 든든한 한끼 해결",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "한부모가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006281&wlfareInfoReldBztpCd=02",
+      "contact": "5864",
+      "support_type": "",
+      "support_cycle": "반기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-20T06:08:30.526205+09:00"
     }
   ]
 }
