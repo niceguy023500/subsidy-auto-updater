@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T07:06:11.215604+09:00",
+    "last_updated": "2026-12-28T07:06:13.416807+09:00",
     "last_updated_kst": "2026년 12월 28일 07:06",
-    "total_count": 5261,
+    "total_count": 5299,
     "total_fetched_from_api": 5299
   },
   "items": [
@@ -206288,6 +206288,1482 @@
       "support_cycle": "월",
       "gemini_ok": true,
       "updated_at": "2026-12-28T07:06:11.215509+09:00"
+    },
+    {
+      "id": "local_WLF00006540",
+      "source": "local",
+      "title": "저소득장애인가정 안심장비 지원 사업",
+      "organization": "전북특별자치도 군산시 복지교육국 경로장애인과",
+      "summary": [
+        "저소득장애인가정 안심장비 지원 사업",
+        "장애인",
+        "전북특별자치도 군산시 복지교"
+      ],
+      "plain_desc": "- 장애인은 범죄 발생 시 피해 회복보다 사전 예방이 중요함에도 불구하고, 예방 중심 정책이 부재함 - 기존 치안정책과 복지서비스 간 연계 부족으로 범죄예방 대상에서 장애인이 소외됨 -「장애인복지법」 제30조에 따른 국가･지자체의 범죄예방 책무를 실현할 구체 사업 필요 - 실효성 있는 장비 지원과 지역사회 기반 안전망 구축으로 복지사각지대 해소 가능",
+      "categories": [
+        "장애인지원",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "군산시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006540&wlfareInfoReldBztpCd=02",
+      "contact": "1525",
+      "support_type": "안전·위기",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414311+09:00"
+    },
+    {
+      "id": "local_WLF00006541",
+      "source": "local",
+      "title": "신혼부부 및 청년 전세자금 대출이자 지원사업",
+      "organization": "전북특별자치도 건설교통국 주택건축과",
+      "summary": [
+        "신혼부부 및 청년 전세자금 대출이자 ",
+        "주거지원이 필요한 무주택 민간주택에 ",
+        "전북특별자치도 건설교통국 주"
+      ],
+      "plain_desc": "주거지원이 필요한 무주택 민간주택에 거주하는 신혼부부와 청년이 장기임대주택에 거주할 수 있도록 전세자금 대출이자를 지원하여 주거안정과 주거수준 향상 기여",
+      "categories": [
+        "주거·임대"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006541&wlfareInfoReldBztpCd=02",
+      "contact": "4336",
+      "support_type": "서민금융",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414397+09:00"
+    },
+    {
+      "id": "local_WLF00006542",
+      "source": "local",
+      "title": "전세피해 주택임차인 이사비 지원",
+      "organization": "전북특별자치도 건설교통국 주택건축과",
+      "summary": [
+        "전세피해 주택임차인 이사비 지원",
+        "전세사기 피해 임차인들의 조속한 안정",
+        "전북특별자치도 건설교통국 주"
+      ],
+      "plain_desc": "전세사기 피해 임차인들의 조속한 안정과 경제적 부담 완화를 위해 이사비 지원",
+      "categories": [
+        "주거·임대"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006542&wlfareInfoReldBztpCd=02",
+      "contact": "1923",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414449+09:00"
+    },
+    {
+      "id": "local_WLF00006543",
+      "source": "local",
+      "title": "장애인가정 출산지원금 지원",
+      "organization": "부산광역시 동래구 복지가족국 노인장애인돌봄과",
+      "summary": [
+        "장애인가정 출산지원금 지원",
+        "장애인",
+        "부산광역시 동래구 복지가족국"
+      ],
+      "plain_desc": "장애인가정에 출산지원금을 지원함으로써 안정적인 출산과 양육환경을 조성하고 사회적 통합에 기여",
+      "categories": [
+        "임신·출산·육아",
+        "장애인지원",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "동래구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006543&wlfareInfoReldBztpCd=02",
+      "contact": "1899",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "부정기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414518+09:00"
+    },
+    {
+      "id": "local_WLF00006544",
+      "source": "local",
+      "title": "외국인 아동 보육료 지원",
+      "organization": "전북특별자치도 순창군 행정복지국 주민복지과",
+      "summary": [
+        "외국인 아동 보육료 지원",
+        "순창군 관내 어린이집을 이용하는 외국",
+        "전북특별자치도 순창군 행정복"
+      ],
+      "plain_desc": "순창군 관내 어린이집을 이용하는 외국인 아동에게 보육료를 지원하여 균등한 보육기회를 보장하고 안전적인 보육환경을 조성하고자 함",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "다문화가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "순창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006544&wlfareInfoReldBztpCd=02",
+      "contact": "1572",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414581+09:00"
+    },
+    {
+      "id": "local_WLF00006545",
+      "source": "local",
+      "title": "부산광역시 경계선지능인 지원 사업",
+      "organization": "부산광역시 사회복지국 복지정책과",
+      "summary": [
+        "부산광역시 경계선지능인 지원 사업",
+        "ㅇ 경계선지능인 진단검사 지원 - 목",
+        "부산광역시 사회복지국 복지정"
+      ],
+      "plain_desc": "ㅇ 경계선지능인 진단검사 지원 - 목적 : 학령기 아동․청소년 경계선지능 진단검사 비용 부담 경감 및 조기진단․발굴 ㅇ 경계선지능 진로탐색 및 사회성 향상 지원 - 목적 : 경계선지능인의 사회구성원으로서 역할 도모, 고립․은둔되지 않도록 자립 지원, 실질적 자립 역량 강화",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)",
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006545&wlfareInfoReldBztpCd=02",
+      "contact": "2760",
+      "support_type": "",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414665+09:00"
+    },
+    {
+      "id": "local_WLF00006546",
+      "source": "local",
+      "title": "다함께돌봄센터 간식비 지원",
+      "organization": "전북특별자치도 정읍시 복지환경국 여성가족과",
+      "summary": [
+        "다함께돌봄센터 간식비 지원",
+        "다함께돌봄센터를 이용하는 아동들에게 ",
+        "전북특별자치도 정읍시 복지환"
+      ],
+      "plain_desc": "다함께돌봄센터를 이용하는 아동들에게 균형 잡힌 간식 제공",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "정읍시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006546&wlfareInfoReldBztpCd=02",
+      "contact": "1736",
+      "support_type": "서민금융",
+      "support_cycle": "반기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414714+09:00"
+    },
+    {
+      "id": "local_WLF00006547",
+      "source": "local",
+      "title": "출산축하금",
+      "organization": "부산광역시 부산진구 주민복지국 가족지원과",
+      "summary": [
+        "출산축하금",
+        "자녀를 출산한 가정에 출산축하금을 지",
+        "부산광역시 부산진구 주민복지"
+      ],
+      "plain_desc": "자녀를 출산한 가정에 출산축하금을 지원하여 양육에 대한 경제적 부담을 완화하고자 함",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "부산진구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006547&wlfareInfoReldBztpCd=02",
+      "contact": "2313",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414763+09:00"
+    },
+    {
+      "id": "local_WLF00006548",
+      "source": "local",
+      "title": "외국인 자녀 보육료 지원",
+      "organization": "전북특별자치도 고창군 관광복지국 인재양성과",
+      "summary": [
+        "외국인 자녀 보육료 지원",
+        "다문화·탈북민",
+        "전북특별자치도 고창군 관광복"
+      ],
+      "plain_desc": "외국인 자녀의 보육권을 보장하고, 조기 사회통합 기반을 조성하여 지역사회 내 차별 없는 보육환경 구축 및 아동 인권 보장 실현",
+      "categories": [
+        "임신·출산·육아",
+        "문화·여가"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "다자녀가구",
+        "다문화가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "고창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006548&wlfareInfoReldBztpCd=02",
+      "contact": "3309",
+      "support_type": "",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414828+09:00"
+    },
+    {
+      "id": "local_WLF00006549",
+      "source": "local",
+      "title": "학교 밖 청소년 검정고시 합격 축하금 지원",
+      "organization": "부산광역시 동래구 복지가족국 아동청소년과",
+      "summary": [
+        "학교 밖 청소년 검정고시 합격 축하금",
+        "학교 밖 청소년들의 학업 복귀와 사회",
+        "부산광역시 동래구 복지가족국"
+      ],
+      "plain_desc": "학교 밖 청소년들의 학업 복귀와 사회진입(자립)을 위한 동기 부여 및 소외와 불평등 해소를 통한 보편적 교육 복지 실현",
+      "categories": [
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "동래구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006549&wlfareInfoReldBztpCd=02",
+      "contact": "2335",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414888+09:00"
+    },
+    {
+      "id": "local_WLF00006550",
+      "source": "local",
+      "title": "고립 은둔 청년 지원 '세상 밖으로 한 걸음'",
+      "organization": "경상남도 교육청년국 청년정책과",
+      "summary": [
+        "고립 은둔 청년 지원 '세상 밖으로 ",
+        "정책 사각지대에 놓인 고립 은둔 청년",
+        "경상남도 교육청년국 청년정책"
+      ],
+      "plain_desc": "정책 사각지대에 놓인 고립 은둔 청년에 대한 선제적 개입을 통한 일상복귀 지원",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경상남도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006550&wlfareInfoReldBztpCd=02",
+      "contact": "2207",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414940+09:00"
+    },
+    {
+      "id": "local_WLF00006551",
+      "source": "local",
+      "title": "평창군 저소득층 노인안질환(백내장) 수술비 지원",
+      "organization": "강원특별자치도 평창군 보건의료원 의료지원과",
+      "summary": [
+        "평창군 저소득층 노인안질환(백내장) ",
+        "노인안질환(백내장) 수술비 지원을 통",
+        "강원특별자치도 평창군 보건의"
+      ],
+      "plain_desc": "노인안질환(백내장) 수술비 지원을 통한 노인 및 가족의 의료비 부담 경감",
+      "categories": [
+        "노인돌봄",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "강원특별자치도"
+        ],
+        "districts": [
+          "평창군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006551&wlfareInfoReldBztpCd=02",
+      "contact": "1698",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.414992+09:00"
+    },
+    {
+      "id": "local_WLF00006552",
+      "source": "local",
+      "title": "저소득 어르신 틀니 지원",
+      "organization": "전남광주통합특별시 영광군 보건소 건강증진과",
+      "summary": [
+        "저소득 어르신 틀니 지원",
+        "저소득",
+        "전남광주통합특별시 영광군 보"
+      ],
+      "plain_desc": "저소득 어르신에 틀니 시술 비용을 지원하여 경제적 부담을 경감시키고, 저작기능 회복으로 건강한 노후생활 영위",
+      "categories": [
+        "노인돌봄",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006552&wlfareInfoReldBztpCd=02",
+      "contact": "1604",
+      "support_type": "서민금융",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415056+09:00"
+    },
+    {
+      "id": "local_WLF00006553",
+      "source": "local",
+      "title": "제주공항 공항소음대책지역 초등학교 입학 축하금 지원사업",
+      "organization": "제주특별자치도 교통항공국 공항확충지원과",
+      "summary": [
+        "제주공항 공항소음대책지역 초등학교 입",
+        "- 항공기 소음 피해에 대한 책무성을",
+        "제주특별자치도 교통항공국 공"
+      ],
+      "plain_desc": "- 항공기 소음 피해에 대한 책무성을 강화하고, 기존 제주공항 공항소음지역 내 고등학교, 대학생 장학금 지원에 상응하여 초등학생의 교육복지 형평성을 고려한 차별없는 교육복지 실현 - 항공기 소음으로 인한 피해가 있지만 '아이 낳고, 키우기 좋은 지역, 살고 싶은 지역'인 제주도를 만들어 나가기 위한 항공기 소음 피해 학력아동 지원 혜택 강화",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "제주특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006553&wlfareInfoReldBztpCd=02",
+      "contact": "2506",
+      "support_type": "교육, 서민금융",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415152+09:00"
+    },
+    {
+      "id": "local_WLF00006554",
+      "source": "local",
+      "title": "3만원 주택",
+      "organization": "제주특별자치도 건설주택국 주택토지과",
+      "summary": [
+        "3만원 주택",
+        "- 저출생·청년인구 유출에 대응한 제",
+        "제주특별자치도 건설주택국 주"
+      ],
+      "plain_desc": "- 저출생·청년인구 유출에 대응한 제주도민 체감형 주거 정책 - 신혼부부유형 공공임대주택 입주가구에 임대료 지원을 통해 주거비 부담을 완화하여 결혼 및 출산으로 이어지는 선순환 구조 만들기 위함",
+      "categories": [
+        "주거·임대"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "제주특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006554&wlfareInfoReldBztpCd=02",
+      "contact": "2708",
+      "support_type": "서민금융",
+      "support_cycle": "분기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415244+09:00"
+    },
+    {
+      "id": "local_WLF00006555",
+      "source": "local",
+      "title": "민간가정어린이집 차액보육료 지원",
+      "organization": "세종특별자치시 보건복지국 인구여성가족과",
+      "summary": [
+        "민간가정어린이집 차액보육료 지원",
+        "정부 미지원 어린이집(민간",
+        "세종특별자치시 보건복지국 인"
+      ],
+      "plain_desc": "정부 미지원 어린이집(민간, 가정)에 재원 중인 3~5세 영유아의 실질적인 무상보육을 위해 누리과정 차액보육료 지원",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "세종특별자치시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006555&wlfareInfoReldBztpCd=02",
+      "contact": "2091",
+      "support_type": "",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415303+09:00"
+    },
+    {
+      "id": "local_WLF00006556",
+      "source": "local",
+      "title": "365일 24시간 돌봄어린이집",
+      "organization": "세종특별자치시 보건복지국 인구여성가족과",
+      "summary": [
+        "365일 24시간 돌봄어린이집",
+        "-보육시설 운영시간을 보완하여 출산과",
+        "세종특별자치시 보건복지국 인"
+      ],
+      "plain_desc": "-보육시설 운영시간을 보완하여 출산과 양육에 유리한 환경 조성 -부모의 금로시간과 다양한 가족형태 등을 감안하여 보육수요에 능동적 대응으로 수요자 중심의 맞춤형 서비스 제공 -긴급하게 돌봄이 필요한 영유아 대상으로 보육서비스를 제공함으로써 부모의 양육 부담 경감",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "세종특별자치시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006556&wlfareInfoReldBztpCd=02",
+      "contact": "3305",
+      "support_type": "",
+      "support_cycle": "반기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415379+09:00"
+    },
+    {
+      "id": "local_WLF00006557",
+      "source": "local",
+      "title": "어린이날 행사",
+      "organization": "충청북도 보건복지국 복지정책과",
+      "summary": [
+        "어린이날 행사",
+        "어린이날을 맞아 소년소녀가정 및 시설",
+        "충청북도 보건복지국 복지정책"
+      ],
+      "plain_desc": "어린이날을 맞아 소년소녀가정 및 시설아동 등에게 문화체험의 기회를 제공, 아동들의 사회성을 향상하고 건강하게 성장하는 계기 마련",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "충청북도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006557&wlfareInfoReldBztpCd=02",
+      "contact": "1178",
+      "support_type": "",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415431+09:00"
+    },
+    {
+      "id": "local_WLF00006558",
+      "source": "local",
+      "title": "초 다자녀 가정 지원 사업",
+      "organization": "충청북도 기획조정실 인구청년정책담당관",
+      "summary": [
+        "초 다자녀 가정 지원 사업",
+        "다자녀",
+        "충청북도 기획조정실 인구청년"
+      ],
+      "plain_desc": "다자녀 가정의 경제적 부담 경감 및 출산, 양육 친화적인 사회적 분위기 조성",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "다자녀가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "충청북도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006558&wlfareInfoReldBztpCd=02",
+      "contact": "2488",
+      "support_type": "서민금융",
+      "support_cycle": "분기",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415488+09:00"
+    },
+    {
+      "id": "local_WLF00006559",
+      "source": "local",
+      "title": "영동군 아이돌봄서비스 본인부담금 지원",
+      "organization": "충청북도 영동군 행정관광복지국 가족행복과",
+      "summary": [
+        "영동군 아이돌봄서비스 본인부담금 지원",
+        "다문화·탈북민",
+        "충청북도 영동군 행정관광복지"
+      ],
+      "plain_desc": "아이돌봄서비스 본인부담금 지원을 통해 서비스 이용률을 제고하고, 가정의 경제적 부담 경감하며, 안전한 돌봄 환경 조성을 통해 돌봄의 공공성 강화 도모",
+      "categories": [
+        "임신·출산·육아",
+        "문화·여가"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "한부모가구",
+        "다자녀가구",
+        "다문화가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "충청북도"
+        ],
+        "districts": [
+          "영동군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006559&wlfareInfoReldBztpCd=02",
+      "contact": "1726",
+      "support_type": "입양·위탁, 서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415566+09:00"
+    },
+    {
+      "id": "local_WLF00006560",
+      "source": "local",
+      "title": "임신출산 가정 가사돌봄 지원",
+      "organization": "충청북도 단양군 행정복지국 미래전략과",
+      "summary": [
+        "임신출산 가정 가사돌봄 지원",
+        "지역에 활력을 증진하고 인구감소와 지",
+        "충청북도 단양군 행정복지국 "
+      ],
+      "plain_desc": "지역에 활력을 증진하고 인구감소와 지방소멸에 대응 저출산고령사회 기본법 제10조에 따라 저출생 대응 신규 정책 추진 임신, 출산가정에 가사도우미를 지원하여 가사부담 완화",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "충청북도"
+        ],
+        "districts": [
+          "단양군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006560&wlfareInfoReldBztpCd=02",
+      "contact": "2750",
+      "support_type": "",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415630+09:00"
+    },
+    {
+      "id": "local_WLF00006561",
+      "source": "local",
+      "title": "출산지원금",
+      "organization": "대전광역시 서구 주민복지국 여성가족복지과",
+      "summary": [
+        "출산지원금",
+        "출생 초기 양육비용을 경감하기 위한 ",
+        "대전광역시 서구 주민복지국 "
+      ],
+      "plain_desc": "출생 초기 양육비용을 경감하기 위한 출산지원금 지원",
+      "categories": [
+        "임신·출산·육아",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "대전광역시"
+        ],
+        "districts": [
+          "서구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006561&wlfareInfoReldBztpCd=02",
+      "contact": "2256",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415673+09:00"
+    },
+    {
+      "id": "local_WLF00006562",
+      "source": "local",
+      "title": "아침결식 개선사업",
+      "organization": "전북특별자치도교육청 교육국 문예체건강과",
+      "summary": [
+        "아침결식 개선사업",
+        "다문화·탈북민",
+        "전북특별자치도교육청 교육국 "
+      ],
+      "plain_desc": "다양한 사유로 아침을 결식하는 학생들의 건강권 확보를 위하여 사회적배려대상자 학생들에게 아침간편식을 현물로 제공하여 학생들의 활기찬 학교생활 및 농어촌지역 학령인구 유인책으로서 인구소멸위기에도 대응하여 건실한 교육환경 조성",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련",
+        "문화·여가",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "한부모가구",
+        "다자녀가구",
+        "다문화가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "전북특별자치도"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006562&wlfareInfoReldBztpCd=02",
+      "contact": "2893",
+      "support_type": "교육",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415752+09:00"
+    },
+    {
+      "id": "local_WLF00006563",
+      "source": "local",
+      "title": "취약계층 에어컨 청소 지원 사업",
+      "organization": "서울특별시 강남구 복지생활국 사회보장과",
+      "summary": [
+        "취약계층 에어컨 청소 지원 사업",
+        "저소득",
+        "서울특별시 강남구 복지생활국"
+      ],
+      "plain_desc": "저소득 취약계층 가구의 에어컨 청소 지원 사업을 통해 호흡기 질환 예방 및 에너지 효율 향상으로 촘촘하고 두터운 복지 실현",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "서울특별시"
+        ],
+        "districts": [
+          "강남구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006563&wlfareInfoReldBztpCd=02",
+      "contact": "2256",
+      "support_type": "",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415814+09:00"
+    },
+    {
+      "id": "local_WLF00006564",
+      "source": "local",
+      "title": "파주시 공공예식장 예식비 지원",
+      "organization": "경기도 파주시 복지정책국 여성가족과",
+      "summary": [
+        "파주시 공공예식장 예식비 지원",
+        "건전한 사회 기풍을 조성하고 소박하고",
+        "경기도 파주시 복지정책국 여"
+      ],
+      "plain_desc": "건전한 사회 기풍을 조성하고 소박하고 합리적인 결혼 문화 확산을 위한 파주시 공공예식장 운영",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "청년(19-34세)",
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경기도"
+        ],
+        "districts": [
+          "파주시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006564&wlfareInfoReldBztpCd=02",
+      "contact": "2514",
+      "support_type": "서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415873+09:00"
+    },
+    {
+      "id": "local_WLF00006565",
+      "source": "local",
+      "title": "파주시 아빠 육아휴직 장려금",
+      "organization": "경기도 파주시 복지정책국 여성가족과",
+      "summary": [
+        "파주시 아빠 육아휴직 장려금",
+        "남성 근로자의 육아휴직을 장려하고 양",
+        "경기도 파주시 복지정책국 여"
+      ],
+      "plain_desc": "남성 근로자의 육아휴직을 장려하고 양육에 따른 경제적 부담을 완화함으로써 일과 가정생활의 양립 및 가족 친화적인 사회환경 조성",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경기도"
+        ],
+        "districts": [
+          "파주시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006565&wlfareInfoReldBztpCd=02",
+      "contact": "2633",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415927+09:00"
+    },
+    {
+      "id": "local_WLF00006566",
+      "source": "local",
+      "title": "강화군 대학생 주거비 지원사업",
+      "organization": "인천광역시 강화군 행정국 자치교육과",
+      "summary": [
+        "강화군 대학생 주거비 지원사업",
+        "강화군 출신 대학생에게 주거비를 지원",
+        "인천광역시 강화군 행정국 자"
+      ],
+      "plain_desc": "강화군 출신 대학생에게 주거비를 지원하여 대학생의 학비 부담을 경감하고 안정적인 교육여건 조성",
+      "categories": [
+        "주거·임대",
+        "교육·훈련",
+        "취업·창업"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "인천광역시"
+        ],
+        "districts": [
+          "강화군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006566&wlfareInfoReldBztpCd=02",
+      "contact": "5621",
+      "support_type": "일자리, 교육, 서민금융",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.415980+09:00"
+    },
+    {
+      "id": "local_WLF00006567",
+      "source": "local",
+      "title": "1인 자영업자 등 출산급여 지원",
+      "organization": "경기도 이천시 보건소 건강증진과",
+      "summary": [
+        "1인 자영업자 등 출산급여 지원",
+        "1인 자영업자",
+        "경기도 이천시 보건소 건강증"
+      ],
+      "plain_desc": "1인 자영업자, 프리랜서, 특수형태근로자, 농업인 등 소득활동을 하나 고용보험 출산휴가급여를 받을 수 없는 출산여성에게 출산급여 지원",
+      "categories": [
+        "임신·출산·육아",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "1인가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경기도"
+        ],
+        "districts": [
+          "이천시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006567&wlfareInfoReldBztpCd=02",
+      "contact": "5500",
+      "support_type": "임신·출산, 서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416043+09:00"
+    },
+    {
+      "id": "local_WLF00006568",
+      "source": "local",
+      "title": "헌혈 장려금 지원 확대",
+      "organization": "충청북도 충주시 보건소 보건과",
+      "summary": [
+        "헌혈 장려금 지원 확대",
+        "혈액관리법 제4조의3에 따라 시민의 ",
+        "충청북도 충주시 보건소 보건"
+      ],
+      "plain_desc": "혈액관리법 제4조의3에 따라 시민의 생명과 건강을 보호하기 위한 자발적인 헌혈활동 증진을 위하여 관내 헌혈자에게 상품권을 지급하여 헌혈을 활성화 시키고자 함",
+      "categories": [
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "충청북도"
+        ],
+        "districts": [
+          "충주시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006568&wlfareInfoReldBztpCd=02",
+      "contact": "1598",
+      "support_type": "",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416100+09:00"
+    },
+    {
+      "id": "local_WLF00006569",
+      "source": "local",
+      "title": "장애인통합복지카드 발급수수료 지원 사업",
+      "organization": "대전광역시 서구 주민복지국 노인장애인과",
+      "summary": [
+        "장애인통합복지카드 발급수수료 지원 사",
+        "장애인",
+        "대전광역시 서구 주민복지국 "
+      ],
+      "plain_desc": "모바일 장애인등록증 도입과 관련하여 IC등록증 및 장애인 통합복지카드 발급수수료를 지원 함으로써 장애인의 경제적 부담 경감 및 발급자간 형평성 문제 해소등 장애인의 편의증진 도모 및 행정절차의 간소화",
+      "categories": [
+        "장애인지원"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "대전광역시"
+        ],
+        "districts": [
+          "서구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006569&wlfareInfoReldBztpCd=02",
+      "contact": "5627",
+      "support_type": "",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416173+09:00"
+    },
+    {
+      "id": "local_WLF00006570",
+      "source": "local",
+      "title": "여성장애인 가사도우미 지원",
+      "organization": "전남광주통합특별시 보건복지본부 복지정책관 장애인정책과",
+      "summary": [
+        "여성장애인 가사도우미 지원",
+        "장애인",
+        "전남광주통합특별시 보건복지본"
+      ],
+      "plain_desc": "임신·출산·양육에 어려움을 겪는 여성장애인에게 자녀양육 및 가사지원 등 서비스 제공으로 일상생활 지원 및 사회참여 증진 도모",
+      "categories": [
+        "장애인지원"
+      ],
+      "age_groups": [
+        "전체"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006570&wlfareInfoReldBztpCd=02",
+      "contact": "1647",
+      "support_type": "",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416255+09:00"
+    },
+    {
+      "id": "local_WLF00006571",
+      "source": "local",
+      "title": "중랑형 출산축하용품 지원사업",
+      "organization": "서울특별시 중랑구 생활복지국 보육지원과",
+      "summary": [
+        "중랑형 출산축하용품 지원사업",
+        "초저출산시대 구민들이 가장 필요로 하",
+        "서울특별시 중랑구 생활복지국"
+      ],
+      "plain_desc": "초저출산시대 구민들이 가장 필요로 하는 출생 가정의 경제적 부담을 완화하여 아이 낳고 키우기 좋은 도시 실현 및 출산 장려에 기여하고자 함.",
+      "categories": [
+        "임신·출산·육아"
+      ],
+      "age_groups": [
+        "영유아(0-6세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "서울특별시"
+        ],
+        "districts": [
+          "중랑구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006571&wlfareInfoReldBztpCd=02",
+      "contact": "2782",
+      "support_type": "임신·출산",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416324+09:00"
+    },
+    {
+      "id": "local_WLF00006572",
+      "source": "local",
+      "title": "의료취약지역 소아청소년과 진료 아동 교통비 지원사업",
+      "organization": "경기도 양주시 보건소 보건행정과",
+      "summary": [
+        "의료취약지역 소아청소년과 진료 아동 ",
+        "관내 의료취약지역(읍·면지역) 거주 ",
+        "경기도 양주시 보건소 보건행"
+      ],
+      "plain_desc": "관내 의료취약지역(읍·면지역) 거주 아동의 소아청소년과 진료를 위한 교통비를 지원하여 의료취약지역 아동의 건강권 보장 및 삶의 질 향상 도모",
+      "categories": [
+        "의료·건강",
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "경기도"
+        ],
+        "districts": [
+          "양주시"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006572&wlfareInfoReldBztpCd=02",
+      "contact": "5367",
+      "support_type": "서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416390+09:00"
+    },
+    {
+      "id": "local_WLF00006573",
+      "source": "local",
+      "title": "초등학교 입학준비금 지원 사업",
+      "organization": "부산광역시 중구 총무국 홍보교육과",
+      "summary": [
+        "초등학교 입학준비금 지원 사업",
+        "교육의 공공성을 강화하고 가정의 교육",
+        "부산광역시 중구 총무국 홍보"
+      ],
+      "plain_desc": "교육의 공공성을 강화하고 가정의 교육비 부담을 경감하여 보편적 교육복지 향상에 기여",
+      "categories": [
+        "임신·출산·육아",
+        "교육·훈련"
+      ],
+      "age_groups": [
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "중구"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006573&wlfareInfoReldBztpCd=02",
+      "contact": "2931",
+      "support_type": "교육, 서민금융",
+      "support_cycle": "1회성",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416440+09:00"
+    },
+    {
+      "id": "local_WLF00006574",
+      "source": "local",
+      "title": "기장군 청년 자격시험 응시료 지원사업",
+      "organization": "부산광역시 기장군 경제산업국 일자리경제과",
+      "summary": [
+        "기장군 청년 자격시험 응시료 지원사업",
+        "◾ 청년의 진로 및 직업능력 강화를 ",
+        "부산광역시 기장군 경제산업국"
+      ],
+      "plain_desc": "◾ 청년의 진로 및 직업능력 강화를 위해 자격증 응시료를 지원하여 경제적 부담 완화 및 고용촉진의 기회를 마련하고자 함",
+      "categories": [
+        "취업·창업"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "기장군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006574&wlfareInfoReldBztpCd=02",
+      "contact": "1991",
+      "support_type": "일자리, 서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416501+09:00"
+    },
+    {
+      "id": "local_WLF00006575",
+      "source": "local",
+      "title": "기장군 청년 면접수당 지원사업",
+      "organization": "부산광역시 기장군 경제산업국 일자리경제과",
+      "summary": [
+        "기장군 청년 면접수당 지원사업",
+        "◾ 취업 준비 청년의 면접비용 부담을",
+        "부산광역시 기장군 경제산업국"
+      ],
+      "plain_desc": "◾ 취업 준비 청년의 면접비용 부담을 완화하고 청년 구직활동을 적극적으로 지원하기 위함",
+      "categories": [
+        "취업·창업",
+        "생활비·소득"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "기장군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006575&wlfareInfoReldBztpCd=02",
+      "contact": "1612",
+      "support_type": "일자리, 서민금융",
+      "support_cycle": "수시",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416552+09:00"
+    },
+    {
+      "id": "local_WLF00006576",
+      "source": "local",
+      "title": "기장군 청년 창업자 임차료 지원사업",
+      "organization": "부산광역시 기장군 경제산업국 일자리경제과",
+      "summary": [
+        "기장군 청년 창업자 임차료 지원사업",
+        "◾ 심화되는 취업난으로 인한 청년 창",
+        "부산광역시 기장군 경제산업국"
+      ],
+      "plain_desc": "◾ 심화되는 취업난으로 인한 청년 창업 수요 증가와 경기침체로 인한 창업자 비용 부담 가중 및 비용 지원 요구 증대에 따라 청년 창업자에 대한 신규 지원이 필요 ◾ 사업체 운영 시, 주요 고정 비용인 사업장 임차료를 지원함으로써 청년 창업자의 경제적 부담을 경감하고 안정적인 창업 환경을 조성하고자 함",
+      "categories": [
+        "주거·임대",
+        "취업·창업"
+      ],
+      "age_groups": [
+        "청년(19-34세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "기장군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006576&wlfareInfoReldBztpCd=02",
+      "contact": "2548",
+      "support_type": "서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416641+09:00"
+    },
+    {
+      "id": "local_WLF00006577",
+      "source": "local",
+      "title": "기장군 중장년 재취업 자격증 시험 응시료 지원사업",
+      "organization": "부산광역시 기장군 경제산업국 일자리경제과",
+      "summary": [
+        "기장군 중장년 재취업 자격증 시험 응",
+        "◾ 기장군 중장년층의 재취업 역량 강",
+        "부산광역시 기장군 경제산업국"
+      ],
+      "plain_desc": "◾ 기장군 중장년층의 재취업 역량 강화를 위한 실질적인 기반 마련을 최우선 목적으로 하며, 이를 위해 국가기술자격·국가전문자격시험 및 공인어학능력시험의 응시료를 지원함으로써 자격취득을 통한 취업진입장벽을 완화하고자 함. ◾ 고령화 진전에 따라 조기은퇴 및 고용불안에 직면한 중장년층의 재도약을 지원하고, 지역 내 중장년의 지속가능한 사회참여 및 경제활동 유지를 실현하고자 함.",
+      "categories": [
+        "취업·창업"
+      ],
+      "age_groups": [
+        "중장년(35-64세)"
+      ],
+      "household_types": [
+        "전체"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "부산광역시"
+        ],
+        "districts": [
+          "기장군"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006577&wlfareInfoReldBztpCd=02",
+      "contact": "1923",
+      "support_type": "일자리, 서민금융",
+      "support_cycle": "년",
+      "gemini_ok": true,
+      "updated_at": "2026-12-28T07:06:13.416736+09:00"
     }
   ]
 }
