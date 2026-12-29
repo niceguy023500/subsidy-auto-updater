@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T07:06:15.428005+09:00",
-    "last_updated_kst": "2026년 12월 28일 07:06",
-    "total_count": 5299,
-    "total_fetched_from_api": 5299
+    "last_updated": "2026-12-29T10:42:18.914564+09:00",
+    "last_updated_kst": "2026년 12월 29일 10:42",
+    "total_count": 5298,
+    "total_fetched_from_api": 5298
   },
   "items": [
     {
@@ -126923,44 +126923,6 @@
       "updated_at": "2026-12-27T06:39:08.240365+09:00"
     },
     {
-      "id": "local_WLF00004018",
-      "source": "local",
-      "title": "행려사망자 및 부랑인관리(귀향여비 등)",
-      "organization": "서원구 주민복지과",
-      "summary": [
-        "행려사망자 및 부랑인관리(귀향여비 등",
-        "무연고사망자 장제처리 및 노숙인 지원",
-        "서원구 주민복지과"
-      ],
-      "plain_desc": "무연고사망자 장제처리 및 노숙인 지원",
-      "categories": [
-        "교육·훈련"
-      ],
-      "age_groups": [
-        "전체"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "충청북도"
-        ],
-        "districts": [
-          "청주시"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004018&wlfareInfoReldBztpCd=02",
-      "contact": "2793",
-      "support_type": "안전·위기, 교육, 서민금융",
-      "support_cycle": "1회성",
-      "gemini_ok": true,
-      "updated_at": "2026-12-27T06:39:08.240398+09:00"
-    },
-    {
       "id": "local_WLF00004019",
       "source": "local",
       "title": "노인일자리 및 사회활동 지원사업",
@@ -173881,45 +173843,6 @@
       "updated_at": "2026-12-28T07:06:09.129206+09:00"
     },
     {
-      "id": "local_WLF00006821",
-      "source": "local",
-      "title": "아이돌봄 지원사업",
-      "organization": "전남광주통합특별시 영광군 관광체육복지국 어르신행복과",
-      "summary": [
-        "아이돌봄 지원사업",
-        "가정의 아이돌봄을 지원하여 아이의 복",
-        "전남광주통합특별시 영광군 관"
-      ],
-      "plain_desc": "가정의 아이돌봄을 지원하여 아이의 복지증진 및 보호자의 일, 가정 양립을 통한 가족구성원의 삶의 질 향상과 양육친화적인 사회환경 조성",
-      "categories": [
-        "임신·출산·육아"
-      ],
-      "age_groups": [
-        "영유아(0-6세)",
-        "아동·청소년(7-18세)"
-      ],
-      "household_types": [
-        "전체"
-      ],
-      "income_levels": [
-        "소득무관"
-      ],
-      "regions": {
-        "sido": [
-          "광주광역시"
-        ],
-        "districts": [
-          "전체"
-        ]
-      },
-      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006821&wlfareInfoReldBztpCd=02",
-      "contact": "606",
-      "support_type": "",
-      "support_cycle": "월",
-      "gemini_ok": true,
-      "updated_at": "2026-12-28T07:06:09.129291+09:00"
-    },
-    {
       "id": "local_WLF00006822",
       "source": "local",
       "title": "중증장애인 자산형성 지원사업",
@@ -207764,6 +207687,48 @@
       "support_cycle": "년",
       "gemini_ok": true,
       "updated_at": "2026-12-28T07:06:13.416736+09:00"
+    },
+    {
+      "id": "local_WLF00006827",
+      "source": "local",
+      "title": "아이돌봄서비스 본인부담금 지원 사업",
+      "organization": "전남광주통합특별시 구례군 평생교육과",
+      "summary": [
+        "아이돌봄서비스 본인부담금 지원 사업",
+        "다문화·탈북민",
+        "전남광주통합특별시 구례군 평"
+      ],
+      "plain_desc": "1. 부모의 출장, 야근 또는 아동의 질병 등으로 발생하는 일시적인 양육공백에 따른 돌봄 수요에 탄력적으로 대응하여 시설 보육의 사각지대 완화 2. 중·장년 여성들의 돌봄 인력 양성 및 파견을 통한 일자리 확충",
+      "categories": [
+        "임신·출산·육아",
+        "문화·여가"
+      ],
+      "age_groups": [
+        "영유아(0-6세)",
+        "아동·청소년(7-18세)"
+      ],
+      "household_types": [
+        "한부모가구",
+        "다자녀가구",
+        "다문화가구"
+      ],
+      "income_levels": [
+        "소득무관"
+      ],
+      "regions": {
+        "sido": [
+          "광주광역시"
+        ],
+        "districts": [
+          "전체"
+        ]
+      },
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006827&wlfareInfoReldBztpCd=02",
+      "contact": "69",
+      "support_type": "입양·위탁, 서민금융",
+      "support_cycle": "월",
+      "gemini_ok": true,
+      "updated_at": "2026-12-29T10:42:18.914522+09:00"
     }
   ]
 }
